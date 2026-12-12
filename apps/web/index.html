@@ -43,7 +43,8 @@
   <body>
     <!-- door -->
     <div id="door" class="door">
-      <main class="page">
+      <div class="page">
+        <main>
         <div class="wrap">
           <div class="stage" aria-hidden="true">
             <div class="fig">
@@ -186,10 +187,11 @@
             </section>
           </div>
         </div>
+        </main>
 
         <footer class="foot">
           <div class="ai">
-            <p class="mono flag"><span class="sq"></span>För dig som redan använder AI</p>
+            <h2 class="mono flag"><span class="sq"></span>För dig som redan använder AI</h2>
             <p class="lead">Byggd för dig som frågar AI om allt.</p>
             <ul>
               <li><strong>Färdig kopia.</strong> Anteckningen i ren text, med en färdig instruktion: förklara, gissa inte, ställ ingen diagnos. Klistra in i ChatGPT, Claude eller vilken AI du vill.</li>
@@ -199,7 +201,7 @@
             </ul>
           </div>
           <div class="road">
-            <p class="mono flag"><span class="sq"></span>Vägen framåt</p>
+            <h2 class="mono flag"><span class="sq"></span>Vägen framåt</h2>
             <div class="cols">
               <div class="col">
                 <p class="mono">Nu, går att prova</p>
@@ -231,7 +233,7 @@
           </div>
           <div class="built">
             <p class="stamp">Stort pågående arbete</p>
-            <p class="mono flag"><span class="sq"></span>Så är det byggt</p>
+            <h2 class="mono flag"><span class="sq"></span>Så är det byggt</h2>
             <svg viewBox="0 0 360 540" role="img" aria-labelledby="built-t built-d">
               <title id="built-t">Så går din journal genom Paraeus</title>
               <desc id="built-d">Din webbläsare: Journalen, Ordlistan, Maskeringen och Din mapp. Allt det här körs hos dig. Bara med ditt ja går text vidare, på en av två vägar. Din egen nyckel, till AI-tjänsten du valt, inte via oss. Eller Testvägen, till vår server hos Vercel och sedan en AI-tjänst inom EU.</desc>
@@ -261,14 +263,14 @@
             <p class="small">Din journal sparas aldrig hos oss. Vi sparar bara ditt svar på ”Hjälpte det här?”, om du svarar.</p>
           </div>
           <div class="why">
-            <p class="mono flag"><span class="sq"></span>Bygg med oss</p>
+            <h2 class="mono flag"><span class="sq"></span>Bygg med oss</h2>
             <p class="small">Paraeus är öppen källkod. Koden och ordlistan är öppna att läsa och förbättra.</p>
             <p class="small">Kan du koda, granska medicinska ord eller översätta? <a href="https://github.com/Baltsar/paraeus/blob/main/VISION.md">Se vad som är kvar och välj en uppgift.</a></p>
             <p class="small gh"><img src="/brand/github-mark.svg" alt="" width="20" height="20" /><a href="https://github.com/Baltsar/paraeus">Koden finns på GitHub.</a></p>
             <p class="small">Vill du veta när något händer? <a href="/vantelista">Skriv upp dig.</a></p>
           </div>
           <div class="why">
-            <p class="mono flag"><span class="sq"></span>Varför heter det Paraeus?</p>
+            <h2 class="mono flag"><span class="sq"></span>Varför heter det Paraeus?</h2>
             <p class="tale">Ambroise Paré var kirurg i Paris på 1500-talet. Han skrev om kroppen på franska, inte latin, så att fler kunde läsa.</p>
             <p class="tale">Läkarna vid fakulteten i Paris försökte stoppa hans bok 1575. Den kom ut ändå.</p>
             <p class="tale">På latin hette han Paraeus.</p>
@@ -276,7 +278,7 @@
           <p class="small"><a href="/forsta-din-journal">Kort om Paraeus</a></p>
           <p class="credit">Figuren: MakeHuman (CC0). Skelettet: BodyParts3D © DBCLS, CC BY-SA 2.1 Japan.</p>
         </footer>
-      </main>
+      </div>
     </div>
     <!-- /door -->
     <div id="root"></div>
