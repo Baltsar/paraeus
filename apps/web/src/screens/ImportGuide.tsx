@@ -111,6 +111,7 @@ export function ImportGuide(): ReactElement {
           className="visually-hidden"
           tabIndex={-1}
           aria-hidden="true"
+          aria-label={c.choose}
           onChange={(event) => {
             const files = [...(event.target.files ?? [])];
             event.target.value = "";

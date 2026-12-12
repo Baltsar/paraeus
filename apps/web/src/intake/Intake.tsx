@@ -273,6 +273,7 @@ export function Intake(): ReactElement {
         className="visually-hidden"
         tabIndex={-1}
         aria-hidden="true"
+        aria-label={i.attach}
         onChange={(event) => {
           const files = [...(event.target.files ?? [])];
           event.target.value = "";
