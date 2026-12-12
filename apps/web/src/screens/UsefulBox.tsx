@@ -1,4 +1,4 @@
-import { useId, useRef, useState, type ReactElement } from "react";
+import { useEffect, useId, useRef, useState, type ReactElement } from "react";
 import { cloudBuild } from "../build";
 import { currentInvite } from "../online/invite";
 import { readBuildVersion, sendUseful, type UsefulAnswer } from "../online/sendUseful";
@@ -28,6 +28,12 @@ export function UsefulBox({ noteId }: { noteId: string }): ReactElement | null {
   const [phase, setPhase] = useState<Phase>("idle");
   // Two taps in one frame both see "idle"; this one is set at once.
   const sent = useRef(false);
+  const outcome = useRef<HTMLParagraphElement>(null);
+  // The answer buttons leave the page for the outcome line; take the focus
+  // there, or a keyboard user inside the note sheet is sent back to its top.
+  useEffect(() => {
+    if (phase === "sent" || phase === "failed") outcome.current?.focus();
+  }, [phase]);
   if (!asked) return null;
 
   const answer = (value: UsefulAnswer): void => {
@@ -46,7 +52,7 @@ export function UsefulBox({ noteId }: { noteId: string }): ReactElement | null {
         {u.question}
       </h2>
       {phase === "sent" || phase === "failed" ? (
-        <p className={phase === "failed" ? "useful-failed" : undefined} role="status">
+        <p ref={outcome} tabIndex={-1} className={phase === "failed" ? "useful-failed" : undefined} role="status">
           {phase === "sent" ? u.thanks : u.failed}
         </p>
       ) : (

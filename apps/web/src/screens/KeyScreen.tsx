@@ -35,7 +35,16 @@ export function KeyScreen({ noteId }: { noteId: string }): ReactElement {
   const [draft, setDraft] = useState("");
   const [check, setCheck] = useState<Check>("empty");
   const field = useRef<HTMLInputElement>(null);
+  // Removing the stored key takes its button out of the page for the key
+  // field; the focus follows it there instead of falling to the page top.
+  const removing = useRef(false);
   const stored = settings.keys[chosen];
+  useEffect(() => {
+    if (removing.current && stored === undefined) {
+      removing.current = false;
+      field.current?.focus();
+    }
+  }, [stored]);
   const key = cleanKey(draft);
 
   // Tries the key in the field. A new draft or provider cancels the last try.
@@ -125,12 +134,19 @@ export function KeyScreen({ noteId }: { noteId: string }): ReactElement {
               className="chip"
               aria-pressed={item.id === chosen}
               onClick={() => {
+                removing.current = false;
                 setChosen(item.id);
                 setDraft("");
               }}
             >
               <Dot region={item.region} />
               {item.shortName}
+              {/* The dot says EU or not by colour alone; the words say it too. */}
+              {item.region !== "unchecked" && (item.region === "eu" ? (
+                <span className="visually-hidden"> ({k.inEu})</span>
+              ) : (
+                <span className="visually-hidden"> ({k.outside})</span>
+              ))}
             </button>
           ))}
         </div>
@@ -177,7 +193,14 @@ export function KeyScreen({ noteId }: { noteId: string }): ReactElement {
               <span>
                 {k.stored} •••• {stored.slice(-4)}
               </span>
-              <button type="button" className="btn btn-secondary btn-small" onClick={() => void removeKey(provider.id)}>
+              <button
+                type="button"
+                className="btn btn-secondary btn-small"
+                onClick={() => {
+                  removing.current = true;
+                  void removeKey(provider.id);
+                }}
+              >
                 {k.remove}
               </button>
             </div>

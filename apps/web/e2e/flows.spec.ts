@@ -782,9 +782,16 @@ test("entry: the figure answers a pointer, and rests when it has gone", async ({
 });
 
 test("entry: everything can be done from the keyboard, in the order it is read", async ({ page }) => {
-  // The figure is a picture of what the line says.
+  // The figure is a picture of what the line says; turning it is the buttons under it.
   await expect(page.locator(".entry-figure")).toHaveAttribute("aria-hidden", "true");
   await page.locator("main").focus();
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("button", { name: "Framifrån" })).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("button", { name: "Framifrån" })).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".entry")).toHaveAttribute("data-back", "false");
+  await page.keyboard.press("Tab");
+  await expect(page.getByRole("button", { name: "Bakifrån" })).toBeFocused();
   await page.keyboard.press("Tab");
   await expect(intakeText(page)).toBeFocused();
   await page.keyboard.press("Tab");
@@ -1273,8 +1280,13 @@ test("questions: your list, your own question, suggestions and print", async ({ 
   await expect(myList(page).locator(".ask-text")).toHaveText([ask]);
   await expect(suggestions.getByRole("heading", { level: 2 })).toHaveText(`Förslag från journalen (${total - 1})`);
   await expect(print).toBeEnabled();
+  // The button pressed is gone from the suggestions, so the focus goes on to
+  // the next suggestion instead of falling to the top of the page.
+  await expect(suggestions.getByRole("button", { name: "+ Lägg till" }).first()).toBeFocused();
   await myList(page).getByRole("button", { name: "Ta bort" }).click();
   await expect(myList(page).getByText(MY_EMPTY, { exact: true })).toBeVisible();
+  // With the list empty, the focus goes to the own-question field.
+  await expect(ownField(page)).toBeFocused();
   await expect(suggestions.getByRole("listitem")).toHaveCount(total);
 
   // Your own question joins the list, and the field is ready for the next.

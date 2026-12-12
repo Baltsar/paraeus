@@ -23,7 +23,7 @@ const SPOTS: Record<Place, Point> = {
 /** The body as a flat figure. A region without a side lights both sides. */
 export function Figure2D({ regions, selected }: { regions: string[]; selected: string | null }): ReactElement {
   return (
-    <svg viewBox="0 0 60 100" className="body-canvas" role="img" aria-hidden="true" style={{ padding: "10px 0" }}>
+    <svg viewBox="0 0 60 100" className="body-canvas" aria-hidden="true" style={{ padding: "10px 0" }}>
       <circle cx="30" cy="11" r="7" fill="#cacdbf" />
       <path d="M19 21h22l5 26-4 1-4-16v20l2 44h-7l-3-35-3 35h-7l2-44V32l-4 16-4-1z" fill="#cacdbf" />
       {regions.flatMap((region) => {

@@ -20,7 +20,8 @@
   --sinopia-700: #833c27;
   --sinopia-600: #9a4b33;
   --sinopia-100: #f2e2db;
-  --ochre-600: #8a6424;
+  /* Dark enough for small text on ochre-100 (4.5:1, WCAG AA); the old value reached only 4.27:1 there. */
+  --ochre-600: #75531f;
   --ochre-100: #efe5cf;
 
   --font-record: "Newsreader", Georgia, "Times New Roman", serif;
@@ -145,7 +146,7 @@ main { padding-block: var(--s-8) var(--s-12); }
 .language-button[aria-expanded="true"] { background: var(--plaster-300); }
 .language-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: max-content; min-width: 16rem; max-width: calc(100vw - 2 * var(--s-4)); max-height: min(70vh, 34rem); overflow: auto; display: grid; gap: 2px; padding: var(--s-2); background: var(--plaster-50); border-radius: var(--r-md); box-shadow: var(--line), 0 12px 32px -12px rgba(30, 33, 27, 0.35); }
 .language-list[hidden] { display: none; }
-.language-list button { appearance: none; border: 0; background: none; font: inherit; text-align: start; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-sm); display: flex; align-items: center; gap: var(--s-2); cursor: pointer; color: var(--ink-900); }
+.language-list button, .language-list .language-soon { appearance: none; border: 0; background: none; font: inherit; text-align: start; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-sm); display: flex; align-items: center; gap: var(--s-2); cursor: pointer; color: var(--ink-900); }
 .language-list button[aria-pressed="true"] { background: var(--verdigris-100); font-weight: 600; }
 .language-list button:not([aria-disabled]):hover { background: var(--plaster-200); }
 .language-list .label { padding: var(--s-3) var(--s-3) var(--s-1); }
@@ -192,6 +193,7 @@ main { padding-block: var(--s-8) var(--s-12); }
 .entry-trust { display: inline-flex; align-items: center; gap: var(--s-2); color: var(--ink-700); }
 .entry-trust svg { flex: none; color: var(--verdigris-700); }
 .entry-body { grid-area: body; }
+.entry-turn { display: flex; justify-content: center; margin-top: var(--s-3); }
 /* The line stands beside the body with its first row at the height of the mark,
    so the thread is straight. Under it, pinned to it, what it means, and then the
    question it gives. Three cards as the product shows them, lying on the page. */
@@ -614,6 +616,7 @@ html:has(dialog.note-sheet[open]) { overflow: hidden; scrollbar-gutter: stable; 
 .useful-answers { display: flex; flex-wrap: wrap; gap: var(--s-2); }
 .useful-answers .btn { min-height: 44px; }
 .useful-failed { font-size: var(--t-small); color: var(--ink-500); }
+.useful [tabIndex="-1"]:focus { outline: none; }
 .note-copy { justify-self: start; font-size: var(--t-small); min-height: 44px; color: var(--ink-700); }
 @keyframes note-sheet-up { from { transform: translateY(100%); } }
 @keyframes note-sheet-in { from { transform: translateX(100%); } }
