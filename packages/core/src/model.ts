@@ -117,7 +117,8 @@ export const GlossaryTermSchema = z.object({
   // nothing better to show than the Swedish. Absent means no translation yet.
   translations: z.object({ ar: z.string().optional(), es: z.string().optional() }).optional(),
   // Languages whose translation a volunteer who speaks the language has
-  // checked. Absent, or a language missing here, is still unreviewed.
+  // checked. Absent, or a language missing here, is still unreviewed. Even
+  // when present, the mark stays until `status` is also `clinician_reviewed`.
   translationReviewed: z.array(ExplanationLanguageSchema).optional(),
 });
 
@@ -188,9 +189,27 @@ export const explanationIn = (
   language: ExplanationLanguage,
 ): string => term.translations?.[language] ?? term.explain;
 
-/** Whether a volunteer who speaks the language has checked this translation. */
-export const isTranslationReviewed = (term: Pick<GlossaryTerm, "translationReviewed">, language: ExplanationLanguage): boolean =>
-  term.translationReviewed?.includes(language) ?? false;
+// The "not reviewed" mark for a translation, in the language of the reader who
+// needs it: someone who reads Arabic cannot be told so only in Swedish.
+export const TRANSLATION_UNREVIEWED_MARKS: Record<ExplanationLanguage, string> = {
+  ar: "ترجمة غير مراجعة",
+  es: "Traducción no revisada",
+};
+
+/** The unreviewed mark for a translation, written in that translation's language. */
+export const translationUnreviewedMark = (language: ExplanationLanguage): string => TRANSLATION_UNREVIEWED_MARKS[language];
+
+/**
+ * Whether a translation may be shown without the unreviewed mark. Both steps
+ * are needed: a clinician has reviewed the Swedish (`clinician_reviewed`) and
+ * a reader of the language has checked the translation (`translationReviewed`).
+ * A volunteer's check alone does not remove the mark while the Swedish is
+ * still an AI draft, and a missing status counts as not clinician-reviewed.
+ */
+export const isTranslationReviewed = (
+  term: Pick<GlossaryTerm, "translationReviewed"> & { status?: GlossaryStatus | null },
+  language: ExplanationLanguage,
+): boolean => term.status === "clinician_reviewed" && (term.translationReviewed?.includes(language) ?? false);
 export type LedgerEntry = z.infer<typeof LedgerEntrySchema>;
 export type LexiconEntry = z.infer<typeof LexiconEntrySchema>;
 export type Pack = z.infer<typeof PackSchema>;

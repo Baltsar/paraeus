@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isTranslationReviewed, type ExplanationLanguage, type Pack } from "../model";
+import { isTranslationReviewed, translationUnreviewedMark, type ExplanationLanguage, type Pack } from "../model";
 import { careSv } from "./care-sv";
 import { healthSv } from "./health-sv";
 import { shortFormsSv } from "./short-forms-sv";
@@ -12,20 +12,23 @@ const LANGUAGES: readonly ExplanationLanguage[] = ["ar", "es"];
 const endsLikeASentence = (text: string): boolean => /[.?!؟]$/.test(text);
 
 describe("the Arabic and Spanish translations", () => {
-  it("gives every term in every shipped pack both translations", () => {
-    const missing = PACKS.flatMap((pack) =>
-      pack.terms.flatMap((term) =>
-        LANGUAGES.filter((language) => term.translations?.[language] === undefined).map((language) => `${pack.id}:${term.term} (${language})`),
-      ),
+  it("ships only a handful for now, not a full machine-translated glossary", () => {
+    // The mechanism merges first. Full texts land language by language after
+    // a meaning check and a reader of the language has gone through them, so
+    // most shipped terms rightly have no translation yet.
+    const shipped = PACKS.flatMap((pack) =>
+      pack.terms.flatMap((term) => LANGUAGES.filter((language) => term.translations?.[language] !== undefined).map((language) => `${pack.id}:${term.term} (${language})`)),
     );
-    expect(missing).toEqual([]);
+    expect(shipped.length).toBeGreaterThan(0);
+    expect(shipped.length).toBeLessThanOrEqual(20);
   });
 
-  it("holds every translation to the same plain shape as the Swedish", () => {
+  it("holds every shipped translation to the same plain shape as the Swedish", () => {
     const broken = PACKS.flatMap((pack) =>
       pack.terms.flatMap((term) =>
         LANGUAGES.flatMap((language) => {
-          const text = term.translations?.[language] ?? "";
+          const text = term.translations?.[language];
+          if (text === undefined) return [];
           const problems: string[] = [];
           if (text.trim() === "") problems.push("it is empty");
           if (!endsLikeASentence(text)) problems.push("it does not end like a sentence");
@@ -39,11 +42,35 @@ describe("the Arabic and Spanish translations", () => {
     expect(broken).toEqual([]);
   });
 
-  it("marks no translation reviewed until a volunteer has checked it", () => {
-    // The drafts carry no translationReviewed yet, so the app must say so.
+  it("gives the corrected texts for the terms a reviewer flagged", () => {
+    const byTerm = (name: string) => healthSv.terms.find((term) => term.term === name);
+    // "hört av sig" is getting in touch, not hearing.
+    expect(byTerm("Kontaktorsak")?.translations?.es).toContain("puesto en contacto");
+    expect(byTerm("Kontaktorsak")?.translations?.ar).toContain("بادرت بالتواصل");
+    // Cytostatika are cancer medicines, not cell toxins.
+    expect(byTerm("cytostatika")?.translations?.es).toContain("Citostáticos");
+    expect(byTerm("cytostatika")?.translations?.ar).toContain("مضادة للسرطان");
+    // Pigment in the skin is pigment, not dye.
+    expect(byTerm("hyperpigmentering")?.translations?.es).toContain("más pigmento");
+    // ADHD affects attention; it is not a deterioration.
+    expect(byTerm("ADHD")?.translations?.es).toContain("trastorno neuropsiquiátrico");
+    // The parathyroid glands: جار الدرقية, in two words.
+    expect(byTerm("hyperparatyreoidism")?.translations?.ar).toContain("جار الدرقية");
+    // "Som gäller magen och tarmarna" names its subject, not "as for".
+    expect(byTerm("gastrointestinal")?.translations?.es).toBe("Relativo al estómago y los intestinos.");
+    expect(byTerm("inkontinens")?.translations?.ar).toContain("تسرب البول");
+  });
+
+  it("marks no shipped translation reviewed: both steps are still outstanding", () => {
+    // The shipped Swedish is still ai_draft, so the mark must stay even if a
+    // translation were later ticked as checked.
     const marked = PACKS.flatMap((pack) =>
       pack.terms.flatMap((term) => LANGUAGES.filter((language) => isTranslationReviewed(term, language)).map((language) => `${pack.id}:${term.term} (${language})`)),
     );
     expect(marked).toEqual([]);
+    for (const language of LANGUAGES) {
+      expect(translationUnreviewedMark(language)).not.toContain("inte granskad");
+      expect(translationUnreviewedMark(language)).not.toContain("Översättning");
+    }
   });
 });

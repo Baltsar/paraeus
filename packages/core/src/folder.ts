@@ -1,5 +1,5 @@
 import { FORMAT_VERSION } from "./version";
-import type { Annotation, GlossaryTerm, Pack, Question, Sentence, SourceDocument } from "./model";
+import { isTranslationReviewed, translationUnreviewedMark, type Annotation, type GlossaryTerm, type Pack, type Question, type Sentence, type SourceDocument } from "./model";
 import { unknownTerms } from "./unknown";
 
 export type RenderFolderInput = {
@@ -100,13 +100,14 @@ const glossarySection = (
     seen.add(term);
     const note = term.status === "clinician_reviewed" ? "" : " (inte granskad)";
     lines.push(`- **${term.term}**: ${term.explain}${note}`);
-    // The same explanation in the languages it has been translated into, each
-    // marked until a volunteer who speaks the language has checked it.
+    // The same explanation in the languages it has been translated into. The
+    // mark is written in that language, and stays until both the Swedish is
+    // clinician-reviewed and a reader of the language has checked it.
     if (term.translations?.ar !== undefined) {
-      lines.push(`  - العربية: ${term.translations.ar}${term.translationReviewed?.includes("ar") === true ? "" : " (inte granskad översättning)"}`);
+      lines.push(`  - العربية: ${term.translations.ar}${isTranslationReviewed(term, "ar") ? "" : ` (${translationUnreviewedMark("ar")})`}`);
     }
     if (term.translations?.es !== undefined) {
-      lines.push(`  - Español: ${term.translations.es}${term.translationReviewed?.includes("es") === true ? "" : " (inte granskad översättning)"}`);
+      lines.push(`  - Español: ${term.translations.es}${isTranslationReviewed(term, "es") ? "" : ` (${translationUnreviewedMark("es")})`}`);
     }
   };
 

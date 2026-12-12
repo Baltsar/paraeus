@@ -68,11 +68,13 @@ describe("noteParagraphs with the glossary's sources", () => {
   });
 
   it("carries the glossary's Arabic and Spanish translations on the term, and no review mark yet", () => {
-    const dt = healthSv.terms.find((term) => term.term === "DT");
-    const [term] = terms(read("DT beställs."));
-    expect(term?.translations).toEqual(dt?.translations);
-    expect(term?.translations?.es).toBe(dt?.translations?.es);
+    // Rtg is one of the handful of shipped translations; most terms have none yet.
+    const rtg = healthSv.terms.find((term) => term.term === "Rtg");
+    const [term] = terms(read("Rtg beställs."));
+    expect(term?.translations).toEqual(rtg?.translations);
+    expect(term?.translations?.es).toBe(rtg?.translations?.es);
     expect(term?.translationReviewed).toBeUndefined();
+    expect(term?.status).toBe("ai_draft");
   });
 
   it("carries a volunteer's review mark for the language that has one", () => {

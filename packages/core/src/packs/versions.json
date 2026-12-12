@@ -1,17 +1,17 @@
 {
   "health-sv": {
-    "version": "0.6.2",
-    "drafts": "2e295f119fdb897d4c1a67f64c7d5b4039606a803633b6442f9b59e019654c4f",
+    "version": "0.7.0",
+    "drafts": "3a0a269778c5460ce4fa0f6817540aa51461463a4132fbfebe7bf1b08368ef2c",
     "ledger": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "short-forms-sv": {
-    "version": "0.3.0",
-    "drafts": "fd9fc9ab1a0921c2c1b690598a004c412876a2bb8e7a43c1eb755bd341c95302",
+    "version": "0.4.0",
+    "drafts": "dd525771031d9e0e1775e6ef8bc9dcf415b9fd8d2f99768d9de0c89da70a9ebc",
     "ledger": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "care-sv": {
-    "version": "0.2.0",
-    "drafts": "58723daa5416c73b6f02196cc3614d8fad1769ce278a74a9d3047c6ec9ba3b1a",
+    "version": "0.3.0",
+    "drafts": "9b035580420e8edd155d2789021ab2c343aaf826c92b552116705d211d517b44",
     "ledger": "ce03487da80313c19aa034972853a2209b50003843e662fb678d62f6b7293c55"
   }
 }

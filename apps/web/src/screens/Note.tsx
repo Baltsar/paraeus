@@ -1,7 +1,9 @@
 import { Fragment, useEffect, useId, useMemo, useRef, useState, type ReactElement } from "react";
 import {
   asideOf,
+  isTranslationReviewed,
   maskForCopy,
+  translationUnreviewedMark,
   unknownTerms,
   type Annotation,
   type Aside,
@@ -274,8 +276,14 @@ export function Note({ id }: { id: string }): ReactElement {
               // The chosen language's text, or the Swedish when it has none.
               const translated = explanation !== null && explainLang !== "sv" ? explanation.translations?.[explainLang] : undefined;
               const shownLang = translated === undefined ? "sv" : explainLang;
+              // The mark is in the reader's language, and stays until both the
+              // Swedish is clinician-reviewed and the translation is checked.
               const translationUnreviewed =
-                translated !== undefined && explanation !== null && explanation.translationReviewed?.includes(explainLang as ExplanationLanguage) !== true;
+                translated !== undefined &&
+                explanation !== null &&
+                explainLang !== "sv" &&
+                !isTranslationReviewed({ status: explanation.status, translationReviewed: explanation.translationReviewed }, explainLang);
+              const unreviewedMark = translationUnreviewed ? translationUnreviewedMark(explainLang as ExplanationLanguage) : null;
               return (
                 <Fragment key={paragraph.key}>
                   <p>
@@ -357,7 +365,14 @@ export function Note({ id }: { id: string }): ReactElement {
                         )}
                         <small lang={language} className="b1-source" data-source={edgeOf(explanation)}>
                           {sourceLine(explanation, n, aiShort)}
-                          {translationUnreviewed && ` · ${n.translationUnreviewed}`}
+                          {unreviewedMark !== null && (
+                            <>
+                              {" · "}
+                              <span lang={explainLang} dir={explainLang === "ar" ? "rtl" : undefined}>
+                                {unreviewedMark}
+                              </span>
+                            </>
+                          )}
                         </small>
                         {cloudBuild && explanation.source === "ai" && firstAiExplanation.is(explanation.key) && (
                           <div className="ai-notice" lang={language}>

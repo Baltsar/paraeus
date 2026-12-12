@@ -7,6 +7,7 @@ import {
   explanationIn,
   isTranslationReviewed,
   normalizeForId,
+  translationUnreviewedMark,
   type GlossaryTerm,
   type SourceDocument,
 } from "./model";
@@ -106,10 +107,22 @@ describe("explanationIn and isTranslationReviewed", () => {
     expect(explanationIn({ ...term, translations: { es: "Radiografía." } }, "ar")).toBe("Röntgen.");
   });
 
-  it("knows which languages a volunteer has checked", () => {
-    expect(isTranslationReviewed(term, "es")).toBe(true);
+  it("needs both steps before a translation counts as reviewed", () => {
+    // A volunteer's check alone does not remove the mark while the Swedish is
+    // still an AI draft: the clinician must have reviewed the Swedish too.
+    expect(isTranslationReviewed(term, "es")).toBe(false);
+    expect(isTranslationReviewed({ ...term, status: "clinician_reviewed" }, "es")).toBe(true);
+    expect(isTranslationReviewed({ ...term, status: "clinician_reviewed" }, "ar")).toBe(false);
     expect(isTranslationReviewed(term, "ar")).toBe(false);
     expect(isTranslationReviewed({}, "ar")).toBe(false);
+    expect(isTranslationReviewed({ status: "clinician_reviewed" }, "es")).toBe(false);
+  });
+
+  it("writes the unreviewed mark in the reader's language", () => {
+    expect(translationUnreviewedMark("ar")).toBe("ترجمة غير مراجعة");
+    expect(translationUnreviewedMark("es")).toBe("Traducción no revisada");
+    expect(translationUnreviewedMark("ar")).not.toContain("inte granskad");
+    expect(translationUnreviewedMark("es")).not.toContain("inte granskad");
   });
 
   it("parses a term with translations, and one without", () => {

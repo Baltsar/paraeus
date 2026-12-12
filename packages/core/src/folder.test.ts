@@ -103,10 +103,31 @@ describe("renderFolder", () => {
     expect(file.content).toContain("## Frågor att ta med");
   });
 
-  it("gives the explanation in Arabic and Spanish too, marked until a volunteer has checked it", () => {
+  it("gives the explanation in Arabic and Spanish too, marked in each reader's language", () => {
     const file = findJournal("journal/2025-03-12-rontgensvar-");
-    expect(file.content).toContain("  - العربية: الأشعة السينية. (inte granskad översättning)");
-    expect(file.content).toContain("  - Español: Radiografía. (inte granskad översättning)");
+    expect(file.content).toContain("  - العربية: الأشعة السينية. (ترجمة غير مراجعة)");
+    expect(file.content).toContain("  - Español: Radiografía. (Traducción no revisada)");
+    expect(file.content).not.toContain("(inte granskad översättning)");
+  });
+
+  it("keeps the mark when only the translation is checked, and drops it only when both steps are done", () => {
+    const withReviewed = (status: "ai_draft" | "clinician_reviewed") => ({
+      ...healthSv,
+      terms: healthSv.terms.map((term) =>
+        term.term === "Rtg" ? { ...term, status, translationReviewed: ["ar" as const, "es" as const] } : term,
+      ),
+    });
+    const draftFile = renderFolder({ documents, sentences, annotations, questions, packs: [withReviewed("ai_draft")] })
+      .find(({ path }) => path.startsWith("journal/2025-03-12-rontgensvar-"));
+    expect(draftFile?.content).toContain("  - العربية: الأشعة السينية. (ترجمة غير مراجعة)");
+    expect(draftFile?.content).toContain("  - Español: Radiografía. (Traducción no revisada)");
+
+    const reviewedFile = renderFolder({ documents, sentences, annotations, questions, packs: [withReviewed("clinician_reviewed")] })
+      .find(({ path }) => path.startsWith("journal/2025-03-12-rontgensvar-"));
+    expect(reviewedFile?.content).toContain("  - العربية: الأشعة السينية.\n");
+    expect(reviewedFile?.content).toContain("  - Español: Radiografía.\n");
+    expect(reviewedFile?.content).not.toContain("ترجمة غير مراجعة");
+    expect(reviewedFile?.content).not.toContain("Traducción no revisada");
   });
 
   it("explains glossary words that appear as section headings, in reading order", () => {
