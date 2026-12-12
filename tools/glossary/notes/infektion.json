@@ -1,0 +1,176 @@
+[
+  {
+    "id": "infektion-01",
+    "area": "infektion",
+    "text": "Kontaktorsak: Tilltagande förvirring, feber och andfåddhet sedan i går. Aktuellt: 82-årig kvinna, bor ensam, känd hjärtsvikt och nedsatt rörlighet. Status: Temp 39,1, BT 92/54, puls 118, andningsfrekvens 26, saturation 91 procent på luft. Medvetandegrad något sänkt. Prov: LPK 19, CRP 210, laktat 3,8, kreatinin 168. Blododlingar tagna. Bedömning: Sepsis med oklart fokus, misstänkt urinvägsinfektion. Åtgärd: Vätskebolus, Piperacillin-tazobaktam intravenöst och syrgas. Inläggs på infektionsklinik för övervakning. Kateter sätts och urinodling skickas. Information till anhörig om allvarligt tillstånd.",
+    "hardWords": [
+      "andningsfrekvens",
+      "saturation",
+      "Medvetandegrad",
+      "laktat",
+      "Blododlingar",
+      "Sepsis",
+      "Vätskebolus",
+      "Piperacillin-tazobaktam",
+      "infektionsklinik",
+      "urinodling"
+    ]
+  },
+  {
+    "id": "infektion-02",
+    "area": "infektion",
+    "text": "Kontaktorsak: Rodnat, varmt och ömmande underben sedan två dagar, feber och frossa. Aktuellt: 61-årig man, diabetes typ 2, tidigare erysipelas för två år sedan. Status: Skarpt avgränsad rodnad över fotryggen och distala underbenet, palpationsöm, lätt svullen. Temp 38,9. Prov: CRP 96, LPK 13,4, HbA1c 72. Bedömning: Erysipelas utan tecken till abscess eller nekros. Åtgärd: Fenoximetylpenicillin tabletter i tio dagar, högläge och stödstrumpa. Kontroll av sänka och hudstatus efter fem dagar. Information om att söka vid blåsor, ökad smärta eller om rodnaden sprider sig snabbt. Återbesök på infektionsmottagningen.",
+    "hardWords": [
+      "frossa",
+      "erysipelas",
+      "avgränsad",
+      "palpationsöm",
+      "HbA1c",
+      "Erysipelas",
+      "nekros",
+      "Fenoximetylpenicillin",
+      "högläge",
+      "stödstrumpa",
+      "sänka",
+      "infektionsmottagningen"
+    ]
+  },
+  {
+    "id": "infektion-03",
+    "area": "infektion",
+    "text": "Kontaktorsak: Röda ringar på vaden som vuxit under en vecka, fästingbett för tre veckor sedan. Aktuellt: 44-årig kvinna, ingen feber, inga ledbesvär, ingen ansiktsförlamning. Status: En femton centimeter bred erytem med ljusare mitt över vänster vad, inte öm. Inga tecken till meningit eller artrit. Bedömning: Erythema migrans, tidigt stadium av borrelia. Åtgärd: Doxycyklin tabletter i tio dagar. Information om att undvika sol och att ta tabletten med rikligt med vatten. Kontroll endast om besvären kvarstår eller om nya symtom som yrsel, hjärtklappning eller värk i lederna tillkommer. Ingen provtagning behövs vid typiskt utslag.",
+    "hardWords": [
+      "fästingbett",
+      "ansiktsförlamning",
+      "erytem",
+      "meningit",
+      "Erythema migrans",
+      "borrelia",
+      "Doxycyklin",
+      "provtagning",
+      "ledbesvär",
+      "artrit"
+    ]
+  },
+  {
+    "id": "infektion-04",
+    "area": "infektion",
+    "text": "Kontaktorsak: Positivt HIV-test vid screening, patienten är asymtomatisk. Aktuellt: 33-årig man, testad efter att en partner fått diagnos. Inga feberepisoder, ingen viktnedgång. Status: Utbredd lymfadenopati i båda ljumskarna, i övrigt ua. Prov: CD4 340, virusmängd 48 000 kopior, hepatit B och C negativa, syfilis negativt. Bedömning: Nydiagnostiserad hivinfektion utan opportunistisk infektion. Åtgärd: Smittspårning påbörjas, rådgivning om säkert sex. Kombinationsbehandling med dolutegravir och tenofovirdisoproxil planeras efter resistensanalys. Vaccination mot hepatit A och B erbjuds. Återbesök om två veckor för provsvar och uppstart.",
+    "hardWords": [
+      "asymtomatisk",
+      "lymfadenopati",
+      "CD4",
+      "virusmängd",
+      "syfilis",
+      "hivinfektion",
+      "opportunistisk",
+      "Smittspårning",
+      "dolutegravir",
+      "tenofovirdisoproxil",
+      "resistensanalys"
+    ]
+  },
+  {
+    "id": "infektion-05",
+    "area": "infektion",
+    "text": "Kontaktorsak: Flytning och sveda vid urinering sedan två veckor. Aktuellt: 22-årig kvinna, ny partner för en månad sedan, ingen kondom. Inga buksmärtor. Status: Lätt rodnad i urethralmynningen, ingen utgjutning. Prov: Klamydiatest från urin positivt, gonokockodling negativ. Bedömning: Urogenital klamydiainfektion. Åtgärd: Doxycyklin i sju dagar, partnerbehandling och avhållsamhet till båda är färdigbehandlade. Smittspårning erbjuds. Information om att testa om sig efter tre månader och att graviditetstest ska tas före behandling. Remiss till ungdomsmottagning för samtal om prevention.",
+    "hardWords": [
+      "urinering",
+      "urethralmynningen",
+      "utgjutning",
+      "Klamydiatest",
+      "gonokockodling",
+      "klamydiainfektion",
+      "partnerbehandling",
+      "avhållsamhet",
+      "färdigbehandlade",
+      "Smittspårning",
+      "prevention"
+    ]
+  },
+  {
+    "id": "infektion-06",
+    "area": "infektion",
+    "text": "Kontaktorsak: Brännande smärta och utslag över höger bröstkorg sedan tre dagar. Aktuellt: 68-årig man, utslaget började som rodnad och har nu blåsor i bandform. Status: Grupperade vesikler i ett dermatom från ryggraden mot sternum, lätt ömhet. Prov: CRP 18, ingen provtagning för virus. Bedömning: Herpes zoster i thorakalt dermatom, risk för postherpetisk neuralgi. Åtgärd: Valaciklovir i sju dagar, påbörjat inom 72 timmar. Paracetamol och Amitriptylin mot neuropatisk smärta. Information om att hålla utslagen torra och att undvika kontakt med gravida och immunsupprimerade. Återbesök om smärtan kvarstår efter fyra veckor.",
+    "hardWords": [
+      "vesikler",
+      "dermatom",
+      "sternum",
+      "Herpes zoster",
+      "thorakalt",
+      "postherpetisk neuralgi",
+      "Valaciklovir",
+      "Amitriptylin",
+      "neuropatisk",
+      "immunsupprimerade"
+    ]
+  },
+  {
+    "id": "infektion-07",
+    "area": "infektion",
+    "text": "Kontaktorsak: Sårskorpor kring munnen och näsan hos ett sexårigt barn, kliar och sprider sig. Aktuellt: Började som en rodnad fläck för fyra dagar sedan, nu flera. Sårodling togs inte eftersom bilden är typisk. Status: Gula skorpor på rodnad hud kring näsborrarna, inga vesikler och ingen cellulit. Bedömning: Impetigo contagiosa, kontagiös. Åtgärd: Lokal behandling med Fusidinsyra salva tre gånger dagligen i sju dagar. Information om handhygien, egna handdukar och att barnet kan gå i förskolan om såren täcks. Kontroll om fem dagar, vid utbredd spridning övervägs peroralt penicillin.",
+    "hardWords": [
+      "Sårodling",
+      "vesikler",
+      "cellulit",
+      "Impetigo contagiosa",
+      "kontagiös",
+      "Fusidinsyra",
+      "handhygien",
+      "utbredd",
+      "peroralt"
+    ]
+  },
+  {
+    "id": "infektion-08",
+    "area": "infektion",
+    "text": "Kontaktorsak: Kraftig huvudvärk, feber och nackstelhet sedan i morse. Aktuellt: 24-årig kvinna, kräkningar, ljus- och ljudkänslighet, ingen tidigare sjukdom. Status: Temp 39,4, nackstelhet, positivt Kernig-tecken, inga petekier. Medvetande klart. Prov: LPK 17, CRP 88, blododlingar tagna före antibiotika. Lumbalpunktion visar grumlig vätska, LPK 2400 med övervägande neutrofiler, glukos lågt. Bedömning: Purulent meningit. Åtgärd: Ceftriaxon intravenöst snarast, tillsammans med Dexametason före första dosen. Isolering och övervakning på infektionsklinik. Smittspårning och profylax till nära kontakter. Information till anhöriga.",
+    "hardWords": [
+      "nackstelhet",
+      "Kernig-tecken",
+      "petekier",
+      "Lumbalpunktion",
+      "neutrofiler",
+      "Purulent meningit",
+      "Ceftriaxon",
+      "Dexametason",
+      "Isolering",
+      "profylax"
+    ]
+  },
+  {
+    "id": "infektion-09",
+    "area": "infektion",
+    "text": "Kontaktorsak: Feber, torrhosta och muskelvärk sedan två dagar. Aktuellt: 74-årig man, känd KOL och hjärtsvikt, riskpatient. Status: Temp 38,7, andningsfrekvens 22, saturation 93 procent, spridda ronki över båda lungorna. Prov: Influensatest positivt för typ A. CRP 34, LPK 6,8. Bedömning: Influensa A hos riskpatient utan tecken till pneumoni. Åtgärd: Oseltamivir i fem dagar, påbörjat inom 48 timmar. Vätska och Paracetamol, syrgas vid behov. Information om att stanna hemma till feberfri i ett dygn och att söka vid andnöd eller försämring. Återbesök vid behov, lungauskultation om tre dagar.",
+    "hardWords": [
+      "riskpatient",
+      "andningsfrekvens",
+      "saturation",
+      "ronki",
+      "Influensatest",
+      "pneumoni",
+      "Oseltamivir",
+      "feberfri",
+      "andnöd",
+      "lungauskultation"
+    ]
+  },
+  {
+    "id": "infektion-10",
+    "area": "infektion",
+    "text": "Kontaktorsak: Positiv MRSA-odling vid rutinscreening inför planerad operation. Aktuellt: 38-årig kvinna, arbetar i vården, inga hudinfektioner och inga sår. Status: Näsborrarna koloniserade, ingen aktiv infektion. Prov: Odling från näsa och hals visar meticillinresistenta Staphylococcus aureus, känsliga för vankomycin. Bedömning: MRSA-bärarskap utan infektion. Åtgärd: Dekolonisering med Mupirocin i näsborrarna och klorhexidinschampo i fem dagar. Ny odling efter två veckor. Operationen skjuts upp till dess att odlingen är negativ. Information om hygienrutiner och att meddela vården vid inläggning.",
+    "hardWords": [
+      "MRSA-odling",
+      "rutinscreening",
+      "koloniserade",
+      "meticillinresistenta",
+      "Staphylococcus aureus",
+      "vankomycin",
+      "MRSA-bärarskap",
+      "Dekolonisering",
+      "Mupirocin",
+      "klorhexidinschampo",
+      "hygienrutiner"
+    ]
+  }
+]

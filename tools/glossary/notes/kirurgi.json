@@ -1,0 +1,185 @@
+[
+  {
+    "id": "kirurgi-01",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Värk i nedre höger buk sedan ett dygn, nu konstant och värre vid rörelse. Aktuellt: 24-årig man, ingen kräkning, en lös avföring i morse. Status: Temp 38,2, palpationsöm i höger fossa med släppömhet och perkussionsömhet. Alvarado 8 poäng. Prov: LPK 15,4, CRP 78. Bedömning: Bilden talar för akut appendicit. Åtgärd: Laparoskopisk appendektomi samma kväll, purulent appendix utan perforation. Postoperativt mobilisering och Paracetamol med Oxikodon vid behov. Information om sårkontroll och att söka vid feber över 38,5. Återbesök om två veckor för borttagning av agraffer.",
+    "hardWords": [
+      "palpationsöm",
+      "fossa",
+      "släppömhet",
+      "perkussionsömhet",
+      "Alvarado",
+      "LPK",
+      "appendicit",
+      "Laparoskopisk",
+      "purulent",
+      "perforation",
+      "Oxikodon",
+      "agraffer"
+    ]
+  },
+  {
+    "id": "kirurgi-02",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Ihållande molande smärta i höger övre buk sedan två dygn, illamående efter fettrik mat. Aktuellt: 58-årig kvinna, feber 38,6 och frossa i natt. Status: Öm i epigastriet med positivt Murphys tecken, ingen peritonit. Prov: CRP 156, LPK 13,2, ALP och bilirubin måttligt förhöjda. Ultraljud visar gallblåsa med förtjockad vägg och konkrement, ingen dilatation av gallvägarna. Bedömning: Akut kolecystit utan tecken till gallgångssten. Åtgärd: Vätska, Cefuroxim och Metronidazol intravenöst. Kolecystektomi planeras inom 48 timmar. Smärtlindring med Morfin vid behov, fasta till operation. Information om att kontakta vid tilltagande smärta eller hög feber.",
+    "hardWords": [
+      "epigastriet",
+      "frossa",
+      "peritonit",
+      "ALP",
+      "Ultraljud",
+      "förtjockad",
+      "konkrement",
+      "dilatation",
+      "kolecystit",
+      "gallgångssten",
+      "Cefuroxim",
+      "Metronidazol",
+      "intravenöst",
+      "Kolecystektomi"
+    ]
+  },
+  {
+    "id": "kirurgi-03",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Utbuktning i höger ljumske som ömmar vid lyft, känd sedan ett halvår. Aktuellt: 47-årig man, ingen smärta i vila, inga tarmbesvär. Bukväggen bedöms ha en defekt medialt om kärlknippet. Status: Reponerbart bråck utan rodnad, buken mjuk och oöm. Bedömning: Ljumskbråck utan tecken till inkarceration. Åtgärd: Öppet bråckplastik med nät i dagkirurgi, lokalbedövning och sedering. Peroperativt fanns en indirekt bråcksäck som lossades från sädessträngen. Postoperativt Paracetamol och Ibuprofen, ingen tunga lyft på fyra veckor. Information om att söka vid svullnad, feber eller tilltagande smärta. Kontroll endast vid besvär.",
+    "hardWords": [
+      "kärlknippet",
+      "medialt",
+      "indirekt",
+      "Reponerbart",
+      "inkarceration",
+      "bråckplastik",
+      "dagkirurgi",
+      "lokalbedövning",
+      "sedering",
+      "Peroperativt",
+      "bråcksäck",
+      "sädessträngen"
+    ]
+  },
+  {
+    "id": "kirurgi-04",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Rodnad, svullnad och molande värk på vänster underarm sedan fyra dagar, tilltagande. Aktuellt: 35-årig kvinna, ingen feber hemma, tidigare frisk. Status: Ett tre centimeter stort, varmt och fluktuerande infiltrat med central blåaktig hud. Prov: CRP 42, LPK 9,8. Bedömning: Subkutan abscess utan tecken till utbredd cellulit. Åtgärd: Incision och dränage under lokalbedövning, rikligt med pus tömdes och kaviteten spolades med koksalt. Drän kvar i två dagar. Flucloxacillin i sju dagar med tabletter. Omläggning varje dag och sårkontroll om tre dagar. Information om att söka vid feber, tilltagande rodnad eller om såret inte läker.",
+    "hardWords": [
+      "fluktuerande",
+      "infiltrat",
+      "Subkutan",
+      "abscess",
+      "cellulit",
+      "Incision",
+      "dränage",
+      "kaviteten",
+      "koksalt",
+      "Drän",
+      "Flucloxacillin",
+      "Omläggning"
+    ]
+  },
+  {
+    "id": "kirurgi-05",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Buksmärta, kräkningar och utebliven gasavgång sedan två dagar. Aktuellt: 66-årig kvinna, opererad för appendicit för tio år sedan. Kräkts tre gånger, ingen avföring. Status: Buken spänd och tympanitisk, öm utan peritonit, inga tarmljud. Prov: CRP 24, LPK 11, kreatinin 108, kalium 3,4. Röntgen översikt visar utspända tunntarmsslingor med luftvätskenivåer. Bedömning: Mekanisk tunntarmsileus, misstänkt adherenser. Åtgärd: Fastande, ventrikelsond på sug och intravenös vätska med elektrolyttillägg. Kontroll av buk och elektrolyter var sjätte timme. Operation vid utebliven förbättring eller tecken till ischemi. Information till patienten om att inte äta eller dricka.",
+    "hardWords": [
+      "gasavgång",
+      "tympanitisk",
+      "peritonit",
+      "tunntarmsslingor",
+      "luftvätskenivåer",
+      "tunntarmsileus",
+      "adherenser",
+      "ventrikelsond",
+      "elektrolyttillägg",
+      "elektrolyter",
+      "ischemi"
+    ]
+  },
+  {
+    "id": "kirurgi-06",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Skållning av höger hand och underarm vid matlagning, söker akut. Aktuellt: 31-årig kvinna, skadan uppstod för två timmar sedan, inga andra skador. Status: Ytlig och delvis djup brännskada över handryggen och handleden, sammanlagt ungefär tre procent av kroppsytan. Blåsor och kraftig rodnad, god kapillär återfyllnad. Bedömning: Partiell brännskada utan cirkulationspåverkan. Åtgärd: Sårvård med koksalt och brännsårsförband, Paracetamol och Oxikodon mot smärta, stelkrampsskydd kontrollerat. Högläge och rörlighetsträning. Återbesök om två dagar för förbandsbyte och bedömning av läkning. Information om att söka vid feber, tilltagande smärta eller om det kommer grumligt sekret.",
+    "hardWords": [
+      "Skållning",
+      "brännskada",
+      "kroppsytan",
+      "kapillär återfyllnad",
+      "Partiell",
+      "cirkulationspåverkan",
+      "brännsårsförband",
+      "stelkrampsskydd",
+      "Högläge",
+      "rörlighetsträning",
+      "förbandsbyte",
+      "sekret"
+    ]
+  },
+  {
+    "id": "kirurgi-07",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Utbuktning i ärret efter tidigare operation i bukväggen, obehag vid hosta. Aktuellt: 55-årig man, opererad för tarmvred för två år sedan med medellinjesnitt. Ingen smärta i vila. Status: Ett fem centimeter brett ärrbråck ovan naveln, reponerbart, ingen rodnad. Bedömning: Ventralt bråck utan inkarceration. Åtgärd: Planerad operation med nätplastik, preoperativ bedömning bokas. Viktnedgång och rökstopp rekommenderas före operationen eftersom det minskar risken för recidiv. Information om att söka akut vid smärta, hård knöl eller kräkning. Kontroll på kirurgmottagningen om sex veckor.",
+    "hardWords": [
+      "tarmvred",
+      "medellinjesnitt",
+      "reponerbart",
+      "Ventralt",
+      "inkarceration",
+      "nätplastik",
+      "preoperativ",
+      "recidiv",
+      "kirurgmottagningen"
+    ]
+  },
+  {
+    "id": "kirurgi-08",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Skärande smärta vid avföring och lite färskt blod på pappret sedan tre veckor. Aktuellt: 29-årig man, hård avföring, förstoppning sedan en månad. Ingen viktnedgång. Status: Spänd sfinkter, en ytlig fissur dorsalt i analkanalen, ingen palpabel resistens. Proktoskopi utan tecken till hemorrojder. Bedömning: Akut analfissur, troligen utlöst av förstoppning. Åtgärd: Bulkmedel och laktulos, sittbad två gånger dagligen. Salva med glyceryltrinitrat för att minska sfinkterspasm. Information om att öka fiber och vätska samt att söka om besvären kvarstår efter sex veckor. Kontroll vid behov.",
+    "hardWords": [
+      "sfinkter",
+      "fissur",
+      "dorsalt",
+      "analkanalen",
+      "palpabel",
+      "Proktoskopi",
+      "hemorrojder",
+      "analfissur",
+      "Bulkmedel",
+      "laktulos",
+      "sittbad",
+      "glyceryltrinitrat",
+      "sfinkterspasm"
+    ]
+  },
+  {
+    "id": "kirurgi-09",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Cykelolycka med fall mot styret, smärta i vänster övre buk och svindel. Aktuellt: 19-årig man, vaken och orienterad, ingen huvudskada. Status: BT 108/64, puls 104, blek och kallsvettig. Ömhet och guarding i vänster hypokondrium. Prov: Hb 98, LPK 14,6, CRP 12. DT buk med kontrast visar en grad III-skada i mjälten med litet hematom men ingen aktiv blödning. Bedömning: Miltruptur, hemodynamiskt stabil. Åtgärd: Inläggs på kirurgavdelning för observation, fastande och intravenös vätska. Kontroll av Hb var fjärde timme, DT om sex timmar. Operation vid fall i Hb eller cirkulationspåverkan. Information om att inte lyfta tungt på sex veckor.",
+    "hardWords": [
+      "guarding",
+      "hypokondrium",
+      "hematom",
+      "DT buk",
+      "mjälten",
+      "Miltruptur",
+      "hemodynamiskt",
+      "kirurgavdelning",
+      "cirkulationspåverkan"
+    ]
+  },
+  {
+    "id": "kirurgi-10",
+    "area": "kirurgi",
+    "text": "Kontaktorsak: Svullnad och smärta vid svansbenet sedan en vecka, nu rodnad och värk vid sittande. Aktuellt: 27-årig man, tidigare besvär på samma ställe för ett år sedan. Status: En ömmande, fluktuerande resistens i interglutealvecket, omgivande cellulit. Prov: CRP 58, LPK 12,1. Bedömning: Pilonidalabscess utan tecken till systemisk påverkan. Åtgärd: Incision och dränage i lokalbedövning, pus skickas till odling. Kaviteten packas och lämnas att läka öppet. Antibiotika endast vid utbredd cellulit, tills vidare avvaktan. Sittring rekommenderas. Omläggning på vårdcentral varannan dag. Information om att söka vid feber eller tilltagande rodnad.",
+    "hardWords": [
+      "svansbenet",
+      "fluktuerande",
+      "interglutealvecket",
+      "cellulit",
+      "Pilonidalabscess",
+      "systemisk",
+      "odling",
+      "Kaviteten",
+      "Sittring"
+    ]
+  }
+]

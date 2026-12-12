@@ -1,0 +1,172 @@
+[
+  {
+    "id": "endokrin-01",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Törst, täta urintömningar och viktnedgång fem kilo på tre veckor. Aktuellt: 22-årig man, ingen hereditet. Status: Torra slemhinnor, andning med djupa suckar, lukt av aceton. Prov: B-glukos 24, ketoacidos med pH 7,18, bikarbonat 12, ketoner i urin tre plus. Bedömning: Nydiagnostiserad typ 1-diabetes med ketoacidos. Åtgärd: Intravenös vätska och insulininfusion enligt schema, kaliumtillskott. Övervakning på vårdavdelning. Information om egenmätning av blodsocker och hur insulinet trappas upp. Remiss till diabetesteam för utbildning. Kontroll av HbA1c om tre månader.",
+    "hardWords": [
+      "urintömningar",
+      "hereditet",
+      "aceton",
+      "ketoacidos",
+      "bikarbonat",
+      "ketoner",
+      "insulininfusion",
+      "kaliumtillskott",
+      "egenmätning",
+      "diabetesteam"
+    ]
+  },
+  {
+    "id": "endokrin-02",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Återbesök för typ 2-diabetes, tycker sig må bra men har gått upp fyra kilo. Aktuellt: Metformin 1000 mg två gånger dagligen sedan tre år. Status: BT 142/86, BMI 32, ingen fotsår, normal fotpuls. Prov: HbA1c 68, kreatinin 92, eGFR 72, LDL 3,4, urinealbumin/kreatinin lätt förhöjt. Bedömning: Otillräcklig glykemisk kontroll trots metformin. Åtgärd: Lägger till Semaglutid veckovis och fortsätter metformin. Statin höjs till Atorvastatin 40 mg. Information om bukbesvär och om att kontrollera blodsocker vid sjukdom. Fotkontroll och ögonbottenundersökning bokas.",
+    "hardWords": [
+      "fotsår",
+      "fotpuls",
+      "HbA1c",
+      "eGFR",
+      "urinealbumin",
+      "glykemisk",
+      "Semaglutid",
+      "Statin",
+      "Atorvastatin",
+      "ögonbottenundersökning"
+    ]
+  },
+  {
+    "id": "endokrin-03",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Trötthet, frusenhet och förstoppning sedan ett halvår, har gått upp i vikt. Aktuellt: 45-årig kvinna, ingen tidigare sköldkörtelsjukdom. Status: Torr hud, långsamma reflexer, lätt förstorad sköldkörtel utan knöl. Prov: TSH 18, fritt T4 lågt, anti-TPO förhöjt, Hb 118. Bedömning: Primär hypotyreos, sannolikt autoimmun tyreoidit. Åtgärd: Levotyroxin 50 mikrogram dagligen, tas på fastande mage. Kontroll av TSH efter sex till åtta veckor för dosjustering. Information om att dosen ofta behöver ökas successivt. Ny kontroll vid symtom.",
+    "hardWords": [
+      "frusenhet",
+      "sköldkörtelsjukdom",
+      "sköldkörtel",
+      "TSH",
+      "fritt T4",
+      "anti-TPO",
+      "hypotyreos",
+      "tyreoidit",
+      "Levotyroxin",
+      "dosjustering"
+    ]
+  },
+  {
+    "id": "endokrin-04",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Hjärtklappning, darrningar och viktnedgång trots god aptit sedan två månader. Aktuellt: 38-årig kvinna, irritabilitet och sömnproblem. Status: Finvibrerande tremor, varm och fuktig hud, lätt förstorad tyreoidea, inga ögonbesvär. Prov: TSH mindre än 0,01, fritt T4 42, T3 högt, TRAb positivt. Bedömning: Graves sjukdom med tyreotoxikos. Åtgärd: Metimazol 20 mg dagligen, Propranolol mot symtom. Information om feber och halsont eftersom metimazol kan ge agranulocytos. Kontroll av T4 och leverprover efter tre veckor. Remiss till tyreoideakirurgi diskuteras.",
+    "hardWords": [
+      "Finvibrerande",
+      "tremor",
+      "tyreoidea",
+      "TRAb",
+      "Graves sjukdom",
+      "tyreotoxikos",
+      "Metimazol",
+      "Propranolol",
+      "agranulocytos",
+      "tyreoideakirurgi"
+    ]
+  },
+  {
+    "id": "endokrin-05",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Uttalad trötthet, yrsel vid resning och viktminskning sedan två månader. Aktuellt: 52-årig man, illamående och salt sug. Status: BT 96/58, hyperpigmentering i handflator och slemhinnor, ingen feber. Prov: Natrium 128, kalium 5,6, kortisol mycket lågt klockan åtta, ACTH högt. Synacthen-test visar utebliven kortisolstegring. Bedömning: Primär binjurebarksvikt. Åtgärd: Hydrokortison morgon och tidig eftermiddag, Fludrokortison tilläggs. Dosökning vid feber och sjukdom enligt sjukvårdsplan. Information om akutkort och att söka vid kräkning eller svår trötthet.",
+    "hardWords": [
+      "hyperpigmentering",
+      "slemhinnor",
+      "kortisol",
+      "ACTH",
+      "Synacthen-test",
+      "binjurebarksvikt",
+      "Hydrokortison",
+      "Fludrokortison",
+      "sjukvårdsplan",
+      "akutkort"
+    ]
+  },
+  {
+    "id": "endokrin-06",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Viktuppgång kring bålen, lätta blåmärken och muskelsvaghet sedan ett år. Aktuellt: 41-årig kvinna, blodtrycksbehandlad, inga tidigare frakturer och ökad törst. Status: Bukfetma med tunna armar och ben, månansikte, striae på buken, inga synfältsbortfall. BT 158/96. Prov: Nattligt kortisol högt, dexametasonsuppression utan hämning, ACTH normalt. MR hypofys visar ett mikroadenom. Bedömning: Cushings sjukdom med hypofysadenom. Åtgärd: Remiss till neurokirurgi för transsfenoidal operation. Information om blodsockerkontroll och benhälsa. Kontroll av kortisol efter operation.",
+    "hardWords": [
+      "Bukfetma",
+      "månansikte",
+      "striae",
+      "dexametasonsuppression",
+      "synfältsbortfall",
+      "hypofys",
+      "mikroadenom",
+      "hypofysadenom",
+      "transsfenoidal",
+      "neurokirurgi"
+    ]
+  },
+  {
+    "id": "endokrin-07",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Upptäckt förhöjt kalcium vid rutinprov, inga besvär. Aktuellt: 63-årig kvinna, tidigare njursten, behandlas för osteoporos. Status: I övrigt ua, inga palpabla knölar på halsen och normala synfält. Prov: Kalcium 2,78 joniserat, PTH 12, fosfat lågt, kreatinin 88, D-vitamin 48. Skelettdensitometri visar T-score minus 2,8 i ländryggen. Bedömning: Primär hyperparatyreoidism med påverkan på skelettet. Åtgärd: Remiss till endokrinkirurgi för paratyreoideakirurgi. Information om att dricka rikligt och undvika kalciumtillskott. Kontroll av kalcium och PTH efter operation.",
+    "hardWords": [
+      "palpabla",
+      "joniserat",
+      "PTH",
+      "fosfat",
+      "Skelettdensitometri",
+      "T-score",
+      "hyperparatyreoidism",
+      "endokrinkirurgi",
+      "paratyreoideakirurgi",
+      "kalciumtillskott"
+    ]
+  },
+  {
+    "id": "endokrin-08",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Successiv förstoring av händer och fötter, skor och ringar passar inte längre. Aktuellt: 48-årig man, snarkning, svettningar, trötthet och ledvärk. Status: Grova anletsdrag, förstorad underkäke, bitlägesförändring, inga synfältsbortfall. Prov: IGF-1 kraftigt förhöjt, glukossuppressionstest visar utebliven sänkning av tillväxthormon. MR hypofys visar ett makroadenom på 16 millimeter. Bedömning: Akromegali orsakad av hypofysadenom. Åtgärd: Remiss till neurokirurgi, transsfenoidal resektion planeras. Information om att sömnapné och blodsocker behöver följas. Kontroll av IGF-1 tre månader efter operation.",
+    "hardWords": [
+      "bitlägesförändring",
+      "IGF-1",
+      "glukossuppressionstest",
+      "tillväxthormon",
+      "makroadenom",
+      "Akromegali",
+      "hypofysadenom",
+      "sömnapné",
+      "transsfenoidal",
+      "resektion"
+    ]
+  },
+  {
+    "id": "endokrin-09",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Handledsfraktur efter fall i hemmet, utredning av bentäthet. Aktuellt: 69-årig kvinna, tidig menopaus vid 45 år, låg kroppsvikt. Status: Läkt fraktur, kyfotisk hållning, längden minskad fyra centimeter. Prov: Kalcium och D-vitamin normala, PTH normalt, TSH normalt. Densitometri visar T-score minus 3,1 i höftleden. Bedömning: Svår osteoporos med hög frakturrisk. Åtgärd: Alendronsyra veckovis, kalcium och D-vitamin dagligen. Information om att ta tabletten på fastande mage och sitta upprätt en halvtimme efter. Fysisk aktivitet med belastning rekommenderas. Ny densitometri om två år.",
+    "hardWords": [
+      "bentäthet",
+      "menopaus",
+      "kyfotisk",
+      "Densitometri",
+      "T-score",
+      "höftleden",
+      "osteoporos",
+      "frakturrisk",
+      "Alendronsyra"
+    ]
+  },
+  {
+    "id": "endokrin-10",
+    "area": "endokrin",
+    "text": "Kontaktorsak: Utebliven menstruation i sex månader och mjölkutsöndring från brösten. Aktuellt: 27-årig kvinna, inga graviditeter, tar inga mediciner. Status: Uttryckbar mjölk i båda brösten, normal synskärpa. Prov: Prolaktin 2600, TSH normalt, graviditetstest negativt. MR hypofys visar ett prolaktinom på nio millimeter. Bedömning: Hyperprolaktinemi orsakad av prolaktinom. Åtgärd: Kabergolin en gång i veckan, dosen titreras mot prolaktinvärdet. Information om att fertiliteten kan återkomma snabbt, preventivmedel diskuteras. Kontroll av prolaktin efter sex veckor och MR om ett år.",
+    "hardWords": [
+      "mjölkutsöndring",
+      "Uttryckbar",
+      "synskärpa",
+      "Prolaktin",
+      "graviditetstest",
+      "prolaktinom",
+      "Hyperprolaktinemi",
+      "Kabergolin",
+      "titreras",
+      "fertiliteten",
+      "preventivmedel"
+    ]
+  }
+]

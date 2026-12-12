@@ -1,0 +1,166 @@
+[
+  {
+    "id": "provsvar-01",
+    "area": "provsvar",
+    "text": "Frågeställning: Trötthet och blekhet. Svar: Hb 98 g/L, MCV 74 fL, ferritin 6 mikrogram/L, transferrinmättnad 8 procent. LPK och trombocyter normala, CRP 3. Bedömning: Mikrocytär anemi förenlig med järnbrist. Åtgärd: Järntabletter 100 mg dagligen i tre månader, tas med C-vitamin och utan kaffe. Nytt Hb och ferritin efter två månader. Utredning av blödningskälla påbörjas, avföringsprov för ockult blod beställs. Gastroskopi övervägs vid kvarstående anemi trots behandling. Kommentar: Hb under referensområdet och järnmättnaden låg, förenligt med pågående blodförlust.",
+    "hardWords": [
+      "MCV",
+      "ferritin",
+      "transferrinmättnad",
+      "LPK",
+      "trombocyter",
+      "Mikrocytär anemi",
+      "järnbrist",
+      "ockult blod",
+      "Gastroskopi",
+      "blödningskälla"
+    ]
+  },
+  {
+    "id": "provsvar-02",
+    "area": "provsvar",
+    "text": "Frågeställning: Viktnedgång och hjärtklappning. Svar: TSH 0,02 mIE/L, fritt T4 32 pmol/L, T3 förhöjt. Anti-TPO negativt. Bedömning: Tyreotoxikos, sannolikt Graves sjukdom. Åtgärd: Remiss till endokrinmottagning. Betablockerare sätts in mot hjärtklappning och tremor. TRAb beställs för att bekräfta Graves. Information om att rökstopp minskar risken för ögonsymtom. Ny provtagning om fyra veckor. Patienten avråds från jodhaltiga kosttillskott innan behandling är planerad. Kommentar: Fritt T4 är kraftigt förhöjt, TSH suppressivt, vilket stöder tyreoideastimulerande antikroppar.",
+    "hardWords": [
+      "TSH",
+      "fritt T4",
+      "T3",
+      "Anti-TPO",
+      "Tyreotoxikos",
+      "Graves sjukdom",
+      "endokrinmottagning",
+      "Betablockerare",
+      "TRAb",
+      "ögonsymtom",
+      "jodhaltiga kosttillskott"
+    ]
+  },
+  {
+    "id": "provsvar-03",
+    "area": "provsvar",
+    "text": "Frågeställning: Kontroll av blodsocker. Svar: HbA1c 62 mmol/mol, fasteglukos 8,9 mmol/L, eGFR 88, kreatinin 79, albumin-kreatinin-kvot 2,1 mg/mmol. Bedömning: Typ 2-diabetes med lindrig albuminuri. Åtgärd: Metformin 500 mg två gånger dagligen, trappas upp efter två veckor. Blodtrycksmål under 130/80, kontroll av blodtryck vid nästa besök. Remiss till ögonbottenfotografering och fotstatus. Information om kost och motion, samt om att HbA1c ska följas var tredje månad. Ny kontakt vid hypoglykemi. Kommentar: Njurfunktionen är lindrigt nedsatt, albuminurin kräver upprepad kontroll om tre månader.",
+    "hardWords": [
+      "HbA1c",
+      "fasteglukos",
+      "eGFR",
+      "kreatinin",
+      "albumin-kreatinin-kvot",
+      "albuminuri",
+      "Metformin",
+      "ögonbottenfotografering",
+      "hypoglykemi"
+    ]
+  },
+  {
+    "id": "provsvar-04",
+    "area": "provsvar",
+    "text": "Frågeställning: Bedömning av blodfetter. Svar: Totalkolesterol 6,8 mmol/L, LDL 4,9, HDL 1,0, triglycerider 2,4. Ingen tidigare hjärt-kärlsjukdom, röker inte, blodtryck 138/86. Bedömning: Förhöjt LDL, måttligt förhöjda triglycerider. Åtgärd: Livsstilsråd kring fett, fiber och motion i tre månader innan beslut om statin. Risken bedöms med SCORE2. Information om att ärftlighet spelar roll och att patienten kan höra av sig vid bröstsmärta. Ny provtagning om tre månader. Kommentar: Förhöjningen bedöms som måttlig, livsstilsförändring prövas först.",
+    "hardWords": [
+      "Totalkolesterol",
+      "LDL",
+      "HDL",
+      "triglycerider",
+      "hjärt-kärlsjukdom",
+      "statin",
+      "SCORE2",
+      "ärftlighet"
+    ]
+  },
+  {
+    "id": "provsvar-05",
+    "area": "provsvar",
+    "text": "Frågeställning: Förhöjda levervärden. Svar: ALAT 2,8 mikrokat/L, ASAT 1,9, GT 3,4, ALP 1,1, bilirubin normalt. Hb och trombocyter normala. Bedömning: Lindrig leverpåverkan, oklart orsak. Åtgärd: Uteslut alkohol och läkemedel som kan påverka levern, gå igenom kosttillskott. Utredning med hepatit B och C, autoimmuna markörer och ultraljud av levern. Ny provtagning om sex veckor. Patienten informeras om att lindriga förhöjningar ofta normaliseras men att utredning behövs. Kommentar: ALAT dominerar bilden, normalt GT talar emot alkohol som orsak.",
+    "hardWords": [
+      "ALAT",
+      "ASAT",
+      "GT",
+      "ALP",
+      "bilirubin",
+      "leverpåverkan",
+      "autoimmuna markörer",
+      "hepatit B och C"
+    ]
+  },
+  {
+    "id": "provsvar-06",
+    "area": "provsvar",
+    "text": "Frågeställning: Kontroll av njurfunktion. Svar: Kreatinin 142 mikromol/L, eGFR 41 mL/min, kalium 5,4, natrium 138, bikarbonat 21. Urin visar proteinuri 1+. Bedömning: Kronisk njursjukdom stadium 3b med lindrig hyperkalemi. Åtgärd: Undvik NSAID och volymdepletion. Blodtrycksmål under 130/80, ACE-hämmare övervägs efter ny kaliumkontroll. Dietist för råd om kalium och protein. Ny kontroll av elektrolyter om två veckor, remiss till njurmottagning vid fortsatt försämring. Kommentar: Kalium är förhöjt men stabilt, EKG utan förändringar akut.",
+    "hardWords": [
+      "Kreatinin",
+      "eGFR",
+      "kalium",
+      "natrium",
+      "bikarbonat",
+      "proteinuri",
+      "hyperkalemi",
+      "volymdepletion",
+      "ACE-hämmare",
+      "elektrolyter"
+    ]
+  },
+  {
+    "id": "provsvar-07",
+    "area": "provsvar",
+    "text": "Frågeställning: Feber och hosta. Svar: CRP 84 mg/L, LPK 12,4, neutrofila 9,1, Hb 131. Prokalcitonin inte förhöjt. Bedömning: Måttligt förhöjd inflammationsmarkör, förenligt med nedre luftvägsinfektion. Åtgärd: Klinisk bedömning avgör antibiotika. Vid misstanke om pneumoni beställs lungröntgen. Symtomatisk behandling med paracetamol och vätska. Ny kontakt vid försämring, andnöd eller feber över fyra dagar. Kontroll av CRP om tre dagar vid kvarstående besvär. Kommentar: Prokalcitoninet är inte förhöjt, vilket talar emot allvarlig bakteriell infektion.",
+    "hardWords": [
+      "CRP",
+      "LPK",
+      "neutrofila",
+      "Prokalcitonin",
+      "inflammationsmarkör",
+      "nedre luftvägsinfektion",
+      "pneumoni",
+      "lungröntgen"
+    ]
+  },
+  {
+    "id": "provsvar-08",
+    "area": "provsvar",
+    "text": "Frågeställning: Utredning av muskelvärk och trötthet. Svar: 25-OH-vitamin D 28 nmol/L, kalcium 2,28, albumin 40, PTH 6,8, fosfat 1,0. Bedömning: Vitamin D-brist med sekundär hyperparatyreoidism. Åtgärd: Kolekalciferol 1600 IE dagligen i tre månader, därefter underhåll under vinterhalvåret. Ny kontroll av vitamin D, kalcium och PTH efter tre månader. Information om att solexponering och fet fisk hjälper men sällan räcker. Överväg bentäthetsmätning om bristen varit långvarig. Kommentar: Bristen förklarar tröttheten, PTH stiger som kompensation.",
+    "hardWords": [
+      "25-OH-vitamin D",
+      "kalcium",
+      "PTH",
+      "fosfat",
+      "sekundär hyperparatyreoidism",
+      "Kolekalciferol",
+      "vinterhalvåret",
+      "solexponering",
+      "bentäthetsmätning"
+    ]
+  },
+  {
+    "id": "provsvar-09",
+    "area": "provsvar",
+    "text": "Frågeställning: Prostatakontroll. Svar: PSA 6,2 mikrogram/L, fritt PSA 12 procent, prostatavolym 45 ml vid ultraljud. Bedömning: Måttligt förhöjt PSA, oklart om benign hyperplasi eller cancer. Åtgärd: Diskuterar biopsi och MR av prostata med patienten, som vill avvakta två månader. Nytt PSA om sex veckor, undvik utlösning och cykling två dygn före provet. Information om att förhöjning även kan bero på infektion eller godartad förstoring. Kommentar: Förhöjningen kan vara tillfällig, provet tas om efter två månader.",
+    "hardWords": [
+      "Prostatakontroll",
+      "PSA",
+      "fritt PSA",
+      "prostatavolym",
+      "benign hyperplasi",
+      "biopsi",
+      "MR av prostata",
+      "utlösning",
+      "godartad förstoring"
+    ]
+  },
+  {
+    "id": "provsvar-10",
+    "area": "provsvar",
+    "text": "Frågeställning: Dysuri och täta trängningar. Svar: Urinodling visar E. coli över 100 000 CFU/ml, resistensbestämning känslig för pivmecillinam och nitrofurantoin, resistent mot trimetoprim. Urinsticka positiv för nitrit och leukocyter. Bedömning: Nedre urinvägsinfektion utan tecken på pyelonefrit. Åtgärd: Pivmecillinam 200 mg tre gånger dagligen i fem dagar. Rikligt med vätska. Ny odling endast vid recidiv eller kvarstående symtom. Information om att feber och flankömhet ska föranleda ny kontakt. Kontroll av symtom efter avslutad kur.",
+    "hardWords": [
+      "Dysuri",
+      "trängningar",
+      "Urinodling",
+      "CFU/ml",
+      "resistensbestämning",
+      "pivmecillinam",
+      "nitrofurantoin",
+      "trimetoprim",
+      "nitrit",
+      "leukocyter",
+      "pyelonefrit",
+      "flankömhet"
+    ]
+  }
+]

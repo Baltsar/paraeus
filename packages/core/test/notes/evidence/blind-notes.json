@@ -1,0 +1,411 @@
+[
+ {
+  "id": "n01",
+  "type": "Vårdcentral läkare, hypertoni/diabetes",
+  "date": "2026-03-12",
+  "text": "Anamnes: 62-årig man med känd hypertoni och typ 2-diabetes, kommer på årskontroll. Mår bra. Inga yrsel- eller bröstsmärtebesvär. Tar Enalapril 10 mg x 2 och Metformin 1000 mg x 2. Egenmätt BT hemma 135-145/85. Något ökad törst senaste månaden.\nStatus: BT 148/88, puls 72 reg. Vikt 94 kg, BMI 29. Cor: rena toner, inga bi-ljud. Pulm: normalt andningsljud bilat. Fotstatus: normal känsel vid monofilamenttest, palpabla pulsar.\nProvsvar: HbA1c 58 mmol/mol (tidigare 52). Kreatinin 84, eGFR 85. LDL 3,1. U-albumin/kreatinin normalt.\nBedömning: Hypertoni ej helt välinställd. Diabetes med måttligt förhöjt långtidssocker.\nÅtgärd: Enalapril ökas till 20 mg x 1. Remiss till diabetessjuksköterska. Ny BT-kontroll om 4 v. Livsstilsråd. Start Atorvastatin 20 mg.",
+  "hardWords": [
+   "Anamnes",
+   "hypertoni",
+   "Enalapril",
+   "Metformin",
+   "BT",
+   "reg",
+   "Cor",
+   "bi-ljud",
+   "Pulm",
+   "bilat",
+   "monofilamenttest",
+   "palpabla",
+   "HbA1c",
+   "Kreatinin",
+   "eGFR",
+   "LDL",
+   "U-albumin/kreatinin",
+   "Atorvastatin"
+  ],
+  "places": [
+   "blodkärl",
+   "njurar",
+   "fötter"
+  ],
+  "questions": [
+   "Hur högt ska mitt blodtryck vara och när är det bra nog?",
+   "Vad betyder att mitt långtidssocker har stigit, och behöver jag fler tabletter?",
+   "Vad gör den nya kolesterolmedicinen och vilka biverkningar ska jag se upp för?"
+  ]
+ },
+ {
+  "id": "n02",
+  "type": "Vårdcentral sjuksköterska, telefonrådgivning",
+  "date": "2026-02-04",
+  "text": "Telefonrådgivning. Patient ringer angående hosta sedan 5 dygn, nu även feber 38,6 och ont vid djupandning på vänster sida. Ingen andnöd i vila. Ingen blodig upphostning. Saturation ej mätbar via telefon. Tidigare frisk, ej rökare. Använder inga läkemedel.\nBedömning: Misstänkt nedre luftvägsinfektion, behov av läkarbedömning inom 24 h. Enligt SBAR och lokal triage prioritet gul. Patienten har ej tidigare haft pneumoni.\nÅtgärd: Bokad tid hos läkare i morgon kl 09.10. Råd om vätskeintag, Paracetamol vid feber och smärta, max 4 g/dygn. Instruerad att kontakta 1177 eller söka akut vid tilltagande andnöd, förvirring eller bröstsmärta. Patienten uppger att hen förstått råden. Återkoppling vid behov.",
+  "hardWords": [
+   "Saturation",
+   "SBAR",
+   "triage",
+   "prioritet gul",
+   "pneumoni",
+   "Återkoppling"
+  ],
+  "places": [
+   "lungor",
+   "vänster sida av bröstkorgen"
+  ],
+  "questions": [
+   "Är det en lunginflammation och behöver jag antibiotika?",
+   "Hur länge får jag ha feber innan jag ska söka akut?",
+   "Hur mycket Paracetamol får jag ta, och går det att kombinera med annan medicin?"
+  ]
+ },
+ {
+  "id": "n03",
+  "type": "Akutmottagning, bröstsmärta",
+  "date": "2026-05-19",
+  "text": "Anamnes: 58-årig kvinna söker pga tryckande smärta centralt i bröstet sedan 2 h, utstrålning mot vänster arm och käke. Illamående, kallsvettning. Debut i vila. Hypertoni, ingen känd kranskärlssjukdom. Hereditet för hjärtinfarkt (far, 61 år).\nStatus: AT opåverkad. BT 162/94, puls 88, SpO2 97 % utan syrgas. Cor: regelbunden rytm, inga blåsljud. Pulm: ua. Buk: mjuk, oöm.\nEKG: sinusrytm, ST-sänkning 1 mm V4-V6, inga ST-höjningar.\nTrop T 18 ng/L kl 14.05, upprepas kl 17.05.\nBedömning: Misstänkt NSTEMI/instabil angina, DD lungemboli, aortadissektion mindre sannolikt.\nÅtgärd: ASA 300 mg po, Nitroglycerin sublingualt med viss effekt. Inläggs på hjärtavdelning för observation och telemetri. Kardiologkonsult beställd.",
+  "hardWords": [
+   "Anamnes",
+   "pga",
+   "kranskärlssjukdom",
+   "Hereditet",
+   "AT opåverkad",
+   "SpO2",
+   "Cor",
+   "Pulm",
+   "ua",
+   "Buk",
+   "ST-sänkning",
+   "V4-V6",
+   "Trop T",
+   "NSTEMI",
+   "instabil angina",
+   "DD",
+   "lungemboli",
+   "aortadissektion",
+   "ASA",
+   "po",
+   "Nitroglycerin",
+   "sublingualt",
+   "telemetri",
+   "Kardiologkonsult"
+  ],
+  "places": [
+   "bröst",
+   "vänster arm",
+   "käke",
+   "hjärta"
+  ],
+  "questions": [
+   "Har jag fått en hjärtinfarkt eller är det något annat?",
+   "Vilka fler prover och undersökningar behöver göras medan jag ligger inne?",
+   "Vad ska jag undvika eller göra om smärtan kommer tillbaka hemma?"
+  ]
+ },
+ {
+  "id": "n04",
+  "type": "Röntgensvar, DT buk",
+  "date": "2026-08-27",
+  "text": "Undersökning: DT buk med intravenös kontrast, portavenös fas. Remisshänvisning: buksmärta höger fossa, CRP 140, misstänkt appendicit.\nJämförelse: Ingen tidigare undersökning.\nFynd: Appendix är uppsvälld, 11 mm i diameter, med förtjockad vägg och omgivande fettinfiltration. Enstaka lymfkörtlar ileocekalt, upp till 9 mm, bedöms reaktiva. Ingen fri luft. Ingen abscess. En appendikolit ses i basen. Lever, gallvägar, pankreas, mjälte och njurar utan anmärkning förutom cystisk förändring 12 mm i vänster njure, förenlig med enkel cysta Bosniak I. Uterus och adnexa utan påtaglig patologi. Inga fria vätskansamlingar i lilla bäckenet.\nSlutsats: Akut appendicit utan perforation. Bifynd: Njurcysta, ingen uppföljning behövs.",
+  "hardWords": [
+   "DT",
+   "portavenös fas",
+   "fossa",
+   "CRP",
+   "appendicit",
+   "fettinfiltration",
+   "ileocekalt",
+   "reaktiva",
+   "abscess",
+   "appendikolit",
+   "gallvägar",
+   "pankreas",
+   "Uterus",
+   "adnexa",
+   "patologi",
+   "Bosniak I",
+   "perforation",
+   "Bifynd"
+  ],
+  "places": [
+   "blindtarmen",
+   "nedre högra buken"
+  ],
+  "questions": [
+   "Betyder det här att jag behöver opereras direkt?",
+   "Har blindtarmen brustit, och vad innebär det att det inte finns någon perforation?",
+   "Är cystan i njuren farlig och behöver den kontrolleras?"
+  ]
+ },
+ {
+  "id": "n05",
+  "type": "Ortopedi, knä",
+  "date": "2026-06-09",
+  "text": "Anamnes: 47-årig man, vridtrauma höger knä vid fotboll för 3 v sedan. Omedelbar svullnad, upplevt låsning vid sträckning. Kan belasta men känner instabilitet i trappor.\nStatus: Hydrops +, ROM 10-110 grader, smärtsam extension. Lachman negativ, främre lådfenomen neg. McMurray positiv medialt, ömhet över mediala ledspringan. Inga tecken på kollateralligamentskada. Neurovaskulärt intakt.\nRtg: ua, ingen fraktur.\nBedömning: Misstänkt medial meniskskada, låsningssymtom.\nÅtgärd: MR höger knä beställd. Remiss till fysioterapi för avlastande träning, kryckor vid behov. Återbesök efter MR för ställningstagande till artroskopi med meniskresektion eller sutur. Sjukskrivning 50 % i 2 v.",
+  "hardWords": [
+   "Anamnes",
+   "vridtrauma",
+   "Hydrops",
+   "ROM",
+   "extension",
+   "Lachman",
+   "främre lådfenomen",
+   "McMurray",
+   "medialt",
+   "ledspringan",
+   "kollateralligamentskada",
+   "Neurovaskulärt",
+   "Rtg",
+   "ua",
+   "meniskskada",
+   "MR",
+   "artroskopi",
+   "meniskresektion",
+   "sutur"
+  ],
+  "places": [
+   "höger knä",
+   "menisk"
+  ],
+  "questions": [
+   "Är det en meniskskada, och behöver den opereras?",
+   "Hur mycket får jag belasta knät medan jag väntar på MR?",
+   "Hur lång tid tar det att komma tillbaka till fotboll och arbete?"
+  ]
+ },
+ {
+  "id": "n06",
+  "type": "Kardiologi, förmaksflimmer",
+  "date": "2026-09-15",
+  "text": "Anamnes: 71-årig man, känd paroxysmalt förmaksflimmer sedan 2023. Återbesök efter 3 mån på Apixaban. Upplever 1-2 episoder per månad av hjärtklappning, varaktighet 20-60 min, självterminerande. Ingen synkope. Lätt trötthet vid ansträngning, NYHA I-II. Ingen blödningsbenägenhet.\nStatus: Puls 64 reg, BT 128/76. Cor: rytmisk, inga blåsljud. Inga perifera ödem.\nEKG: sinusrytm, PQ 190 ms, QRS 96 ms.\nEkokardiografi: LVEF 55 %, LA-volym 38 ml/m2, lätt förstorad, ingen signifikant klaffsjukdom.\nLångtids-EKG 7 dygn: FF-börda 4 %, längsta episod 52 min, ingen paus.\nBedömning: Paroxysmalt FF, CHA2DS2-VASc 3. Symtomgivande, god frekvenskontroll.\nÅtgärd: Fortsatt Apixaban 5 mg x 2 och Metoprolol 50 mg x 1. Diskuterade ablation, patienten önskar avvakta. Kontroll om 6 mån.",
+  "hardWords": [
+   "Anamnes",
+   "paroxysmalt",
+   "Apixaban",
+   "självterminerande",
+   "synkope",
+   "NYHA I-II",
+   "reg",
+   "Cor",
+   "blåsljud",
+   "PQ 190 ms",
+   "QRS 96 ms",
+   "Ekokardiografi",
+   "LVEF",
+   "LA-volym",
+   "FF-börda",
+   "CHA2DS2-VASc",
+   "frekvenskontroll",
+   "Metoprolol",
+   "ablation"
+  ],
+  "places": [
+   "hjärta",
+   "förmak"
+  ],
+  "questions": [
+   "Varför behöver jag blodförtunnande medicin även om jag mår bra mellan attackerna?",
+   "Vad innebär en ablation och är den något för mig?",
+   "När ska jag söka akut vid hjärtklappning?"
+  ]
+ },
+ {
+  "id": "n07",
+  "type": "Hud, hudförändring",
+  "date": "2026-04-22",
+  "text": "Anamnes: 54-årig kvinna remitterad från vårdcentral pga pigmenterad förändring på vänster underben, upplevd tillväxt och klåda senaste 6 mån. Tidigare solbränna i ungdomen. Hereditet för malignt melanom hos syster.\nStatus: Dermatoskopi: 8 mm asymmetrisk pigmenterad macula, oregelbundet pigmentnätverk, blågrå områden centralt och atypiska kärl. ABCDE positiv. Övrig hudinspektion: multipla benigna naevi, solskadad hud på dekolletage med några aktiniska keratoser.\nBedömning: Misstänkt malignt melanom, DD dysplastiskt naevus.\nÅtgärd: Excision i lokalanestesi med 2 mm marginal, hel specimen till PAD. Suturer tas bort efter 14 dagar. Aktiniska keratoser behandlas med kryoterapi. Återbesök med PAD-svar.",
+  "hardWords": [
+   "Anamnes",
+   "pga",
+   "pigmenterad",
+   "Hereditet",
+   "malignt melanom",
+   "Dermatoskopi",
+   "macula",
+   "pigmentnätverk",
+   "atypiska kärl",
+   "ABCDE",
+   "benigna naevi",
+   "aktiniska keratoser",
+   "DD",
+   "dysplastiskt naevus",
+   "Excision",
+   "specimen",
+   "PAD",
+   "kryoterapi"
+  ],
+  "places": [
+   "vänster underben",
+   "hud"
+  ],
+  "questions": [
+   "Är det hudcancer, och när får jag veta säkert?",
+   "Hur stor risk är det att det har spridit sig?",
+   "Hur ska jag kontrollera min övriga hud och skydda den mot sol framöver?"
+  ]
+ },
+ {
+  "id": "n08",
+  "type": "Gynekologi, blödningsrubbning",
+  "date": "2026-07-03",
+  "text": "Anamnes: 49-årig kvinna, para 2, kommer pga tilltagande rikliga menstruationer och mellanblödningar senaste 6 mån. Cykel 24-26 dagar. Trötthet. Ingen smärta. Cellprov normalt för 2 år sedan. Ingen hormonell behandling. Inga graviditetsönskemål.\nStatus: Spekulum: portio slät, inga synliga förändringar, lätt blödning från cervikalkanalen. Palpation: uterus normalstor, mobil, ej öm. Adnexa palpatoriskt fria.\nUL vaginalt: endometrium 14 mm, flera intramurala myom, största 28 mm. Ovarier normala.\nLab: Hb 98 g/L, ferritin 9.\nBedömning: Menorragi och metrorragi, anemi sannolikt sekundär. DD endometriepolyp, hyperplasi.\nÅtgärd: Endometriebiopsi tagen. Ordination Järn po. Planerar hysteroskopi. Diskuterade hormonspiral som alternativ.",
+  "hardWords": [
+   "Anamnes",
+   "para 2",
+   "Spekulum",
+   "portio",
+   "cervikalkanalen",
+   "uterus",
+   "Adnexa",
+   "palpatoriskt",
+   "UL vaginalt",
+   "endometrium",
+   "intramurala myom",
+   "Ovarier",
+   "Hb",
+   "ferritin",
+   "Menorragi",
+   "metrorragi",
+   "DD",
+   "endometriepolyp",
+   "hyperplasi",
+   "Endometriebiopsi",
+   "po",
+   "hysteroskopi"
+  ],
+  "places": [
+   "livmodern",
+   "underlivet"
+  ],
+  "questions": [
+   "Vad är det som orsakar mina kraftiga blödningar, och är det farligt?",
+   "Vad betyder myomen och behöver de tas bort?",
+   "Vad innebär hormonspiral eller hysteroskopi för mig, och när får jag provsvaren?"
+  ]
+ },
+ {
+  "id": "n09",
+  "type": "Psykiatri, uppföljning depression",
+  "date": "2026-10-06",
+  "text": "Anamnes: 34-årig kvinna, uppföljning efter start av Sertralin för depressiv episod, 6 v sedan. Rapporterar något förbättrat sömnmönster, fortsatt nedstämdhet och anhedoni, ork låg. Ibland ångestattacker på morgonen. Illamående första veckorna, avtagit. Inga suicidtankar. Ingen självskadehistorik. Skyddsfaktorer: sambo, arbete, barn.\nStatus: Vaken, orienterad. Kontaktbar, affekt något nedstämd och begränsad. Tankegång koherent, inga psykotiska symtom. Ingen suicidalitet vid direkt fråga.\nSkattning: MADRS-S 24 (tidigare 31), PHQ-9 14.\nBedömning: Medelsvår depressiv episod, partiell respons på SSRI.\nÅtgärd: Sertralin höjs från 50 till 100 mg. KBT via psykolog, 10 sessioner. Sjukskrivning förlängs 25 %. Telefonkontroll om 2 v, återbesök om 4 v.",
+  "hardWords": [
+   "Anamnes",
+   "Sertralin",
+   "depressiv episod",
+   "anhedoni",
+   "Skyddsfaktorer",
+   "affekt",
+   "koherent",
+   "suicidalitet",
+   "MADRS-S",
+   "PHQ-9",
+   "partiell respons",
+   "SSRI",
+   "KBT"
+  ],
+  "places": [],
+  "questions": [
+   "Hur lång tid tar det innan den högre dosen börjar verka?",
+   "Vilka biverkningar ska jag räkna med nu när dosen höjs?",
+   "Vad ska jag göra om mörka tankar kommer tillbaka?"
+  ]
+ },
+ {
+  "id": "n10",
+  "type": "Fysioterapi, axel",
+  "date": "2026-11-10",
+  "text": "Besök 3/6. Diagnos: Subakromiellt smärtsyndrom höger axel.\nS: Smärta vid armlyft och nattetid minskat från VAS 7 till 4. Kan nu sova på rygg. Fortsatt smärta vid att nå bakom ryggen och lyfta saker över axelhöjd.\nO: Aktiv abduktion 130 grader (tidigare 100), smärtbåge 80-110. Passiv rörlighet fri. Hawkins-Kennedy positiv, Jobe svagt positiv. Styrka i supraspinatus 4/5. Scapulär dyskinesi vid sänkning av arm. Palpation: ömhet över m. supraspinatus-insertionen.\nA: Gradvis förbättring. Rotatorkuffen belastningsbar, inga tecken på total ruptur.\nP: Fortsatt excentrisk träning med gummiband, 3x15 dagligen. Scapulastabilitet. Ergonomiska råd för arbetsplatsen. Nytt besök om 1 v. Utvärdera efter 6 v, vid utebliven effekt remiss till ortoped för ultraljud eller subakromiell injektion.",
+  "hardWords": [
+   "Subakromiellt smärtsyndrom",
+   "VAS",
+   "abduktion",
+   "smärtbåge",
+   "Hawkins-Kennedy",
+   "Jobe",
+   "supraspinatus",
+   "Scapulär dyskinesi",
+   "m. supraspinatus-insertionen",
+   "Rotatorkuffen",
+   "ruptur",
+   "excentrisk",
+   "Scapulastabilitet",
+   "subakromiell injektion"
+  ],
+  "places": [
+   "höger axel",
+   "axelns senor"
+  ],
+  "questions": [
+   "Vilka övningar ska jag fortsätta med och hur ofta?",
+   "Kan jag skada axeln mer om jag lyfter över axelhöjd?",
+   "När är det dags för ultraljud eller injektion om jag inte blir bättre?"
+  ]
+ },
+ {
+  "id": "n11",
+  "type": "Provsvarskommentar från läkare",
+  "date": "2026-11-18",
+  "text": "Kommentar till provsvar 2026-11-18:\nDina blodprover visar att TSH är förhöjt, 6,8 mIE/L (referens 0,4-4,0), medan fritt T4 är normalt, 14 pmol/L. Detta mönster kan ses vid subklinisk hypotyreos. Dina tyreoideaperoxidasantikroppar (TPO) är förhöjda, vilket talar för autoimmun tyreoidit (Hashimoto). Hb 131 är normalt och ferritin 48 är normalt. Kolesterol totalt 6,1, LDL 3,9, något förhöjt, vilket delvis kan bero på den lätt nedsatta sköldkörtelfunktionen. Natrium, kalium och kreatinin är normala. Glukos fasteprov 5,4.\nBedömning: Subklinisk hypotyreos med positiva TPO-antikroppar. Ingen behandling nu. Provet upprepas om 3 mån, då eventuell start av Levotyroxin om TSH fortsatt stiger eller du har symtom. Hör av dig om trötthet, frusenhet eller viktuppgång förvärras.\nLäkare, vårdcentralen",
+  "hardWords": [
+   "TSH",
+   "mIE/L",
+   "T4",
+   "subklinisk hypotyreos",
+   "tyreoideaperoxidasantikroppar",
+   "TPO",
+   "autoimmun tyreoidit",
+   "Hashimoto",
+   "Hb",
+   "ferritin",
+   "LDL",
+   "kreatinin",
+   "Levotyroxin",
+   "referens"
+  ],
+  "places": [
+   "sköldkörteln"
+  ],
+  "questions": [
+   "Behöver jag medicin för sköldkörteln nu eller räcker det att vänta?",
+   "Varför är kolesterolet högt, hänger det ihop med sköldkörteln?",
+   "Vilka symtom ska få mig att höra av mig före nästa blodprov?"
+  ]
+ },
+ {
+  "id": "n12",
+  "type": "Epikris efter vårdtid, lunginflammation",
+  "date": "2026-10-17",
+  "text": "Epikris. Vårdtid 2026-10-12 till 2026-10-17, medicinavdelning.\nDiagnos: Pneumoni, nedre lob höger lunga (J18.9). Sekundär: Hypertoni.\nAnamnes: 76-årig man som inkom via akutmottagning med 4 dygns anamnes på hosta, feber och tilltagande dyspné. CRP 218, LPK 17, saturation 89 % på luft. Rtg thorax visade infiltrat höger underlob. Blododling 2/2 negativ. Urinantigen pneumokocker positivt.\nFörlopp: Behandlades initialt med Bensylpenicillin iv 3 g x 3, överfört till Fenoximetylpenicillin po dag 3 med god klinisk respons. Syrgas 2 L/min dag 1-3. Feberfri sedan dag 3. CRP 42 vid utskrivning. Rtg-kontroll planeras om 6-8 v för att säkerställa upplösning.\nLäkemedel vid utskrivning: Fenoximetylpenicillin 1 g x 3 i 5 dagar, därefter avslut. Ordinarie medicinering oförändrad.\nUppföljning: Vårdcentral om 1 v.",
+  "hardWords": [
+   "Epikris",
+   "Pneumoni",
+   "nedre lob",
+   "J18.9",
+   "Sekundär",
+   "Hypertoni",
+   "anamnes",
+   "dyspné",
+   "CRP",
+   "LPK",
+   "saturation",
+   "Rtg thorax",
+   "infiltrat",
+   "Blododling",
+   "Urinantigen",
+   "pneumokocker",
+   "Bensylpenicillin",
+   "iv",
+   "Fenoximetylpenicillin",
+   "po",
+   "Rtg-kontroll"
+  ],
+  "places": [
+   "höger lunga",
+   "lungor"
+  ],
+  "questions": [
+   "Varför behöver jag en ny lungröntgen om 6-8 veckor?",
+   "Hur länge ska jag vila och när kan jag börja motionera igen?",
+   "Vilka tecken betyder att jag ska söka vård igen, och bör jag vaccinera mig mot pneumokocker?"
+  ]
+ }
+]

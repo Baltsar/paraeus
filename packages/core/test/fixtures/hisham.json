@@ -1,0 +1,18 @@
+[
+  {
+    "date": "2025-03-12",
+    "record_type": "Besöksanteckning",
+    "author": "Eva Lind",
+    "facility": "Vårdcentralen Exempel",
+    "record_id": "rec-001",
+    "content_md": "**Kontaktorsak:** Försämrad gångförmåga.\n**Anamnes:** 78-årig kvinna med känd coxartros vänster. Går ca. 8 m inomhus.\n**Bedömning:** Misstänkt progress av artros. Rtg beställs."
+  },
+  {
+    "date": "12 mar 2025",
+    "record_type": "Läkemedelsgenomgång",
+    "author": "Anna Berg",
+    "facility": "Vårdcentralen Exempel",
+    "record_id": "rec-002",
+    "content_md": "## Aktuellt\nInga nya läkemedel."
+  }
+]

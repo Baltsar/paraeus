@@ -1,0 +1,926 @@
+[
+ {
+  "id": "n01",
+  "type": "Vårdcentral läkare, hypertoni/diabetes",
+  "text": "Anamnes: 62-årig man med känd hypertoni och typ 2-diabetes, kommer på årskontroll. Mår bra. Inga yrsel- eller bröstsmärtebesvär. Tar Enalapril 10 mg x 2 och Metformin 1000 mg x 2. Egenmätt BT hemma 135-145/85. Något ökad törst senaste månaden.\nStatus: BT 148/88, puls 72 reg. Vikt 94 kg, BMI 29. Cor: rena toner, inga bi-ljud. Pulm: normalt andningsljud bilat. Fotstatus: normal känsel vid monofilamenttest, palpabla pulsar.\nProvsvar: HbA1c 58 mmol/mol (tidigare 52). Kreatinin 84, eGFR 85. LDL 3,1. U-albumin/kreatinin normalt.\nBedömning: Hypertoni ej helt välinställd. Diabetes med måttligt förhöjt långtidssocker.\nÅtgärd: Enalapril ökas till 20 mg x 1. Remiss till diabetessjuksköterska. Ny BT-kontroll om 4 v. Livsstilsråd. Start Atorvastatin 20 mg.",
+  "hardWords": [
+   "Anamnes",
+   "hypertoni",
+   "Enalapril",
+   "Metformin",
+   "BT",
+   "reg",
+   "Cor",
+   "bi-ljud",
+   "Pulm",
+   "bilat",
+   "monofilamenttest",
+   "palpabla",
+   "HbA1c",
+   "Kreatinin",
+   "eGFR",
+   "LDL",
+   "U-albumin/kreatinin",
+   "Atorvastatin"
+  ],
+  "findings": [
+   {
+    "quote": "känd hypertoni och typ 2-diabetes",
+    "place": null
+   },
+   {
+    "quote": "Egenmätt BT hemma 135-145/85",
+    "place": null
+   },
+   {
+    "quote": "Något ökad törst senaste månaden",
+    "place": null
+   },
+   {
+    "quote": "BT 148/88",
+    "place": null
+   },
+   {
+    "quote": "Vikt 94 kg, BMI 29",
+    "place": null
+   },
+   {
+    "quote": "HbA1c 58 mmol/mol (tidigare 52)",
+    "place": null
+   },
+   {
+    "quote": "Kreatinin 84, eGFR 85",
+    "place": null
+   },
+   {
+    "quote": "LDL 3,1",
+    "place": null
+   },
+   {
+    "quote": "Hypertoni ej helt välinställd",
+    "place": null
+   },
+   {
+    "quote": "Diabetes med måttligt förhöjt långtidssocker",
+    "place": null
+   }
+  ],
+  "others": [
+   {
+    "quote": "Inga yrsel- eller bröstsmärtebesvär",
+    "place": "chest",
+    "about": "negated"
+   },
+   {
+    "quote": "Cor: rena toner, inga bi-ljud",
+    "place": "chest",
+    "about": "normal"
+   },
+   {
+    "quote": "Pulm: normalt andningsljud bilat",
+    "place": "chest",
+    "about": "normal"
+   },
+   {
+    "quote": "Fotstatus: normal känsel vid monofilamenttest, palpabla pulsar",
+    "place": "leg",
+    "about": "normal"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n02",
+  "type": "Vårdcentral sjuksköterska, telefonrådgivning",
+  "text": "Telefonrådgivning. Patient ringer angående hosta sedan 5 dygn, nu även feber 38,6 och ont vid djupandning på vänster sida. Ingen andnöd i vila. Ingen blodig upphostning. Saturation ej mätbar via telefon. Tidigare frisk, ej rökare. Använder inga läkemedel.\nBedömning: Misstänkt nedre luftvägsinfektion, behov av läkarbedömning inom 24 h. Enligt SBAR och lokal triage prioritet gul. Patienten har ej tidigare haft pneumoni.\nÅtgärd: Bokad tid hos läkare i morgon kl 09.10. Råd om vätskeintag, Paracetamol vid feber och smärta, max 4 g/dygn. Instruerad att kontakta 1177 eller söka akut vid tilltagande andnöd, förvirring eller bröstsmärta. Patienten uppger att hen förstått råden. Återkoppling vid behov.",
+  "hardWords": [
+   "Saturation",
+   "SBAR",
+   "triage",
+   "prioritet gul",
+   "pneumoni",
+   "Återkoppling"
+  ],
+  "findings": [
+   {
+    "quote": "hosta sedan 5 dygn",
+    "place": "chest"
+   },
+   {
+    "quote": "feber 38,6",
+    "place": null
+   },
+   {
+    "quote": "ont vid djupandning på vänster sida",
+    "place": "chest"
+   },
+   {
+    "quote": "Misstänkt nedre luftvägsinfektion",
+    "place": "chest"
+   }
+  ],
+  "others": [
+   {
+    "quote": "Patienten har ej tidigare haft pneumoni",
+    "place": "chest",
+    "about": "negated"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n03",
+  "type": "Akutmottagning, bröstsmärta",
+  "text": "Anamnes: 58-årig kvinna söker pga tryckande smärta centralt i bröstet sedan 2 h, utstrålning mot vänster arm och käke. Illamående, kallsvettning. Debut i vila. Hypertoni, ingen känd kranskärlssjukdom. Hereditet för hjärtinfarkt (far, 61 år).\nStatus: AT opåverkad. BT 162/94, puls 88, SpO2 97 % utan syrgas. Cor: regelbunden rytm, inga blåsljud. Pulm: ua. Buk: mjuk, oöm.\nEKG: sinusrytm, ST-sänkning 1 mm V4-V6, inga ST-höjningar.\nTrop T 18 ng/L kl 14.05, upprepas kl 17.05.\nBedömning: Misstänkt NSTEMI/instabil angina, DD lungemboli, aortadissektion mindre sannolikt.\nÅtgärd: ASA 300 mg po, Nitroglycerin sublingualt med viss effekt. Inläggs på hjärtavdelning för observation och telemetri. Kardiologkonsult beställd.",
+  "hardWords": [
+   "Anamnes",
+   "pga",
+   "kranskärlssjukdom",
+   "Hereditet",
+   "AT opåverkad",
+   "SpO2",
+   "Cor",
+   "Pulm",
+   "ua",
+   "Buk",
+   "ST-sänkning",
+   "V4-V6",
+   "Trop T",
+   "NSTEMI",
+   "instabil angina",
+   "DD",
+   "lungemboli",
+   "aortadissektion",
+   "ASA",
+   "po",
+   "Nitroglycerin",
+   "sublingualt",
+   "telemetri",
+   "Kardiologkonsult"
+  ],
+  "findings": [
+   {
+    "quote": "tryckande smärta centralt i bröstet sedan 2 h",
+    "place": "chest"
+   },
+   {
+    "quote": "utstrålning mot vänster arm",
+    "place": "arm-left"
+   },
+   {
+    "quote": "käke",
+    "place": "head"
+   },
+   {
+    "quote": "Illamående, kallsvettning",
+    "place": null
+   },
+   {
+    "quote": "Debut i vila",
+    "place": "chest"
+   },
+   {
+    "quote": "Hypertoni",
+    "place": null
+   },
+   {
+    "quote": "BT 162/94",
+    "place": null
+   },
+   {
+    "quote": "ST-sänkning 1 mm V4-V6",
+    "place": "chest"
+   },
+   {
+    "quote": "Trop T 18 ng/L",
+    "place": null
+   },
+   {
+    "quote": "Misstänkt NSTEMI/instabil angina",
+    "place": "chest"
+   },
+   {
+    "quote": "DD lungemboli",
+    "place": "chest"
+   },
+   {
+    "quote": "aortadissektion mindre sannolikt",
+    "place": "chest"
+   }
+  ],
+  "others": [
+   {
+    "quote": "ingen känd kranskärlssjukdom",
+    "place": "chest",
+    "about": "negated"
+   },
+   {
+    "quote": "Hereditet för hjärtinfarkt (far, 61 år)",
+    "place": "chest",
+    "about": "relative"
+   },
+   {
+    "quote": "Cor: regelbunden rytm, inga blåsljud",
+    "place": "chest",
+    "about": "normal"
+   },
+   {
+    "quote": "Pulm: ua",
+    "place": "chest",
+    "about": "normal"
+   },
+   {
+    "quote": "Buk: mjuk, oöm",
+    "place": "abdomen",
+    "about": "normal"
+   },
+   {
+    "quote": "hjärtavdelning",
+    "place": "chest",
+    "about": "care-unit"
+   },
+   {
+    "quote": "Kardiologkonsult",
+    "place": "chest",
+    "about": "care-unit"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n04",
+  "type": "Röntgensvar, DT buk",
+  "text": "Undersökning: DT buk med intravenös kontrast, portavenös fas. Remisshänvisning: buksmärta höger fossa, CRP 140, misstänkt appendicit.\nJämförelse: Ingen tidigare undersökning.\nFynd: Appendix är uppsvälld, 11 mm i diameter, med förtjockad vägg och omgivande fettinfiltration. Enstaka lymfkörtlar ileocekalt, upp till 9 mm, bedöms reaktiva. Ingen fri luft. Ingen abscess. En appendikolit ses i basen. Lever, gallvägar, pankreas, mjälte och njurar utan anmärkning förutom cystisk förändring 12 mm i vänster njure, förenlig med enkel cysta Bosniak I. Uterus och adnexa utan påtaglig patologi. Inga fria vätskansamlingar i lilla bäckenet.\nSlutsats: Akut appendicit utan perforation. Bifynd: Njurcysta, ingen uppföljning behövs.",
+  "hardWords": [
+   "DT",
+   "portavenös fas",
+   "fossa",
+   "CRP",
+   "appendicit",
+   "fettinfiltration",
+   "ileocekalt",
+   "reaktiva",
+   "abscess",
+   "appendikolit",
+   "gallvägar",
+   "pankreas",
+   "Uterus",
+   "adnexa",
+   "patologi",
+   "Bosniak I",
+   "perforation",
+   "Bifynd"
+  ],
+  "findings": [
+   {
+    "quote": "buksmärta höger fossa",
+    "place": "abdomen"
+   },
+   {
+    "quote": "CRP 140",
+    "place": null
+   },
+   {
+    "quote": "misstänkt appendicit",
+    "place": "abdomen"
+   },
+   {
+    "quote": "Appendix är uppsvälld, 11 mm i diameter, med förtjockad vägg och omgivande fettinfiltration",
+    "place": "abdomen"
+   },
+   {
+    "quote": "Enstaka lymfkörtlar ileocekalt, upp till 9 mm, bedöms reaktiva",
+    "place": "abdomen"
+   },
+   {
+    "quote": "En appendikolit ses i basen",
+    "place": "abdomen"
+   },
+   {
+    "quote": "cystisk förändring 12 mm i vänster njure, förenlig med enkel cysta Bosniak I",
+    "place": "abdomen"
+   },
+   {
+    "quote": "Akut appendicit",
+    "place": "abdomen"
+   },
+   {
+    "quote": "Njurcysta",
+    "place": "abdomen"
+   }
+  ],
+  "others": [
+   {
+    "quote": "Lever, gallvägar, pankreas, mjälte och njurar utan anmärkning",
+    "place": "abdomen",
+    "about": "normal"
+   },
+   {
+    "quote": "Uterus och adnexa utan påtaglig patologi",
+    "place": "pelvis",
+    "about": "normal"
+   },
+   {
+    "quote": "Inga fria vätskansamlingar i lilla bäckenet",
+    "place": "pelvis",
+    "about": "negated"
+   }
+  ],
+  "settled": [
+   "misstänkt appendicit",
+   "förenlig med enkel cysta Bosniak I"
+  ]
+ },
+ {
+  "id": "n05",
+  "type": "Ortopedi, knä",
+  "text": "Anamnes: 47-årig man, vridtrauma höger knä vid fotboll för 3 v sedan. Omedelbar svullnad, upplevt låsning vid sträckning. Kan belasta men känner instabilitet i trappor.\nStatus: Hydrops +, ROM 10-110 grader, smärtsam extension. Lachman negativ, främre lådfenomen neg. McMurray positiv medialt, ömhet över mediala ledspringan. Inga tecken på kollateralligamentskada. Neurovaskulärt intakt.\nRtg: ua, ingen fraktur.\nBedömning: Misstänkt medial meniskskada, låsningssymtom.\nÅtgärd: MR höger knä beställd. Remiss till fysioterapi för avlastande träning, kryckor vid behov. Återbesök efter MR för ställningstagande till artroskopi med meniskresektion eller sutur. Sjukskrivning 50 % i 2 v.",
+  "hardWords": [
+   "Anamnes",
+   "vridtrauma",
+   "Hydrops",
+   "ROM",
+   "extension",
+   "Lachman",
+   "främre lådfenomen",
+   "McMurray",
+   "medialt",
+   "ledspringan",
+   "kollateralligamentskada",
+   "Neurovaskulärt",
+   "Rtg",
+   "ua",
+   "meniskskada",
+   "MR",
+   "artroskopi",
+   "meniskresektion",
+   "sutur"
+  ],
+  "findings": [
+   {
+    "quote": "vridtrauma höger knä",
+    "place": "leg-right"
+   },
+   {
+    "quote": "Omedelbar svullnad",
+    "place": "leg-right"
+   },
+   {
+    "quote": "upplevt låsning vid sträckning",
+    "place": "leg-right"
+   },
+   {
+    "quote": "känner instabilitet i trappor",
+    "place": "leg-right"
+   },
+   {
+    "quote": "Hydrops +",
+    "place": "leg-right"
+   },
+   {
+    "quote": "ROM 10-110 grader",
+    "place": "leg-right"
+   },
+   {
+    "quote": "smärtsam extension",
+    "place": "leg-right"
+   },
+   {
+    "quote": "McMurray positiv medialt",
+    "place": "leg-right"
+   },
+   {
+    "quote": "ömhet över mediala ledspringan",
+    "place": "leg-right"
+   },
+   {
+    "quote": "Misstänkt medial meniskskada",
+    "place": "leg-right"
+   },
+   {
+    "quote": "låsningssymtom",
+    "place": "leg-right"
+   }
+  ],
+  "others": [
+   {
+    "quote": "Inga tecken på kollateralligamentskada",
+    "place": "leg-right",
+    "about": "negated"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n06",
+  "type": "Kardiologi, förmaksflimmer",
+  "text": "Anamnes: 71-årig man, känd paroxysmalt förmaksflimmer sedan 2023. Återbesök efter 3 mån på Apixaban. Upplever 1-2 episoder per månad av hjärtklappning, varaktighet 20-60 min, självterminerande. Ingen synkope. Lätt trötthet vid ansträngning, NYHA I-II. Ingen blödningsbenägenhet.\nStatus: Puls 64 reg, BT 128/76. Cor: rytmisk, inga blåsljud. Inga perifera ödem.\nEKG: sinusrytm, PQ 190 ms, QRS 96 ms.\nEkokardiografi: LVEF 55 %, LA-volym 38 ml/m2, lätt förstorad, ingen signifikant klaffsjukdom.\nLångtids-EKG 7 dygn: FF-börda 4 %, längsta episod 52 min, ingen paus.\nBedömning: Paroxysmalt FF, CHA2DS2-VASc 3. Symtomgivande, god frekvenskontroll.\nÅtgärd: Fortsatt Apixaban 5 mg x 2 och Metoprolol 50 mg x 1. Diskuterade ablation, patienten önskar avvakta. Kontroll om 6 mån.",
+  "hardWords": [
+   "Anamnes",
+   "paroxysmalt",
+   "Apixaban",
+   "självterminerande",
+   "synkope",
+   "NYHA I-II",
+   "reg",
+   "Cor",
+   "blåsljud",
+   "PQ 190 ms",
+   "QRS 96 ms",
+   "Ekokardiografi",
+   "LVEF",
+   "LA-volym",
+   "FF-börda",
+   "CHA2DS2-VASc",
+   "frekvenskontroll",
+   "Metoprolol",
+   "ablation"
+  ],
+  "findings": [
+   {
+    "quote": "känd paroxysmalt förmaksflimmer sedan 2023",
+    "place": "chest"
+   },
+   {
+    "quote": "1-2 episoder per månad av hjärtklappning, varaktighet 20-60 min, självterminerande",
+    "place": "chest"
+   },
+   {
+    "quote": "Lätt trötthet vid ansträngning, NYHA I-II",
+    "place": null
+   },
+   {
+    "quote": "LVEF 55 %",
+    "place": "chest"
+   },
+   {
+    "quote": "LA-volym 38 ml/m2, lätt förstorad",
+    "place": "chest"
+   },
+   {
+    "quote": "FF-börda 4 %, längsta episod 52 min",
+    "place": "chest"
+   },
+   {
+    "quote": "Paroxysmalt FF",
+    "place": "chest"
+   },
+   {
+    "quote": "CHA2DS2-VASc 3",
+    "place": null
+   },
+   {
+    "quote": "Symtomgivande",
+    "place": "chest"
+   }
+  ],
+  "others": [
+   {
+    "quote": "Cor: rytmisk, inga blåsljud",
+    "place": "chest",
+    "about": "normal"
+   },
+   {
+    "quote": "Inga perifera ödem",
+    "place": "leg",
+    "about": "negated"
+   },
+   {
+    "quote": "ingen signifikant klaffsjukdom",
+    "place": "chest",
+    "about": "negated"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n07",
+  "type": "Hud, hudförändring",
+  "text": "Anamnes: 54-årig kvinna remitterad från vårdcentral pga pigmenterad förändring på vänster underben, upplevd tillväxt och klåda senaste 6 mån. Tidigare solbränna i ungdomen. Hereditet för malignt melanom hos syster.\nStatus: Dermatoskopi: 8 mm asymmetrisk pigmenterad macula, oregelbundet pigmentnätverk, blågrå områden centralt och atypiska kärl. ABCDE positiv. Övrig hudinspektion: multipla benigna naevi, solskadad hud på dekolletage med några aktiniska keratoser.\nBedömning: Misstänkt malignt melanom, DD dysplastiskt naevus.\nÅtgärd: Excision i lokalanestesi med 2 mm marginal, hel specimen till PAD. Suturer tas bort efter 14 dagar. Aktiniska keratoser behandlas med kryoterapi. Återbesök med PAD-svar.",
+  "hardWords": [
+   "Anamnes",
+   "pga",
+   "pigmenterad",
+   "Hereditet",
+   "malignt melanom",
+   "Dermatoskopi",
+   "macula",
+   "pigmentnätverk",
+   "atypiska kärl",
+   "ABCDE",
+   "benigna naevi",
+   "aktiniska keratoser",
+   "DD",
+   "dysplastiskt naevus",
+   "Excision",
+   "specimen",
+   "PAD",
+   "kryoterapi"
+  ],
+  "findings": [
+   {
+    "quote": "pigmenterad förändring på vänster underben",
+    "place": "leg-left"
+   },
+   {
+    "quote": "upplevd tillväxt och klåda senaste 6 mån",
+    "place": "leg-left"
+   },
+   {
+    "quote": "Tidigare solbränna i ungdomen",
+    "place": null
+   },
+   {
+    "quote": "8 mm asymmetrisk pigmenterad macula, oregelbundet pigmentnätverk, blågrå områden centralt och atypiska kärl",
+    "place": "leg-left"
+   },
+   {
+    "quote": "ABCDE positiv",
+    "place": "leg-left"
+   },
+   {
+    "quote": "multipla benigna naevi",
+    "place": null
+   },
+   {
+    "quote": "solskadad hud på dekolletage med några aktiniska keratoser",
+    "place": "chest"
+   },
+   {
+    "quote": "Misstänkt malignt melanom",
+    "place": "leg-left"
+   },
+   {
+    "quote": "DD dysplastiskt naevus",
+    "place": "leg-left"
+   },
+   {
+    "quote": "Aktiniska keratoser",
+    "place": "chest"
+   }
+  ],
+  "others": [],
+  "settled": []
+ },
+ {
+  "id": "n08",
+  "type": "Gynekologi, blödningsrubbning",
+  "text": "Anamnes: 49-årig kvinna, para 2, kommer pga tilltagande rikliga menstruationer och mellanblödningar senaste 6 mån. Cykel 24-26 dagar. Trötthet. Ingen smärta. Cellprov normalt för 2 år sedan. Ingen hormonell behandling. Inga graviditetsönskemål.\nStatus: Spekulum: portio slät, inga synliga förändringar, lätt blödning från cervikalkanalen. Palpation: uterus normalstor, mobil, ej öm. Adnexa palpatoriskt fria.\nUL vaginalt: endometrium 14 mm, flera intramurala myom, största 28 mm. Ovarier normala.\nLab: Hb 98 g/L, ferritin 9.\nBedömning: Menorragi och metrorragi, anemi sannolikt sekundär. DD endometriepolyp, hyperplasi.\nÅtgärd: Endometriebiopsi tagen. Ordination Järn po. Planerar hysteroskopi. Diskuterade hormonspiral som alternativ.",
+  "hardWords": [
+   "Anamnes",
+   "para 2",
+   "Spekulum",
+   "portio",
+   "cervikalkanalen",
+   "uterus",
+   "Adnexa",
+   "palpatoriskt",
+   "UL vaginalt",
+   "endometrium",
+   "intramurala myom",
+   "Ovarier",
+   "Hb",
+   "ferritin",
+   "Menorragi",
+   "metrorragi",
+   "DD",
+   "endometriepolyp",
+   "hyperplasi",
+   "Endometriebiopsi",
+   "po",
+   "hysteroskopi"
+  ],
+  "findings": [
+   {
+    "quote": "tilltagande rikliga menstruationer och mellanblödningar senaste 6 mån",
+    "place": "pelvis"
+   },
+   {
+    "quote": "Trötthet",
+    "place": null
+   },
+   {
+    "quote": "lätt blödning från cervikalkanalen",
+    "place": "pelvis"
+   },
+   {
+    "quote": "endometrium 14 mm",
+    "place": "pelvis"
+   },
+   {
+    "quote": "flera intramurala myom, största 28 mm",
+    "place": "pelvis"
+   },
+   {
+    "quote": "Hb 98 g/L, ferritin 9",
+    "place": null
+   },
+   {
+    "quote": "Menorragi och metrorragi",
+    "place": "pelvis"
+   },
+   {
+    "quote": "anemi sannolikt sekundär",
+    "place": null
+   },
+   {
+    "quote": "DD endometriepolyp, hyperplasi",
+    "place": "pelvis"
+   }
+  ],
+  "others": [
+   {
+    "quote": "portio slät, inga synliga förändringar",
+    "place": "pelvis",
+    "about": "normal"
+   },
+   {
+    "quote": "uterus normalstor, mobil, ej öm",
+    "place": "pelvis",
+    "about": "normal"
+   },
+   {
+    "quote": "Adnexa palpatoriskt fria",
+    "place": "pelvis",
+    "about": "normal"
+   },
+   {
+    "quote": "Ovarier normala",
+    "place": "pelvis",
+    "about": "normal"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n09",
+  "type": "Psykiatri, uppföljning depression",
+  "text": "Anamnes: 34-årig kvinna, uppföljning efter start av Sertralin för depressiv episod, 6 v sedan. Rapporterar något förbättrat sömnmönster, fortsatt nedstämdhet och anhedoni, ork låg. Ibland ångestattacker på morgonen. Illamående första veckorna, avtagit. Inga suicidtankar. Ingen självskadehistorik. Skyddsfaktorer: sambo, arbete, barn.\nStatus: Vaken, orienterad. Kontaktbar, affekt något nedstämd och begränsad. Tankegång koherent, inga psykotiska symtom. Ingen suicidalitet vid direkt fråga.\nSkattning: MADRS-S 24 (tidigare 31), PHQ-9 14.\nBedömning: Medelsvår depressiv episod, partiell respons på SSRI.\nÅtgärd: Sertralin höjs från 50 till 100 mg. KBT via psykolog, 10 sessioner. Sjukskrivning förlängs 25 %. Telefonkontroll om 2 v, återbesök om 4 v.",
+  "hardWords": [
+   "Anamnes",
+   "Sertralin",
+   "depressiv episod",
+   "anhedoni",
+   "Skyddsfaktorer",
+   "affekt",
+   "koherent",
+   "suicidalitet",
+   "MADRS-S",
+   "PHQ-9",
+   "partiell respons",
+   "SSRI",
+   "KBT"
+  ],
+  "findings": [
+   {
+    "quote": "depressiv episod, 6 v sedan",
+    "place": null
+   },
+   {
+    "quote": "något förbättrat sömnmönster",
+    "place": null
+   },
+   {
+    "quote": "fortsatt nedstämdhet och anhedoni, ork låg",
+    "place": null
+   },
+   {
+    "quote": "Ibland ångestattacker på morgonen",
+    "place": null
+   },
+   {
+    "quote": "Illamående första veckorna, avtagit",
+    "place": null
+   },
+   {
+    "quote": "affekt något nedstämd och begränsad",
+    "place": null
+   },
+   {
+    "quote": "MADRS-S 24 (tidigare 31)",
+    "place": null
+   },
+   {
+    "quote": "PHQ-9 14",
+    "place": null
+   },
+   {
+    "quote": "Medelsvår depressiv episod, partiell respons på SSRI",
+    "place": null
+   }
+  ],
+  "others": [],
+  "settled": []
+ },
+ {
+  "id": "n10",
+  "type": "Fysioterapi, axel",
+  "text": "Besök 3/6. Diagnos: Subakromiellt smärtsyndrom höger axel.\nS: Smärta vid armlyft och nattetid minskat från VAS 7 till 4. Kan nu sova på rygg. Fortsatt smärta vid att nå bakom ryggen och lyfta saker över axelhöjd.\nO: Aktiv abduktion 130 grader (tidigare 100), smärtbåge 80-110. Passiv rörlighet fri. Hawkins-Kennedy positiv, Jobe svagt positiv. Styrka i supraspinatus 4/5. Scapulär dyskinesi vid sänkning av arm. Palpation: ömhet över m. supraspinatus-insertionen.\nA: Gradvis förbättring. Rotatorkuffen belastningsbar, inga tecken på total ruptur.\nP: Fortsatt excentrisk träning med gummiband, 3x15 dagligen. Scapulastabilitet. Ergonomiska råd för arbetsplatsen. Nytt besök om 1 v. Utvärdera efter 6 v, vid utebliven effekt remiss till ortoped för ultraljud eller subakromiell injektion.",
+  "hardWords": [
+   "Subakromiellt smärtsyndrom",
+   "VAS",
+   "abduktion",
+   "smärtbåge",
+   "Hawkins-Kennedy",
+   "Jobe",
+   "supraspinatus",
+   "Scapulär dyskinesi",
+   "m. supraspinatus-insertionen",
+   "Rotatorkuffen",
+   "ruptur",
+   "excentrisk",
+   "Scapulastabilitet",
+   "subakromiell injektion"
+  ],
+  "findings": [
+   {
+    "quote": "Subakromiellt smärtsyndrom höger axel",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Smärta vid armlyft och nattetid minskat från VAS 7 till 4",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Kan nu sova på rygg",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Fortsatt smärta vid att nå bakom ryggen och lyfta saker över axelhöjd",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Aktiv abduktion 130 grader (tidigare 100)",
+    "place": "arm-right"
+   },
+   {
+    "quote": "smärtbåge 80-110",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Hawkins-Kennedy positiv, Jobe svagt positiv",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Styrka i supraspinatus 4/5",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Scapulär dyskinesi vid sänkning av arm",
+    "place": "arm-right"
+   },
+   {
+    "quote": "ömhet över m. supraspinatus-insertionen",
+    "place": "arm-right"
+   },
+   {
+    "quote": "Gradvis förbättring",
+    "place": "arm-right"
+   }
+  ],
+  "others": [
+   {
+    "quote": "Rotatorkuffen belastningsbar",
+    "place": "arm-right",
+    "about": "normal"
+   },
+   {
+    "quote": "inga tecken på total ruptur",
+    "place": "arm-right",
+    "about": "negated"
+   }
+  ],
+  "settled": []
+ },
+ {
+  "id": "n11",
+  "type": "Provsvarskommentar från läkare",
+  "text": "Kommentar till provsvar 2026-11-18:\nDina blodprover visar att TSH är förhöjt, 6,8 mIE/L (referens 0,4-4,0), medan fritt T4 är normalt, 14 pmol/L. Detta mönster kan ses vid subklinisk hypotyreos. Dina tyreoideaperoxidasantikroppar (TPO) är förhöjda, vilket talar för autoimmun tyreoidit (Hashimoto). Hb 131 är normalt och ferritin 48 är normalt. Kolesterol totalt 6,1, LDL 3,9, något förhöjt, vilket delvis kan bero på den lätt nedsatta sköldkörtelfunktionen. Natrium, kalium och kreatinin är normala. Glukos fasteprov 5,4.\nBedömning: Subklinisk hypotyreos med positiva TPO-antikroppar. Ingen behandling nu. Provet upprepas om 3 mån, då eventuell start av Levotyroxin om TSH fortsatt stiger eller du har symtom. Hör av dig om trötthet, frusenhet eller viktuppgång förvärras.\nLäkare, vårdcentralen",
+  "hardWords": [
+   "TSH",
+   "mIE/L",
+   "T4",
+   "subklinisk hypotyreos",
+   "tyreoideaperoxidasantikroppar",
+   "TPO",
+   "autoimmun tyreoidit",
+   "Hashimoto",
+   "Hb",
+   "ferritin",
+   "LDL",
+   "kreatinin",
+   "Levotyroxin",
+   "referens"
+  ],
+  "findings": [
+   {
+    "quote": "TSH är förhöjt, 6,8 mIE/L (referens 0,4-4,0)",
+    "place": null
+   },
+   {
+    "quote": "kan ses vid subklinisk hypotyreos",
+    "place": "neck"
+   },
+   {
+    "quote": "Dina tyreoideaperoxidasantikroppar (TPO) är förhöjda",
+    "place": null
+   },
+   {
+    "quote": "talar för autoimmun tyreoidit (Hashimoto)",
+    "place": "neck"
+   },
+   {
+    "quote": "Kolesterol totalt 6,1, LDL 3,9, något förhöjt",
+    "place": null
+   },
+   {
+    "quote": "den lätt nedsatta sköldkörtelfunktionen",
+    "place": "neck"
+   },
+   {
+    "quote": "Subklinisk hypotyreos med positiva TPO-antikroppar",
+    "place": "neck"
+   },
+   {
+    "quote": "trötthet, frusenhet eller viktuppgång förvärras",
+    "place": null
+   }
+  ],
+  "others": [],
+  "settled": [
+   "kan ses vid subklinisk hypotyreos"
+  ]
+ },
+ {
+  "id": "n12",
+  "type": "Epikris efter vårdtid, lunginflammation",
+  "text": "Epikris. Vårdtid 2026-10-12 till 2026-10-17, medicinavdelning.\nDiagnos: Pneumoni, nedre lob höger lunga (J18.9). Sekundär: Hypertoni.\nAnamnes: 76-årig man som inkom via akutmottagning med 4 dygns anamnes på hosta, feber och tilltagande dyspné. CRP 218, LPK 17, saturation 89 % på luft. Rtg thorax visade infiltrat höger underlob. Blododling 2/2 negativ. Urinantigen pneumokocker positivt.\nFörlopp: Behandlades initialt med Bensylpenicillin iv 3 g x 3, överfört till Fenoximetylpenicillin po dag 3 med god klinisk respons. Syrgas 2 L/min dag 1-3. Feberfri sedan dag 3. CRP 42 vid utskrivning. Rtg-kontroll planeras om 6-8 v för att säkerställa upplösning.\nLäkemedel vid utskrivning: Fenoximetylpenicillin 1 g x 3 i 5 dagar, därefter avslut. Ordinarie medicinering oförändrad.\nUppföljning: Vårdcentral om 1 v.",
+  "hardWords": [
+   "Epikris",
+   "Pneumoni",
+   "nedre lob",
+   "J18.9",
+   "Sekundär",
+   "Hypertoni",
+   "anamnes",
+   "dyspné",
+   "CRP",
+   "LPK",
+   "saturation",
+   "Rtg thorax",
+   "infiltrat",
+   "Blododling",
+   "Urinantigen",
+   "pneumokocker",
+   "Bensylpenicillin",
+   "iv",
+   "Fenoximetylpenicillin",
+   "po",
+   "Rtg-kontroll"
+  ],
+  "findings": [
+   {
+    "quote": "Pneumoni, nedre lob höger lunga",
+    "place": "chest"
+   },
+   {
+    "quote": "Sekundär: Hypertoni",
+    "place": null
+   },
+   {
+    "quote": "4 dygns anamnes på hosta",
+    "place": "chest"
+   },
+   {
+    "quote": "feber",
+    "place": null
+   },
+   {
+    "quote": "tilltagande dyspné",
+    "place": "chest"
+   },
+   {
+    "quote": "CRP 218, LPK 17",
+    "place": null
+   },
+   {
+    "quote": "saturation 89 % på luft",
+    "place": null
+   },
+   {
+    "quote": "Rtg thorax visade infiltrat höger underlob",
+    "place": "chest"
+   },
+   {
+    "quote": "Urinantigen pneumokocker positivt",
+    "place": null
+   },
+   {
+    "quote": "CRP 42 vid utskrivning",
+    "place": null
+   }
+  ],
+  "others": [],
+  "settled": []
+ }
+]

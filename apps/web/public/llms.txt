@@ -1,0 +1,13 @@
+# Paraeus
+
+> Paraeus förklarar svåra ord i din journal på vanlig svenska och visar dem på kroppen. Du klistrar in texten. Den läses i din webbläsare. Paraeus förklarar orden. Inte din hälsa. Det gör vården.
+
+## Sidor
+
+- [Berättelsen](https://paraeus.com/): Din journal. På din kropp. På svenska.
+- [Förstå din journal från 1177](https://paraeus.com/forsta-din-journal): Du klistrar in texten. Den läses i din webbläsare.
+
+## Kod
+
+- Paraeus är öppen källkod. Koden (AGPL-3.0) och ordlistan (CC BY-SA 4.0): https://github.com/Baltsar/paraeus
+- Visionen och vad som är kvar att bygga: https://github.com/Baltsar/paraeus/blob/main/VISION.md

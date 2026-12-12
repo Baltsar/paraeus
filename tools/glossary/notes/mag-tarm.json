@@ -1,0 +1,178 @@
+[
+  {
+    "id": "mag-tarm-01",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Blodiga diarréer upp till åtta gånger dagligen och bukkramper sedan tio dagar. Aktuellt: 31-årig kvinna, ingen tidigare tarmsjukdom, går upp på nätterna. Status: Temp 37,8, öm över vänster kolon, inga peritonittecken. Prov: CRP 42, Hb 106, SR 38, fekal calprotectin högt. Koloskopi visar sammanhängande slemhinneinflammation från rectum till vänster kolon med spontanblödning. Bedömning: Ulcerös kolit, måttlig aktivitet. Åtgärd: Mesalazin både oralt och rektalt, Prednisolon i nedtrappning. Information om järntillskott och att söka vid hög feber. Kontroll med calprotectin om sex veckor.",
+    "hardWords": [
+      "bukkramper",
+      "tarmsjukdom",
+      "peritonittecken",
+      "calprotectin",
+      "Koloskopi",
+      "slemhinneinflammation",
+      "spontanblödning",
+      "Ulcerös kolit",
+      "Mesalazin",
+      "oralt",
+      "rektalt",
+      "nedtrappning"
+    ]
+  },
+  {
+    "id": "mag-tarm-02",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Återbesök för Crohns sjukdom, diarréer och buksmärta har tilltagit. Aktuellt: 28-årig man, diagnosticerad för fyra år sedan, tidigare operation för fistel. Status: Ömhet i höger fossa, viktnedgång tre kilo, inga peritonittecken. Prov: CRP 68, fekal calprotectin 850, Hb 112, albumin 32. MR enterografi visar inflammation i terminala ileum med förträngning. Bedömning: Aktiv Crohns sjukdom med striktur. Åtgärd: Infliximab infusion startas enligt induktionsschema. Information om infektionsrisk och att vaccineras före uppstart. Kontroll av calprotectin och CRP före varje infusion, ny MR om sex månader.",
+    "hardWords": [
+      "Crohns sjukdom",
+      "fistel",
+      "albumin",
+      "MR enterografi",
+      "terminala ileum",
+      "förträngning",
+      "striktur",
+      "Infliximab",
+      "induktionsschema",
+      "infektionsrisk"
+    ]
+  },
+  {
+    "id": "mag-tarm-03",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Halsbränna och sura uppstötningar varje natt sedan ett år, nu även hosta. Aktuellt: 44-årig man, dricker kaffe och äter sent, BMI 29. Status: Buken mjuk, ingen ömhet, normala tarmljud. Prov: Gastroskopi visar esofagit grad B enligt Los Angeles-klassifikationen, inga ulkus. Bedömning: Gastroesofageal refluxsjukdom med esofagit. Åtgärd: PPI med Omeprazol 40 mg dagligen i åtta veckor, information om att äta minst tre timmar före sänggåendet och höja huvudändan. Viktnedgång rekommenderas. Kontroll endast vid kvarstående besvär, då ny gastroskopi planeras.",
+    "hardWords": [
+      "uppstötningar",
+      "Gastroskopi",
+      "esofagit",
+      "Los Angeles-klassifikationen",
+      "ulkus",
+      "Gastroesofageal refluxsjukdom",
+      "Omeprazol",
+      "PPI",
+      "huvudändan"
+    ]
+  },
+  {
+    "id": "mag-tarm-04",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Molande värk i övre buken som blir bättre av mat, uppvaknande på natten. Aktuellt: 49-årig man, tar Ipren mot ryggvärk dagligen. Status: Öm i epigastriet, inga peritonittecken. Prov: Hemoglobin 118, CRP 8, Helicobacter pylori positivt i urea-utandningstest. Gastroskopi visar ett ulkus i antrum utan blödning. Bedömning: Ventrikelulkus med Helicobacter pylori-infektion. Åtgärd: Klarithromycin, Amoxicillin och Omeprazol i sju dagar, sedan Omeprazol i fem veckor. NSAID-preparat sätts ut. Nytt utandningstest efter sex veckor, information om att fullfölja hela kuren.",
+    "hardWords": [
+      "epigastriet",
+      "peritonittecken",
+      "urea-utandningstest",
+      "Helicobacter pylori",
+      "antrum",
+      "Ventrikelulkus",
+      "Klarithromycin",
+      "Amoxicillin",
+      "NSAID-preparat",
+      "utandningstest"
+    ]
+  },
+  {
+    "id": "mag-tarm-05",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Diarré, buksvullnad och trötthet sedan ett halvår, gått ner i vikt. Aktuellt: 34-årig kvinna, Hashimotos hypotyreos, syster med celiaki. Status: Tunn, lätt uppdriven buk, minskad muskelmassa. Prov: IgA mot transglutaminas kraftigt förhöjt, total-IgA normalt, Hb 108, ferritin lågt, D-vitamin lågt. Duodenalbiopsi visar vilusatrofi och intraepiteliala lymfocyter. Bedömning: Celiaki. Åtgärd: Glutenfri kost med dietistkontakt, järn och D-vitamin ersätts. Information om att kosten är livslång och att spår av gluten ska undvikas. Kontroll av antikroppar och blodstatus efter sex månader.",
+    "hardWords": [
+      "Hashimotos hypotyreos",
+      "muskelmassa",
+      "transglutaminas",
+      "total-IgA",
+      "ferritin",
+      "Duodenalbiopsi",
+      "vilusatrofi",
+      "intraepiteliala lymfocyter",
+      "Celiaki",
+      "dietistkontakt",
+      "livslång",
+      "antikroppar"
+    ]
+  },
+  {
+    "id": "mag-tarm-06",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Svår ihållande smärta i övre buken som strålar mot ryggen, illamående och kräkningar. Aktuellt: 46-årig man, kända gallstenar, dricker alkohol dagligen. Status: Temp 38,0, puls 108, uttalad ömhet i epigastriet utan peritonit. Prov: Lipas 14 gånger övre gräns, CRP 120, ALAT lätt förhöjt, bilirubin normalt. DT buk visar ödem i pankreas utan nekros. Bedömning: Akut pankreatit, troligen gallstensutlöst. Åtgärd: Fastande, intravenös vätska, smärtlindring och antiemetika. Kolecystektomi planeras efter utredning. Information om alkoholstopp och att söka vid andnöd eller feber.",
+    "hardWords": [
+      "epigastriet",
+      "peritonit",
+      "Lipas",
+      "ALAT",
+      "ödem",
+      "pankreas",
+      "nekros",
+      "pankreatit",
+      "gallstensutlöst",
+      "antiemetika",
+      "Kolecystektomi"
+    ]
+  },
+  {
+    "id": "mag-tarm-07",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Tilltagande bukomfång, andfåddhet och svullna ben sedan en månad. Aktuellt: 58-årig man med alkoholberoende, känd levercirros. Status: Ascites, spidernävi, palmarerytem, gulaktig hud, inga tecken till blödning. Prov: Albumin 24, bilirubin 54, PK 1,6, trombocyter 78, natrium 128. Ultraljud visar knölig lever och ascites. Bedömning: Dekompenserad levercirros, Child-Pugh klass C. Åtgärd: Spironolakton och Furosemid, saltrestriktion och vätskebalans. Terapipunktion vid besvär. Information om totalt alkoholstopp och att söka vid feber eller förvirring. Remiss till hepatologimottagning.",
+    "hardWords": [
+      "bukomfång",
+      "levercirros",
+      "Ascites",
+      "spidernävi",
+      "palmarerytem",
+      "Dekompenserad",
+      "Child-Pugh",
+      "Spironolakton",
+      "Furosemid",
+      "saltrestriktion",
+      "Terapipunktion",
+      "hepatologimottagning"
+    ]
+  },
+  {
+    "id": "mag-tarm-08",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Vattniga diarréer upp till tolv gånger dagligen och bukkramper efter avslutad antibiotikakur. Aktuellt: 76-årig kvinna, behandlad med Cefotaxim för pneumoni för tre veckor sedan. Status: Dehydrerad, öm i hela buken, temp 38,4. Prov: Clostridioides difficile-toxin positivt i avföring, LPK 18, kreatinin 132, albumin 28. Bedömning: Clostridioides difficile-enterit. Åtgärd: Vancomycin oralt i tio dagar, vätska och elektrolyter. Isolering med egen toalett. Information om handtvätt med tvål och vatten eftersom sprit inte tar bort sporerna. Kontroll om fem dagar.",
+    "hardWords": [
+      "antibiotikakur",
+      "Cefotaxim",
+      "Dehydrerad",
+      "Clostridioides difficile-toxin",
+      "enterit",
+      "Vancomycin",
+      "elektrolyter",
+      "Isolering",
+      "sporerna"
+    ]
+  },
+  {
+    "id": "mag-tarm-09",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Värk i vänster nedre buk, feber och förstoppning sedan tre dagar. Aktuellt: 63-årig kvinna, känd divertikulos, tidigare ett liknande anfall. Status: Temp 38,2, palpationsöm i vänster fossa, ingen peritonit. Prov: CRP 138, LPK 14,2, urinsticka utan nitrit. DT buk visar fettstråk kring sigmoideum och enstaka divertiklar utan abscess. Bedömning: Akut divertikulit utan komplikation. Åtgärd: Ciprofloxacin och Metronidazol i sju dagar, flytande föda första dygnet. Information om att öka fiber och vätska efter tillfrisknande. Kontroll vid behov, koloskopi planeras efter sex veckor för att utesluta annan sjukdom.",
+    "hardWords": [
+      "divertikulos",
+      "palpationsöm",
+      "fettstråk",
+      "sigmoideum",
+      "divertiklar",
+      "abscess",
+      "divertikulit",
+      "Ciprofloxacin",
+      "Metronidazol",
+      "tillfrisknande"
+    ]
+  },
+  {
+    "id": "mag-tarm-10",
+    "area": "mag-tarm",
+    "text": "Kontaktorsak: Svart tjärartad avföring och svindel vid resning sedan i går. Aktuellt: 71-årig man, tar Acetylsalicylsyra och Ibumetin mot artros. Status: Blek, BT 98/60, puls 108, öm i epigastriet. Prov: Hb 84, urea förhöjt, PK 1,1. Gastroskopi visar blödande ulkus i bulbus duodeni med synlig kärlstump. Bedömning: Övre gastrointestinal blödning, Forrest klass IIa. Åtgärd: Adrenalininjektion och koagulation med värmeprob, protonpumpshämmare intravenöst. Transfusion övervägs vid Hb under 80. Acetylsalicylsyra pausas tillfälligt. Information om att söka vid ny blödning.",
+    "hardWords": [
+      "tjärartad",
+      "Acetylsalicylsyra",
+      "Ibumetin",
+      "bulbus duodeni",
+      "kärlstump",
+      "Forrest klass IIa",
+      "Adrenalininjektion",
+      "koagulation",
+      "värmeprob",
+      "Transfusion",
+      "gastrointestinal"
+    ]
+  }
+]

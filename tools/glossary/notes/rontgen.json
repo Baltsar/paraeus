@@ -1,0 +1,180 @@
+[
+  {
+    "id": "rontgen-01",
+    "area": "rontgen",
+    "text": "Undersökning: Lungröntgen i två projektioner, stående. Frågeställning: Feber och hosta, misstänkt pneumoni. Fynd: Tätning i höger nedre lob med oskarp avgränsning och luftbronkogram. Ingen pleural vätska, ingen pneumothorax. Hjärtat normalstort, aorta utan aneurysm, mediastinum utan breddökning. Skelettet utan fraktur. Lungfälten i övrigt utan infiltrat och utan förkalkningar i pleura. Svar: Konsolidering i höger nedre lob, förenlig med pneumoni. Rekommendation: Klinisk korrelation och kontroll vid behov efter behandling, ny bild endast vid kvarstående besvär. Inga malignitetstecken.",
+    "hardWords": [
+      "Lungröntgen",
+      "Tätning",
+      "luftbronkogram",
+      "pleural vätska",
+      "pneumothorax",
+      "aneurysm",
+      "breddökning",
+      "infiltrat",
+      "Konsolidering",
+      "malignitetstecken",
+      "avgränsning"
+    ]
+  },
+  {
+    "id": "rontgen-02",
+    "area": "rontgen",
+    "text": "Undersökning: DT buk och bäcken med intravenös kontrast. Frågeställning: Akut buksmärta i nedre höger kvadrant. Fynd: Appendix dilaterad till 11 mm med förtjockad vägg, fettstråk kring appendix och en koprolit i basen. Ingen abscess och ingen fri luft. Tunntarmen något utspänd men utan ileus. Njurar och gallvägar utan stenar. Skelettet utan patologisk fraktur. Inga förstorade lymfknutor i bäckenet och ingen fri vätska. Svar: Bild av akut appendicit utan tecken till perforation. Rekommendation: Kirurgisk bedömning omgående.",
+    "hardWords": [
+      "intravenös kontrast",
+      "kvadrant",
+      "dilaterad",
+      "fettstråk",
+      "koprolit",
+      "abscess",
+      "fri luft",
+      "ileus",
+      "gallvägar",
+      "perforation",
+      "appendicit"
+    ]
+  },
+  {
+    "id": "rontgen-03",
+    "area": "rontgen",
+    "text": "Undersökning: MR höger knä utan kontrast. Frågeställning: Låsningssymtom och smärta efter vridning. Fynd: Vertikal ruptur i bakre hornet av mediala menisken med dislokation av fragmentet. Främre korsbandet intakt med normal signal. Mindre mängd ledvätska, ingen större broskdefekt. Laterala menisken utan ruptur och laterala kollateralligamentet normalt. Patellofemorala leden utan påtaglig artros. Inga tecken till benmärgsödem i mediala kondylen. Svar: Meniskruptur medialt med instabilt fragment, vilket förklarar låsningarna. Rekommendation: Ortopedisk bedömning för eventuell artroskopi.",
+    "hardWords": [
+      "Låsningssymtom",
+      "Vertikal ruptur",
+      "mediala menisken",
+      "dislokation",
+      "Främre korsbandet",
+      "ledvätska",
+      "broskdefekt",
+      "kollateralligamentet",
+      "Patellofemorala",
+      "Meniskruptur",
+      "artroskopi"
+    ]
+  },
+  {
+    "id": "rontgen-04",
+    "area": "rontgen",
+    "text": "Undersökning: Ultraljud övre buk. Frågeställning: Återkommande smärta under höger revbensbåge, misstänkta gallstenar. Fynd: Flera hyperekogena strukturer i gallblåsan med dorsala skuggor, den största cirka 12 mm. Väggen 3 mm och ingen perikolecystisk vätska. Gallgången 5 mm, ingen sten i ductus choledochus. Lever och pankreas normalt ekogena, leverns storlek normal, njurarna utan hydronefros. Ingen fri vätska i buken. Svar: Gallstenar utan tecken till akut kolecystit. Rekommendation: Korrelera till symtom, kirurgisk bedömning vid recidiv.",
+    "hardWords": [
+      "revbensbåge",
+      "hyperekogena strukturer",
+      "dorsala skuggor",
+      "perikolecystisk vätska",
+      "Gallgången",
+      "ductus choledochus",
+      "ekogena",
+      "hydronefros",
+      "kolecystit",
+      "recidiv"
+    ]
+  },
+  {
+    "id": "rontgen-05",
+    "area": "rontgen",
+    "text": "Undersökning: Mammografi båda sidor, screening, utförd enligt programmet. Fynd: Fettrik bröstkörtel, inga misstänkta förkalkningar och inga spikulära förändringar. Ingen hudförtjockning, inga indragningar av vårtan och inga förändringar i vårtgården. En rund, välavgränsad förändring på 8 mm i vänster bröst, vid tilläggsbilder bedömd som godartad cysta, vilket också bekräftas vid ultraljud. Lymfknutor i armhålorna normala. Svar: Inga tecken till malignitet, BI-RADS 2. Rekommendation: Ordinarie screening om två år. Kvinnan informeras skriftligt om svaret.",
+    "hardWords": [
+      "bröstkörtel",
+      "förkalkningar",
+      "spikulära förändringar",
+      "hudförtjockning",
+      "indragningar",
+      "välavgränsad",
+      "tilläggsbilder",
+      "godartad",
+      "malignitet",
+      "BI-RADS",
+      "Ordinarie screening"
+    ]
+  },
+  {
+    "id": "rontgen-06",
+    "area": "rontgen",
+    "text": "Undersökning: Skelettdensitometri med DXA, ländrygg och höft. Frågeställning: Fragilitetsfraktur i handleden och ökad frakturrisk. Fynd: T-värde ländrygg -2,7, höft -2,4 och femoral collum -2,5. Z-värde åldersmatchat -1,1. Tidigare handledsfraktur dokumenterad, i övrigt inga kända kompressionsfrakturer i bröst- och ländrygg. Undersökningen utförd enligt standard med patienten liggande. Mätningarna godkända, inga rörelseartefakter. Svar: Osteoporos enligt T-värde under -2,5. Rekommendation: Bedömning av kalcium, D-vitamin och njurfunktion inför behandling med bisfosfonat. Frakturriskbedömning med FRAX rekommenderas.",
+    "hardWords": [
+      "Skelettdensitometri",
+      "Fragilitetsfraktur",
+      "T-värde",
+      "femoral collum",
+      "Z-värde",
+      "kompressionsfrakturer",
+      "rörelseartefakter",
+      "Osteoporos",
+      "bisfosfonat",
+      "FRAX"
+    ]
+  },
+  {
+    "id": "rontgen-07",
+    "area": "rontgen",
+    "text": "Undersökning: DT skalle utan kontrast, akut. Frågeställning: Skalltrauma vid fall, patient på antikoagulantia. Fynd: Ingen intrakraniell blödning och ingen subdural eller epidural samling. Inga frakturer i skallvalvet, ingen blödning i bakre skallgropen och käkarna utan fraktur. Basala cisterner öppna, ingen midlineförskjutning och inga tecken till ödem. Små förkalkningar i plexuskropparna, utan betydelse. Bihålorna utan vätska. Svar: Normalt DT skalle, ingen skada som kräver åtgärd. Rekommendation: Klinisk observation enligt rutin på akutmottagningen, ny bild vid försämring.",
+    "hardWords": [
+      "DT skalle",
+      "antikoagulantia",
+      "intrakraniell blödning",
+      "subdural",
+      "epidural samling",
+      "skallvalvet",
+      "cisterner",
+      "midlineförskjutning",
+      "ödem",
+      "plexuskropparna",
+      "förkalkningar"
+    ]
+  },
+  {
+    "id": "rontgen-08",
+    "area": "rontgen",
+    "text": "Undersökning: Röntgen axel vänster, två projektioner. Frågeställning: Smärta och rörelseinskränkning efter fall. Fynd: Humerushuvudet står nedanför glenoiden, förenligt med framåt luxation. Ingen fraktur i tuberculum majus och ingen fraktur i skulderbladet eller nyckelbenet. Ingen säker Bankart-skada på denna undersökning. Akromioklavikularleden utan luxation och ingen calcifikation i rotatorkuffen. Skelettet i övrigt utan anmärkning. Ingen sensibilitetsnedsättning i handen vid klinisk kontroll. Svar: Främre axelluxation utan samtidig fraktur. Rekommendation: Reposition och kontrollröntgen efteråt, ortopedisk uppföljning inom två veckor.",
+    "hardWords": [
+      "rörelseinskränkning",
+      "Humerushuvudet",
+      "glenoiden",
+      "framåt luxation",
+      "tuberculum majus",
+      "Bankart-skada",
+      "Akromioklavikularleden",
+      "calcifikation",
+      "rotatorkuffen",
+      "axelluxation",
+      "Reposition"
+    ]
+  },
+  {
+    "id": "rontgen-09",
+    "area": "rontgen",
+    "text": "Undersökning: DT buk med jodkontrast, avbruten. Förlopp: Cirka två minuter efter injektionen blev patienten varm, kliande och rodnade i ansiktet, utslag på bröstet, lätt andnöd och obehag i halsen. Vaken hela tiden, inget blodtrycksfall, SpO2 95 procent. Åtgärd: Injektionen stoppades, adrenalin givet intramuskulärt, syrgas på grimma, kortison och antihistamin intravenöst. Symtomen avtog inom tio minuter. Svar: Lindrig till medelsvår kontrastmedelsreaktion. Rekommendation: Noteras i journalen som jodallergi, premedicinering inför framtida kontrastundersökningar och information till patienten.",
+    "hardWords": [
+      "jodkontrast",
+      "injektionen",
+      "kliande",
+      "blodtrycksfall",
+      "adrenalin",
+      "intramuskulärt",
+      "grimma",
+      "antihistamin",
+      "jodallergi",
+      "premedicinering",
+      "kontrastmedelsreaktion"
+    ]
+  },
+  {
+    "id": "rontgen-10",
+    "area": "rontgen",
+    "text": "Undersökning: Lågdos-DT thorax, uppföljning av lungnodulus och utförd enligt programmet. Frågeställning: Nodulus i höger överlob påvisad vid tidigare undersökning. Fynd: Nodulus 7 mm, oförändrad storlek jämfört med undersökningen för tolv månader sedan, mjukt avgränsad, ingen spikulering och ingen kavitetsbildning. Inga nya noduli och inga förstorade lymfknutor i mediastinum eller hilus. Ingen pleuravätska och inga infiltrat. Svar: Stabil lungnodulus med låg sannolikhet för malignitet. Rekommendation: Avsluta uppföljningen enligt program, ny undersökning endast vid symtom.",
+    "hardWords": [
+      "Lågdos-DT",
+      "lungnodulus",
+      "Nodulus",
+      "spikulering",
+      "kavitetsbildning",
+      "noduli",
+      "lymfknutor",
+      "mediastinum",
+      "hilus",
+      "pleuravätska",
+      "malignitet"
+    ]
+  }
+]

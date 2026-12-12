@@ -1,0 +1,30 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["arn1"],
+  "framework": "vite",
+  "buildCommand": "PARAEUS_BUILD=online pnpm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    { "source": "/forsta-din-journal", "destination": "/forsta-din-journal.html" },
+    { "source": "/vantelista", "destination": "https://paraeus-com.vercel.app/" },
+    { "source": "/integritet", "destination": "https://paraeus-com.vercel.app/integritet" },
+    { "source": "/tack", "destination": "https://paraeus-com.vercel.app/tack" },
+    { "source": "/en/", "destination": "https://paraeus-com.vercel.app/en/" },
+    { "source": "/es/", "destination": "https://paraeus-com.vercel.app/es/" },
+    { "source": "/ar/", "destination": "https://paraeus-com.vercel.app/ar/" },
+    { "source": "/en/:path*", "destination": "https://paraeus-com.vercel.app/en/:path*" },
+    { "source": "/es/:path*", "destination": "https://paraeus-com.vercel.app/es/:path*" },
+    { "source": "/ar/:path*", "destination": "https://paraeus-com.vercel.app/ar/:path*" },
+    { "source": "/styles.css", "destination": "https://paraeus-com.vercel.app/styles.css" },
+    { "source": "/form.js", "destination": "https://paraeus-com.vercel.app/form.js" },
+    { "source": "/body.webp", "destination": "https://paraeus-com.vercel.app/body.webp" },
+    { "source": "/og/:path*", "destination": "https://paraeus-com.vercel.app/og/:path*" },
+    { "source": "/_og/:path*", "destination": "https://paraeus-com.vercel.app/_og/:path*" }
+  ],
+  "headers": [
+    {
+      "source": "/vantelista",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex" }]
+    }
+  ]
+}

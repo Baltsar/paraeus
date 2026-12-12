@@ -1,0 +1,5151 @@
+{
+  "source": "Socialstyrelsens termbank",
+  "release": "4.3.6",
+  "date": "2025-12-17",
+  "licence": "CC0",
+  "url": "https://www.socialstyrelsen.se/siteassets/sharepoint-dokument/dokument-webb/ovrigt/socialstyrelsenstermbank_komplett.xml",
+  "terms": [
+    {
+      "id": "15517138814054",
+      "term": "hälso- och sjukvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärder för att medicinskt förebygga, utreda och behandla sjukdomar och skador",
+      "source": "Baserad på 2 kap. 1 § första stycket 1 hälso- och sjukvårdslagen (2017:30)"
+    },
+    {
+      "id": "15517138814064",
+      "term": "teknisk sprit",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sprit som är avsedd att användas för tekniskt, industriellt, medicinskt, vetenskapligt eller annat likartat ändamål",
+      "source": "1 § lagen (1961:181) om försäljning av teknisk sprit m.m."
+    },
+    {
+      "id": "15517138814071",
+      "term": "insemination",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "införande av sperma i en kvinna på konstlad väg",
+      "source": "1 § lagen (1984:1140) om insemination"
+    },
+    {
+      "id": "15517138814081",
+      "term": "transplantation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ingrepp för att ta tillvara organ eller annat biologiskt material från levande eller avliden människa för behandling av sjukdom eller kroppsskada hos annan människa",
+      "source": "1 § lagen (1995:831) om transplantation m.m."
+    },
+    {
+      "id": "15517138814089",
+      "term": "sterilisering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(avseende fortplantning:) ingrepp i könsorganen som utan att innebära kastrering medför varaktigt upphävande av fortplantningsförmågan",
+      "source": "1 § steriliseringslagen (1975:580)"
+    },
+    {
+      "id": "15517138814098",
+      "term": "allmänfarlig sjukdom",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "smittsam sjukdom som kan vara livshotande, innebära långvarig sjukdom eller svårt lidande eller medföra andra allvarliga konsekvenser och där det finns möjlighet att förebygga smittspridning genom åtgärder som riktas till den smittade",
+      "source": "1 kap. 3 § smittskyddslagen (2004:168)"
+    },
+    {
+      "id": "15517138814106",
+      "term": "samhällsfarlig sjukdom",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "allmänfarlig sjukdom som kan få en spridning i samhället som innebär en allvarlig störning eller överhängande risk för en allvarlig störning i viktiga samhällsfunktioner och som kräver extraordinära smittskyddsåtgärder",
+      "source": "1 kap. 3 § smittskyddslagen (2004:168)"
+    },
+    {
+      "id": "15517138814114",
+      "term": "smittsam sjukdom",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sjukdom som kan överföras till eller mellan människor och som kan innebära ett inte ringa hot mot människors hälsa",
+      "source": "1 kap. 3 § smittskyddslagen (2004:168)"
+    },
+    {
+      "id": "15517138814122",
+      "term": "läkemedelsförråd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utrymme för förvaring av läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138814138",
+      "term": "bosättningskommun",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den kommun där en viss person anses vara bosatt",
+      "source": "16 § lagen (1993:387) om stöd och service till vissa funktionshindrade."
+    },
+    {
+      "id": "15517138814147",
+      "term": "farmaceut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som är behörig att utöva yrke som apotekare eller receptarie",
+      "source": "2 § Läkemedelsverkets föreskrifter (LVFS 1997:10) om förordnande och utlämnande av läkemedel m.m."
+    },
+    {
+      "id": "15517138814154",
+      "term": "medicinteknisk produkt för in vitro-diagnostik",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "medicinteknisk produkt avsedd att användas in vitro vid undersökning av prover från människor",
+      "source": "2 § Läkemedelsverkets föreskrifter (LVFS 2001:7) om medicintekniska produkter för in vitro-diagnostik."
+    },
+    {
+      "id": "15517138814235",
+      "term": "familjehem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) enskilt hem som på uppdrag av socialnämnden eller motsvarande tar emot barn och ungdomar för stadigvarande vård och fostran eller vuxna för vård och omvårdnad och vars verksamhet inte bedrivs yrkesmässigt",
+      "source": null
+    },
+    {
+      "id": "15517138814243",
+      "term": "läkemedelsbiverkning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ogynnsam och oavsedd reaktion på ett läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138814251",
+      "term": "sjuktransportorganisation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "organisation för att till och från vårdenhet eller läkare transportera personer vilkas tillstånd kräver att transporten utförs med transportmedel som är särskilt inrättade för ändamålet",
+      "source": "Baserad på 7 kap. 6 § hälso- och sjukvårdslagen (2017:30)"
+    },
+    {
+      "id": "15517138814259",
+      "term": "personkrets",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "grupp av personer som omfattas av lagen om stöd och service till vissa funktionshindrade",
+      "source": "Baserad på 1 § lagen (1993:387) om stöd och service till vissa funktionshindrade"
+    },
+    {
+      "id": "15517138814267",
+      "term": "placeringskommun",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den kommun som beslutat om en viss persons vistelse i annan kommun i familjehem, hem för vård eller boende, särskilt boende för äldre eller boende med särskild service",
+      "source": "Baserad på 16 kap. 2 § socialtjänstlagen (2001:453)"
+    },
+    {
+      "id": "15517138814275",
+      "term": "faxrecept",
+      "synonyms": [
+        "telefaxrecept"
+      ],
+      "status": "rekommenderad",
+      "definition": "recept som överförs från förskrivare till apotek via fax",
+      "source": "2 § Läkemedelsverkets föreskrifter (LVFS 1997:10) om förordnande och utlämnande av läkemedel m.m."
+    },
+    {
+      "id": "15517138814285",
+      "term": "naturläkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedel vars verksamma beståndsdelar utgörs av en djurdel, bakteriekultur, mineral, salt eller saltlösning och som inte är alltför bearbetade",
+      "source": "Baserad på 2 § Läkemedelsverkets föreskrifter (LVFS 2006:11) om godkännande av läkemedel för försäljning m.m."
+    },
+    {
+      "id": "15517138814293",
+      "term": "ansvarig kommun",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den kommun som enligt lag är ansvarig för att ge stöd och hjälp till en viss person",
+      "source": "Baserad på 2 kap, 1-2 §§ och 16 kap. 2 § socialtjänstlagen (2001:453)"
+    },
+    {
+      "id": "15517138814302",
+      "term": "faderskapsutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utredning som syftar till att fastställa vem som är far till ett barn",
+      "source": "Baserad på 2 kap. 1 § föräldrabalken (1949:381)"
+    },
+    {
+      "id": "15517138814311",
+      "term": "föräldraskapsutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utredning som syftar till att fastställa vem som, förutom modern, är att anse som förälder till ett barn som tillkommit genom assisterad befruktning av modern i ett förhållande mellan två kvinnor",
+      "source": "Baserad på 2 kap. 8 a § föräldrabalken (1949:381)"
+    },
+    {
+      "id": "15517138814328",
+      "term": "hem för vård eller boende",
+      "synonyms": [
+        "HVB"
+      ],
+      "status": "rekommenderad",
+      "definition": "boende som tillhandahåller platser för heldygnsvistelse tillsammans med insatser i form av vård eller behandling",
+      "source": null
+    },
+    {
+      "id": "15517138814337",
+      "term": "primärvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvårdsverksamhet där öppen vård ges utan avgränsning när det gäller sjukdomar, ålder eller patientgrupper",
+      "source": "2 kap. 6 § första meningen hälso- och sjukvårdslagen (2017:30)"
+    },
+    {
+      "id": "15517138814345",
+      "term": "anhörigvårdare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som vårdar närstående som är långvarigt sjuk, äldre eller har funktionsnedsättning",
+      "source": "Baserad på 5 kap. 10 § socialtjänstlagen (2001:453)"
+    },
+    {
+      "id": "15517138814354",
+      "term": "samarbetssamtal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samtal under sakkunnig ledning som syftar till att föräldrar ska nå enighet i frågor om vårdnad, boende och umgänge",
+      "source": "Baserad på 5 kap. 3 § socialtjänstlagen (2001:453)"
+    },
+    {
+      "id": "15517138814369",
+      "term": "medgivandeutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utredning som syftar till att ge socialnämnden underlag för beslut om medgivande att i enskilt hem få ta emot annans barn för stadigvarande vård och fostran",
+      "source": "Baserad på 6 kap. 6 § socialtjänstlagen (2001:453)"
+    },
+    {
+      "id": "15517138814384",
+      "term": "personlig assistans",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "LSS-insats i form av personligt utformat stöd som ges åt person som på grund av stora och varaktiga funktionsnedsättningar behöver hjälp med att tillgodose grundläggande behov",
+      "source": "Baserad på 9 a § lagen (1993:387) om stöd och service till vissa funktionshindrade"
+    },
+    {
+      "id": "15517138814397",
+      "term": "coachning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "stödjande samtal i form av en samtalsserie där den enskilde med stöd, uppmuntran och frågor från coachen själv ska komma fram till vad han eller hon vill förändra i sin livssituation och formulera detta i en plan",
+      "source": "Baserad på FoU-Södertörn Skriftserie nr 51/06"
+    },
+    {
+      "id": "15517138814405",
+      "term": "vistelsekommun",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kommun som en viss person tillfälligt vistas i när hjälpbehov inträder",
+      "source": "Baserad på Handbok om ekonomiskt bistånd, 2000"
+    },
+    {
+      "id": "15517138814421",
+      "term": "medicinteknisk produkt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "produkt som används för att \npåvisa, förebygga, övervaka, behandla eller lindra en sjukdom,\npåvisa, övervaka, behandla, lindra eller kompensera en skada eller en funktionsnedsättning,\nundersöka, ändra eller ersätta anatomi eller en fysiologisk process eller kontrollera befruktning",
+      "source": "Baserad på lagen (1993:584) om medicintekniska produkter samt ändringar"
+    },
+    {
+      "id": "15517138814434",
+      "term": "färdtjänst",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "särskilt anordnad transport för person med funktionsnedsättning",
+      "source": "Baserad på lagen (1997:736) om färdtjänst"
+    },
+    {
+      "id": "15517138814442",
+      "term": "vårdnadshavare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förälder eller av domstol särskilt utsedd person som har att utöva vårdnaden om ett barn",
+      "source": "Baserad på Nationalencyklopedin"
+    },
+    {
+      "id": "15517138814453",
+      "term": "anmälningsskyldighet",
+      "synonyms": [
+        "anmälningsplikt"
+      ],
+      "status": "rekommenderad",
+      "definition": "skyldighet enligt lag att anmäla någon eller något",
+      "source": "Baserad på Nationalencyklopedin"
+    },
+    {
+      "id": "15517138814463",
+      "term": "mål",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "avsett resultat av aktivitet",
+      "source": "Baserad på Nationalencyklopedin, Svensk Ordbok"
+    },
+    {
+      "id": "15517138814473",
+      "term": "plan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sammanställning av genomförd planering",
+      "source": "Baserad på Nationalencyklopedin, Svensk Ordbok"
+    },
+    {
+      "id": "15517138814483",
+      "term": "ombud",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som har fullmakt att föra talan för annan person eller grupp och bevaka personens eller gruppens intressen",
+      "source": "Baserad på Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138814491",
+      "term": "körkort",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "dokument som ger behörighet att framföra vissa motordrivna fordon",
+      "source": "Baserad på Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138814499",
+      "term": "vapenlicens",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tillstånd att inneha skjutvapen",
+      "source": "Baserad på Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138814507",
+      "term": "anmälan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "meddelande i vilket någon eller något anmäls",
+      "source": "Baserad på Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138814515",
+      "term": "trygghetslarm",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "larmanordning varmed hjälp kan påkallas av någon i nödsituation",
+      "source": "Baserad på Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138814524",
+      "term": "journalhandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "handling som upprättas eller inkommer i samband med vården av en patient och som innehåller uppgifter om patientens hälsotillstånd eller andra personliga förhållanden eller om vidtagna eller planerade vårdåtgärder",
+      "source": "Baserad på patientdatalagen (2008:355)"
+    },
+    {
+      "id": "15517138814538",
+      "term": "korttidstillsyn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "LSS-insats i form av tillsyn utanför det egna hemmet för barn över 12 år med funktionsnedsättning",
+      "source": "Baserad på proposition 1992/93:159"
+    },
+    {
+      "id": "15517138814547",
+      "term": "utskrivningsklar patient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "patient som av behandlande läkare inte längre bedöms behöva sluten vård",
+      "source": "Baserad på proposition 2002/03:20, Samverkan mellan kommuner och landsting inom vård- och omsorgsområdet, sid. 41"
+    },
+    {
+      "id": "15517138814561",
+      "term": "larmcentral",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "plats där larm tas emot och vidarebefordras till berörda instanser",
+      "source": null
+    },
+    {
+      "id": "15517138814574",
+      "term": "planering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "verksamhet som förbereder framtida aktiviteter för att bestämda mål ska uppnås",
+      "source": "Baserad på Tekniska basord, TNC 98, 1995"
+    },
+    {
+      "id": "15517138814583",
+      "term": "perkutan endoskopisk gastrostomi",
+      "synonyms": [
+        "PEG"
+      ],
+      "status": "rekommenderad",
+      "definition": "öppning mellan magsäck och bukvägg som anlagts med hjälp av endoskop",
+      "source": null
+    },
+    {
+      "id": "15517138814593",
+      "term": "vägledning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) individuellt inriktad insats i form av information, kunskap och motivation som syftar till att ge den enskilde underlag för beslut i en valsituation och som ges vid enstaka tillfällen",
+      "source": "Baserad på TNC:s definition av arbetsvägledning i Ordlista för arbetslivsinriktad rehabilitering, TNC 97, 1995"
+    },
+    {
+      "id": "15517138814601",
+      "term": "hälsa",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "fysiskt, psykiskt och socialt välbefinnande, och inte endast frånvaro av sjukdom eller skada",
+      "source": "Baserad på WHO:s definition av hälsa"
+    },
+    {
+      "id": "15517138814617",
+      "term": "beslutsmotivering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av ett slutligt beslut som tydligt anger de skäl som ligger till grund för beslutet",
+      "source": null
+    },
+    {
+      "id": "15517138814628",
+      "term": "förhandsbedömning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(enligt SoL:) bedömning av om en nämnd ska inleda en utredning eller inte",
+      "source": null
+    },
+    {
+      "id": "15517138814637",
+      "term": "förhandsbesked",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(enligt LSS:) beslut eller bindande besked om den enskildes rätt till insatser från den kommun där den enskilde har för avsikt att bosätta sig",
+      "source": null
+    },
+    {
+      "id": "15517138814645",
+      "term": "beslutsmeddelande",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) meddelande i vilket en nämnd underrättar den enskilde om innehållet i ett beslut",
+      "source": null
+    },
+    {
+      "id": "15517138814654",
+      "term": "beslutsmening",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av ett slutligt beslut som tydligt anger vad som har beslutats",
+      "source": null
+    },
+    {
+      "id": "15517138814662",
+      "term": "förmynderskap",
+      "synonyms": [
+        "förmyndarskap"
+      ],
+      "status": "rekommenderad",
+      "definition": "förvaltning av omyndigs egendom samt befogenheter att företräda denne i andra angelägenheter än dem som rör dennes person",
+      "source": "Juridikens termer 1988"
+    },
+    {
+      "id": "15517138814672",
+      "term": "kroppsfunktioner",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kroppssystemens fysiologiska funktioner inklusive psykologiska funktioner",
+      "source": "Klassifikation av funktionstillstånd, funktionshinder och hälsa, ICF"
+    },
+    {
+      "id": "15517138814680",
+      "term": "kroppsstrukturer",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kroppens anatomiska delar",
+      "source": "Klassifikation av funktionstillstånd, funktionshinder och hälsa, ICF"
+    },
+    {
+      "id": "15517138815008",
+      "term": "enhet",
+      "synonyms": [
+        "sort"
+      ],
+      "status": "rekommenderad",
+      "definition": "fastlagt jämförelsevärde av en storhet",
+      "source": "Nationalencyklopedin"
+    },
+    {
+      "id": "15517138815020",
+      "term": "rekvisition",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beställning (av något) från större förråd e.d.",
+      "source": "Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138815028",
+      "term": "förnamn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "persons individuella namn eller dopnamn",
+      "source": "Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138815038",
+      "term": "efternamn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "namn som anger släkt- eller familjetillhörighet",
+      "source": "Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138815585",
+      "term": "förbrukningsartikel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vara som fortlöpande förbrukas",
+      "source": "Nationalencyklopedins ordbok"
+    },
+    {
+      "id": "15517138815595",
+      "term": "dagkirurgi",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "dagsjukvård där den kirurgiska åtgärden normalt kräver att patienten får anestesi och en period av postoperativ övervakning",
+      "source": "SKL:s verksamhetsstatistik enligt VI 2000"
+    },
+    {
+      "id": "15517138815605",
+      "term": "dagmedicin",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "dagsjukvård där den medicinska åtgärden omfattar diagnostik eller terapi som normalt kräver en period av observation",
+      "source": "SKL:s verksamhetsstatistik enligt VI 2000"
+    },
+    {
+      "id": "15517138815614",
+      "term": "dagsjukvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppen vård som innebär mer omfattande och/eller resurskrävande insatser än vad ett öppenvårdsbesök normalt kräver",
+      "source": "SKL:s verksamhetsstatistik enligt VI 2000"
+    },
+    {
+      "id": "15517138815623",
+      "term": "övrig dagsjukvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "annan dagsjukvård än dagkirurgi och dagmedicin",
+      "source": "SKL:s verksamhetsstatistik enligt VI 2000"
+    },
+    {
+      "id": "15517138815632",
+      "term": "beslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "avgörande i viss fråga",
+      "source": "Norstedts Svensk ordbok 1999"
+    },
+    {
+      "id": "15517138815641",
+      "term": "patientjournal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "en eller flera journalhandlingar som rör samma patient",
+      "source": "Patientdatalagen (2008:355)"
+    },
+    {
+      "id": "15517138815650",
+      "term": "ytlig kroppsbesiktning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "granskning av de delar av den nakna kroppen som är synliga samt armhålor, hår och fotsulor",
+      "source": "Proposition 1990/91:58"
+    },
+    {
+      "id": "15517138815658",
+      "term": "folkbokföringskommun",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den kommun där den enskilde är folkbokförd",
+      "source": "Proposition 1996/97:124, Ändring i socialtjänstlagen"
+    },
+    {
+      "id": "15517138815668",
+      "term": "allmäntjänstgöring för läkare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "praktisk tjänstgöring efter läkarexamen för att kunna bli legitimerad läkare",
+      "source": "Proposition 1997/98:5, Läkarnas vidareutbildning"
+    },
+    {
+      "id": "15517138815676",
+      "term": "uppmärksamhetsinformation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "information i en patientjournal som behöver uppmärksammas särskilt",
+      "source": null
+    },
+    {
+      "id": "15517138815684",
+      "term": "uppmärksamhetssignal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "signal som överför uppmärksamhetsinformation",
+      "source": null
+    },
+    {
+      "id": "15517138815708",
+      "term": "överkänslighet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ökad känslighet vid kontakt med faktorer i omgivningen som vanligtvis tolereras av en majoritet av människor",
+      "source": null
+    },
+    {
+      "id": "15517138815740",
+      "term": "bassängbad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "anläggning som är avsedd för vattenaktiviteter",
+      "source": "Socialstyrelsens allmänna råd om bassängbad, SOSFS 2004:7 (M)"
+    },
+    {
+      "id": "15517138815749",
+      "term": "tillsynsmyndighet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom miljö- och hälsoskydd:) den kommunala nämnd som utövar den operativa tillsynen över miljö- och hälsoskyddet i kommunen",
+      "source": "Socialstyrelsens allmänna råd om bassängbad, SOSFS 2004:7 (M)"
+    },
+    {
+      "id": "15517138815757",
+      "term": "verksamhetsutövare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(för bassängbad:) fysisk eller juridisk person som driver bassängbad",
+      "source": "Socialstyrelsens allmänna råd om bassängbad, SOSFS 2004:7 (M)"
+    },
+    {
+      "id": "15517138815766",
+      "term": "säkerhetshandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "handling som innehåller teknisk beskrivning av säkerheten",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815774",
+      "term": "säkerhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom psykiatrisk tvångsvård och rättspsykiatrisk vård samt rättspsykiatrisk undersökning:) skydd för patienter, personal och samhället i övrigt i samband med psykiatrisk tvångsvård, rättspsykiatrisk vård eller rättspsykiatrisk undersökning",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815783",
+      "term": "inre säkerhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom psykiatrisk tvångsvård och rättspsykiatrisk vård samt rättspsykiatrisk undersökning:) säkerhet inom en avdelning",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815791",
+      "term": "yttre säkerhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom psykiatrisk tvångsvård och rättspsykiatrisk vård samt rättspsykiatrisk undersökning:) en avdelnings skalskydd och perimeterskydd",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815800",
+      "term": "skalskydd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom psykiatrisk tvångsvård och rättspsykiatrisk vård samt rättspsykiatrisk undersökning:) skydd i form av en avdelnings fysiska gränser",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815808",
+      "term": "perimeterskydd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom psykiatrisk tvångsvård och rättspsykiatrisk vård samt rättspsykiatrisk undersökning:) skydd inom en verksamhets område men utanför skalskyddet för att fördröja rymning och fritagning samt förhindra otillbörlig kontakt genom skalskyddet",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815817",
+      "term": "säkerhetsanpassning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärder som vidtas för att åstadkomma säkerhet",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815826",
+      "term": "anmälningsansvarig",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "befattningshavare som vårdgivaren utsett att svara för anmälningsskyldigheten",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2006:9) om säkerhet vid sjukvårdsinrättningar som ger psykiatrisk tvångsvård och rättspsykiatrisk vård samt vid enheter för rättspsykiatrisk undersökning"
+    },
+    {
+      "id": "15517138815834",
+      "term": "informationssäkerhetspolicy",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "policy som anger mål och inriktning för samt styr en organisations informationssäkerhetsarbete",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2008:14) om informations-hantering och journalföring i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138815842",
+      "term": "signera",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "påföra signatur i syfte att styrka riktighet och säkerställa spårbarhet",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2008:14) om informations-hantering och journalföring i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138815850",
+      "term": "autentisering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kontroll av uppgiven identitet",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2008:14) om informations-hantering och journalföring i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138815859",
+      "term": "ledningssystem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "system för att fastställa grundprinciper för ledning av verksamheten och ställa upp mål samt för att uppnå dessa mål",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2008:14) om informations-hantering och journalföring i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138815868",
+      "term": "informationssystem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "system som insamlar, bearbetar, lagrar eller distribuerar och presenterar information",
+      "source": "Socialstyrelsens föreskrifter (SOSFS 2008:14) om informations-hantering och journalföring i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138815877",
+      "term": "avvikelsehantering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "det att identifiera och rapportera avvikelser, klarlägga och åtgärda orsakerna, dokumentera detta samt bedöma åtgärdernas effekt och sammanställa och återföra resultaten",
+      "source": null
+    },
+    {
+      "id": "15517138815884",
+      "term": "handläggning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) förfarande som börjar med att ett ärende öppnas och efter utredning avslutas med ett beslut",
+      "source": "2 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (2014:5) om dokumentation i verksamhet som bedrivs med stöd av SoL, LVU, LVM och LSS"
+    },
+    {
+      "id": "15517138815894",
+      "term": "journal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) den del av en personakt där anteckningar av betydelse för handläggning av ett ärende samt för genomförande och uppföljning av en insats görs i kronologisk ordning",
+      "source": "2 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (2014:5) om dokumentation i verksamhet som bedrivs med stöd av SoL, LVU, LVM och LSS"
+    },
+    {
+      "id": "15517138815919",
+      "term": "handling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "framställning i skrift eller bild samt upptagning som kan läsas, avlyssnas eller på annat sätt uppfattas endast med tekniskt hjälpmedel",
+      "source": "2 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (2014:5) om dokumentation i verksamhet som bedrivs med stöd av SoL, LVU, LVM och LSS"
+    },
+    {
+      "id": "15517138815928",
+      "term": "personakt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "akt som innehåller journalanteckningar och andra handlingar om en eller flera personer som är eller har varit aktuella för utredning eller insats inom socialtjänsten eller verksamhet som bedrivs med stöd av LSS",
+      "source": "2 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (2014:5) om dokumentation i verksamhet som bedrivs med stöd av SoL, LVU, LVM och LSS"
+    },
+    {
+      "id": "15517138815936",
+      "term": "sjukvårdsledare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvårdspersonal som leder sjukvårdens arbete",
+      "source": null
+    },
+    {
+      "id": "15517138815944",
+      "term": "personlig skyddsutrustning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skyddsutrustning som är avsedd att användas av en person till skydd mot en eller flera hälso- eller säkerhetsrisker",
+      "source": null
+    },
+    {
+      "id": "15517138815952",
+      "term": "särskild händelse",
+      "synonyms": [
+        "allvarlig händelse"
+      ],
+      "status": "rekommenderad",
+      "definition": "händelse som är så omfattande eller krävande att resurserna måste organiseras, ledas och användas på särskilt sätt",
+      "source": null
+    },
+    {
+      "id": "15517138815961",
+      "term": "höjd beredskap",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beredskap att stärka Sveriges försvarsförmåga",
+      "source": null
+    },
+    {
+      "id": "15517138815968",
+      "term": "katastrofmedicinsk beredskap",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beredskap att bedriva hälso- och sjukvård i syfte att minimera negativa konsekvenser vid särskild händelse",
+      "source": null
+    },
+    {
+      "id": "15517138815975",
+      "term": "katastrofmedicinsk beredskapsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "fastställd plan som beskriver hur hälso- och sjukvården ska organiseras vid särskild händelse",
+      "source": null
+    },
+    {
+      "id": "15517138815985",
+      "term": "medicinskt ansvarig",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "legitimerad hälso- och sjukvårdspersonal som prioriterar och beslutar om medicinska åtgärder",
+      "source": null
+    },
+    {
+      "id": "15517138815994",
+      "term": "skadehändelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse som orsakar skada på människor, miljö eller egendom",
+      "source": null
+    },
+    {
+      "id": "15517138816003",
+      "term": "tjänsteman i beredskap",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ständigt bemannad funktion som ansvarar för att initialt hantera information om misstänkt särskild händelse",
+      "source": null
+    },
+    {
+      "id": "15517138816011",
+      "term": "beredskap",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tillstånd att vara beredd på kommande händelseutveckling",
+      "source": null
+    },
+    {
+      "id": "15517138816019",
+      "term": "katastrof",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "särskild händelse där tillgängliga resurser är otillräckliga i förhållande till det akuta behovet och belastningen är så hög att normala kvalitetskrav trots adekvata åtgärder inte längre kan upprätthållas",
+      "source": null
+    },
+    {
+      "id": "15517138816027",
+      "term": "PKL-grupp",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "krisledningsgrupp inom landstinget som är avsedd att leda och samordna det psykiatriska och psykosociala omhändertagandet av drabbade, anhöriga och personal vid särskild händelse",
+      "source": null
+    },
+    {
+      "id": "15517138816035",
+      "term": "POSOM-grupp",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "grupp som verkar inom kommunen och som är avsedd att leda och samordna det psykologiska och sociala omhändertagandet av drabbade, anhöriga och personal vid särskild händelse",
+      "source": null
+    },
+    {
+      "id": "15517138816044",
+      "term": "prehospital akutsjukvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "omedelbara medicinska insatser som utförs utanför vårdenhet av hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138816052",
+      "term": "sjukvårdsgrupp",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "grupp bestående av hälso- och sjukvårdspersonal med särskild katastrofmedicinsk utbildning som är utrustad för att arbeta inom skadeområde",
+      "source": null
+    },
+    {
+      "id": "15517138816060",
+      "term": "skadekort",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "journalhandling som används av hälso- och sjukvårdspersonal vid arbete inom skadeområde",
+      "source": null
+    },
+    {
+      "id": "15517138816068",
+      "term": "stor olycka",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "särskild händelse där tillgängliga resurser är otillräckliga i förhållande till det akuta behovet, men där det genom omfördelning av resurser och förändrad teknik är möjligt att upprätthålla normala kvalitetskrav",
+      "source": null
+    },
+    {
+      "id": "15517138816076",
+      "term": "ledning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "aktivitet som syftar till att definiera en verksamhets uppgift och se till att tillgängliga resurser samordnas och nyttjas på bästa sätt för att denna uppgift ska kunna lösas",
+      "source": null
+    },
+    {
+      "id": "15517138816084",
+      "term": "särskild sjukvårdsledning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ledningsfunktion som åstadkommer inriktning och samordning av hälso- och sjukvårdens insatser vid särskild händelse",
+      "source": null
+    },
+    {
+      "id": "15517138816092",
+      "term": "skadeplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "plats där skadehändelse har inträffat",
+      "source": null
+    },
+    {
+      "id": "15517138816100",
+      "term": "ackreditering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "procedur där ett behörigt organ ger formellt erkännande att ett organ eller en person är kompetent att utföra specificerade uppgifter",
+      "source": "SS-EN 45 020, utg. 2, 1998, Allmänna termer och definitioner avseende standardisering och därmed sammanhängande områden (ISO/IEC Guide 2:1996)"
+    },
+    {
+      "id": "15517138816110",
+      "term": "förskrivning av hjälpmedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärd för att förse en person med hjälpmedel",
+      "source": null
+    },
+    {
+      "id": "15517138816206",
+      "term": "berikning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom nutrition:) tillsättning av livsmedel eller specifika berikningsmedel till mat eller dryck för att öka innehållet av näringsämnen",
+      "source": null
+    },
+    {
+      "id": "15517138816214",
+      "term": "specialkost",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kost som är anpassad till ett visst sjukdomstillstånd",
+      "source": null
+    },
+    {
+      "id": "15517138816223",
+      "term": "utrymmesmat",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "näringsmässigt mindre nödvändiga livsmedel",
+      "source": "Terminologi nutrition, Dietisternas Riksförbund"
+    },
+    {
+      "id": "15517138816233",
+      "term": "behandlingsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till vårdplan",
+      "source": null
+    },
+    {
+      "id": "15517138816240",
+      "term": "upprättad vård- och omsorgsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till vård- och omsorgsplan",
+      "source": null
+    },
+    {
+      "id": "15517138816248",
+      "term": "LVU",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till särskilt ungdomshem",
+      "source": null
+    },
+    {
+      "id": "15517138816256",
+      "term": "LSS",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816263",
+      "term": "LVM",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816270",
+      "term": "HSL",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816277",
+      "term": "BAL",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816285",
+      "term": "LPT",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816292",
+      "term": "LRV",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816299",
+      "term": "PUL",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816306",
+      "term": "FB",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816314",
+      "term": "SOU",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816322",
+      "term": "ICF",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816330",
+      "term": "sedering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "behandling med lugnande eller sövande läkemedel i syfte att sänka medvetandegraden",
+      "source": null
+    },
+    {
+      "id": "15517138816338",
+      "term": "anhörigbidrag",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bistånd i form av kontantbidrag som ges av kommunen till person i ordinärt boende för att betala anhörig eller närstående för utförd hjälp i hemmet",
+      "source": null
+    },
+    {
+      "id": "15517138816345",
+      "term": "alternativmedicinsk verksamhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "yrkesmässig utövning på hälso- och sjukvårdens område utan att tillhöra sådan yrkesutövare som står under IVO:s tillsyn",
+      "source": null
+    },
+    {
+      "id": "15517138816352",
+      "term": "fullständig kroppsbesiktning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "undersökning av kroppens håligheter och själva kroppsytan",
+      "source": null
+    },
+    {
+      "id": "15517138816361",
+      "term": "företagshälsovård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "oberoende medicinsk expertresurs inom områdena arbetsmiljö och rehabilitering",
+      "source": null
+    },
+    {
+      "id": "15517138816368",
+      "term": "konvertering till tvångsvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "övergång från frivillig vård till tvångsvård",
+      "source": null
+    },
+    {
+      "id": "15517138816376",
+      "term": "överklagande",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "begäran att beslut ska prövas i högre instans och ändras enligt yrkande",
+      "source": null
+    },
+    {
+      "id": "15517138816383",
+      "term": "akut vårdtillfälle",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdtillfälle när patients tillstånd kräver omedelbart omhändertagande",
+      "source": null
+    },
+    {
+      "id": "15517138816390",
+      "term": "ATC-kod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "klassifikationskod för gruppering av läkemedel i fem nivåer",
+      "source": null
+    },
+    {
+      "id": "15517138816405",
+      "term": "DDD",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förmodad genomsnittlig dygnsdos då läkemedel används av en vuxen vid läkemedlets huvudindikation",
+      "source": null
+    },
+    {
+      "id": "15517138816419",
+      "term": "DDD/1000 invånare och dag",
+      "synonyms": [
+        "DDD/TIND"
+      ],
+      "status": "rekommenderad",
+      "definition": "antal dygnsdoser fördelat på befolkningen",
+      "source": null
+    },
+    {
+      "id": "15517138816427",
+      "term": "tillbud",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse som hade kunnat medföra något oönskat",
+      "source": null
+    },
+    {
+      "id": "15517138816437",
+      "term": "provförpackning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se startförpackning",
+      "source": null
+    },
+    {
+      "id": "15517138816445",
+      "term": "synonym",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till generiskt läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138816453",
+      "term": "synonymt läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till generiskt läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138816462",
+      "term": "utbytbart läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till generiskt läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138816470",
+      "term": "drabbad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som varit utsatt för traumatisk upplevelse",
+      "source": null
+    },
+    {
+      "id": "15517138816478",
+      "term": "helikopterlandningsplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "plats där det är möjligt för helikopter att landa och starta",
+      "source": null
+    },
+    {
+      "id": "15517138816485",
+      "term": "psykologisk debriefing",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "systematisk genomgång i grupp eller individuellt av intryck och reaktioner, 1-3 dygn efter en kritisk händelse",
+      "source": null
+    },
+    {
+      "id": "15517138816493",
+      "term": "psykosocialt omhändertagande",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "psykologiskt, psykiatriskt och socialt stöd som ges till drabbad för att förebygga negativa efterverkningar",
+      "source": null
+    },
+    {
+      "id": "15517138816502",
+      "term": "riskanalys",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "systematisk identifiering och bedömning av risker i ett visst sammanhang",
+      "source": null
+    },
+    {
+      "id": "15517138816510",
+      "term": "smittskyddsläkare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkare med epidemiologiskt ansvar för smittskyddet inom ett geografiskt område",
+      "source": null
+    },
+    {
+      "id": "15517138816518",
+      "term": "öppenvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdkontakt inom öppen vård som innebär fysiskt möte mellan patient och hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138816526",
+      "term": "vårdkontaktsorsak",
+      "synonyms": [
+        "besöksorsak"
+      ],
+      "status": "rekommenderad",
+      "definition": "orsak till vårdkontakt som hälso- och sjukvårdspersonal anger",
+      "source": null
+    },
+    {
+      "id": "15517138816533",
+      "term": "brevkontakt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "Definition saknas, se anmärkningen till <i>distanskontakt</i>.",
+      "source": null
+    },
+    {
+      "id": "15517138816542",
+      "term": "enskilt öppenvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök under vilket en patient möter hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138816549",
+      "term": "familjebesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök där en eller flera personer med nära relation till en patient tillsammans med patienten möter hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138816557",
+      "term": "hembesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom hälso- och sjukvård:) öppenvårdsbesök i patients bostad eller motsvarande",
+      "source": null
+    },
+    {
+      "id": "15517138816566",
+      "term": "hemsjukvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdkontakt inom hemsjukvård som innebär personligt möte mellan patient och hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138816574",
+      "term": "hemvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård och omsorg när den ges i den enskildes bostad eller motsvarande",
+      "source": null
+    },
+    {
+      "id": "15517138816589",
+      "term": "mottagningsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök på vårdenhet",
+      "source": null
+    },
+    {
+      "id": "15517138816597",
+      "term": "nybesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök som inte har medicinskt samband med tidigare besök eller vårdtillfälle inom samma medicinska verksamhetsområde (klinik/basenhet/motsvarande), vårdcentral eller motsvarande",
+      "source": null
+    },
+    {
+      "id": "15517138816605",
+      "term": "oplanerat öppenvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök för vilket tid inte har avtalats",
+      "source": null
+    },
+    {
+      "id": "15517138816613",
+      "term": "oplanerat vårdtillfälle",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdtillfälle för vilket tid inte har avtalats",
+      "source": null
+    },
+    {
+      "id": "15517138816622",
+      "term": "permission",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "överenskommelse mellan patient och hälso- och sjukvårdspersonal om att patienten lämnar vårdenheten för viss tid under vårdtillfället",
+      "source": null
+    },
+    {
+      "id": "15517138816629",
+      "term": "planerat öppenvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök för vilket tid har avtalats",
+      "source": null
+    },
+    {
+      "id": "15517138816637",
+      "term": "planerat vårdtillfälle",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdtillfälle för vilket tid har avtalats",
+      "source": null
+    },
+    {
+      "id": "15517138816645",
+      "term": "poliklinisk operation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "mindre omfattande kirurgisk åtgärd där patienten inte har behov av postoperativ övervakning",
+      "source": null
+    },
+    {
+      "id": "15517138816652",
+      "term": "vårdbegäran",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "begäran om hälso- och sjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138816660",
+      "term": "förmyndare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som utövar förmynderskap",
+      "source": null
+    },
+    {
+      "id": "15517138816668",
+      "term": "remiss",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdbegäran från hälso- och sjukvårdspersonal som utgör beställning av tjänst eller begäran om övertagande av vårdansvar för en patient",
+      "source": null
+    },
+    {
+      "id": "15517138816675",
+      "term": "specialiserad vård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvårdsverksamhet som kräver mer specialiserade åtgärder än vad som kan ges i primärvård",
+      "source": null
+    },
+    {
+      "id": "15517138816683",
+      "term": "vårddag",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "dygn eller del av dygn under ett vårdtillfälle",
+      "source": null
+    },
+    {
+      "id": "15517138816690",
+      "term": "vårdkontakt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kontakt mellan patient och hälso- och sjukvårdspersonal då hälso- och sjukvård utförs",
+      "source": null
+    },
+    {
+      "id": "15517138816698",
+      "term": "vård- och omsorgsplanering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utformande av vård- och omsorgsplan",
+      "source": null
+    },
+    {
+      "id": "15517138816707",
+      "term": "vårdprogram",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "riktlinjer för hälso- och sjukvård för en viss grupp av patienter",
+      "source": null
+    },
+    {
+      "id": "15517138816714",
+      "term": "vårdteam",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "grupp av samverkande hälso- och sjukvårdspersonal med olika kompetenser och med uppgift att svara för vård av enskild patient eller grupp av patienter",
+      "source": null
+    },
+    {
+      "id": "15517138816723",
+      "term": "vårdtid",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tid under vilken ett vårdtillfälle äger rum",
+      "source": null
+    },
+    {
+      "id": "15517138816730",
+      "term": "vårdtillfälle",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdkontakt i sluten vård",
+      "source": null
+    },
+    {
+      "id": "15517138816738",
+      "term": "återbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök som har medicinskt samband med tidigare besök eller vårdtillfälle inom samma medicinska verksamhetsområde (klinik/basenhet/motsvarande), vårdcentral eller motsvarande",
+      "source": null
+    },
+    {
+      "id": "15517138816746",
+      "term": "vårdnad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "juridisk rätt och skyldighet att sörja för barnets person och att bestämma i frågor som rör barnets personliga angelägenheter samt att företräda barnet i sådana angelägenheter",
+      "source": null
+    },
+    {
+      "id": "15517138816754",
+      "term": "närstående",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som den enskilde anser sig ha en nära relation till",
+      "source": null
+    },
+    {
+      "id": "15517138816762",
+      "term": "anhörig",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person inom familjen eller bland de närmaste släktingarna",
+      "source": null
+    },
+    {
+      "id": "15517138816771",
+      "term": "boendestöd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bistånd i form av stöd i den dagliga livsföringen riktat till särskilda målgrupper i eget boende",
+      "source": null
+    },
+    {
+      "id": "15768387342332",
+      "term": "malnutrition",
+      "synonyms": [],
+      "status": "avrådd",
+      "definition": "Definition saknas, se anmärkning.",
+      "source": null
+    },
+    {
+      "id": "15517138816881",
+      "term": "bedömning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärd i form av ett omdöme grundat på insamlad information",
+      "source": null
+    },
+    {
+      "id": "15517138816889",
+      "term": "assistansersättning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till personlig assistans",
+      "source": null
+    },
+    {
+      "id": "15517138816897",
+      "term": "personnummer",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "enhetligt utformat unikt person-id registrerat i folkbokföringen",
+      "source": null
+    },
+    {
+      "id": "15517138816905",
+      "term": "reservnummer",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tillfälligt person-id som huvudsakligen används för att kunna koppla samman patient och dennes vårddokumentation när personnummer eller samordningsnummer saknas eller är okänt",
+      "source": null
+    },
+    {
+      "id": "15517138816913",
+      "term": "samordningsnummer",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "enhetligt utformat person-id, som på begäran av en myndighet tilldelas av Skatteverket, för en person som inte är eller har varit folkbokförd i Sverige",
+      "source": null
+    },
+    {
+      "id": "15517138816927",
+      "term": "korttidsplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bäddplats utanför det egna boendet avsedd för tillfällig vård och omsorg dygnet runt",
+      "source": null
+    },
+    {
+      "id": "15517138816935",
+      "term": "skada på patient",
+      "synonyms": [
+        "patientskada"
+      ],
+      "status": "rekommenderad",
+      "definition": "lidande, kroppslig eller psykisk skada eller sjukdom samt dödsfall som drabbar en patient",
+      "source": null
+    },
+    {
+      "id": "15517138816944",
+      "term": "icke undvikbar skada på patient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skada på patient som inträffar trots att adekvata åtgärder vidtagits vid patientens kontakt med hälso- och sjukvården",
+      "source": null
+    },
+    {
+      "id": "15517138816951",
+      "term": "komplikation",
+      "synonyms": [],
+      "status": "tillåten",
+      "definition": "Se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138816958",
+      "term": "ensamboende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "som bor ensam",
+      "source": null
+    },
+    {
+      "id": "15517138816966",
+      "term": "hjälptimme",
+      "synonyms": [
+        "insatstimme"
+      ],
+      "status": "rekommenderad",
+      "definition": "tidsmått för insats",
+      "source": null
+    },
+    {
+      "id": "15517138816976",
+      "term": "ordinärt boende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till särskilt boende (som insats)",
+      "source": null
+    },
+    {
+      "id": "15517138816983",
+      "term": "avlösning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) individuellt inriktad insats i form av tillfälligt övertagande av närståendes vård och omsorg om berörd individ eller stöd och service till berörd individ",
+      "source": null
+    },
+    {
+      "id": "15517138816991",
+      "term": "utskrivningsmeddelande",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skriftligt meddelande om att en patient planeras att skrivas ut",
+      "source": null
+    },
+    {
+      "id": "15517138817006",
+      "term": "kostnadsansvarig kommun",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den kommun som genom lagstiftning eller avtal ska täcka kostnaderna för en viss åtgärd eller insats",
+      "source": null
+    },
+    {
+      "id": "15517138817015",
+      "term": "öppen verksamhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "verksamhet för social samvaro och annan aktivitet som inte är individuellt behovsprövad",
+      "source": null
+    },
+    {
+      "id": "15517138817039",
+      "term": "operationellt mål",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "mål som man beslutat att uppnå",
+      "source": null
+    },
+    {
+      "id": "15517138817046",
+      "term": "anhöriganställd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "anhörigvårdare som är anställd av kommunen",
+      "source": null
+    },
+    {
+      "id": "15517138817054",
+      "term": "vårdcentral",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdenhet med mottagningsverksamhet inom primärvård",
+      "source": null
+    },
+    {
+      "id": "15517138817081",
+      "term": "avlösarservice i hemmet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till avlösning",
+      "source": null
+    },
+    {
+      "id": "15517138817092",
+      "term": "hälso- och sjukvårdsutbud",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utbud av hälso- och sjukvård som tillhandahålls i en hälso- och sjukvårdsverksamhet",
+      "source": null
+    },
+    {
+      "id": "15517138817100",
+      "term": "person-id",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "identitetsbeteckning för fysisk person",
+      "source": null
+    },
+    {
+      "id": "15517138817117",
+      "term": "vårdepisod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samtliga vårdkontakter med en patient för ett visst hälsoproblem",
+      "source": null
+    },
+    {
+      "id": "15517138817125",
+      "term": "ledsagarservice",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till ledsagning",
+      "source": null
+    },
+    {
+      "id": "15517138817133",
+      "term": "hälsotillstånd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817141",
+      "term": "hälsoproblem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817150",
+      "term": "åtgärdsbehov",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "behov av åtgärd som avser att minska eller eliminera ohälsa",
+      "source": null
+    },
+    {
+      "id": "15517138817165",
+      "term": "försörjningsstöd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till ekonomiskt bistånd",
+      "source": null
+    },
+    {
+      "id": "15517138817180",
+      "term": "kontaktfamilj",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "familj som utses av socialnämnden med uppgift att ta emot barn för regelbunden vistelse och att finnas till hands i övrigt för barnet och dess närstående",
+      "source": null
+    },
+    {
+      "id": "15517138817190",
+      "term": "apotek",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "enhet för detaljhandel med läkemedel, som har farmaceutisk bemanning",
+      "source": null
+    },
+    {
+      "id": "15517138817197",
+      "term": "apoteksombud",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utlämningsställe, under apoteks tillsyn, för färdigställda läkemedelsvaror men utan krav på farmaceutisk bemanning",
+      "source": null
+    },
+    {
+      "id": "15517138817244",
+      "term": "vårddygn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tidsmått som avser vård eller behandling i familjehem eller hem för vård eller boende",
+      "source": null
+    },
+    {
+      "id": "15517138817251",
+      "term": "utredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817259",
+      "term": "kompensation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817267",
+      "term": "väntande patient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "patient som är registrerad för vårdkontakt",
+      "source": null
+    },
+    {
+      "id": "15517138817274",
+      "term": "väntelista",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förteckning över väntande patienter",
+      "source": null
+    },
+    {
+      "id": "15517138817282",
+      "term": "medicinsk prioritering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "företräde till hälso- och sjukvård grundat på en bedömning gjord av hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138817289",
+      "term": "administrativ handläggning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817297",
+      "term": "behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817304",
+      "term": "information och undervisning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817312",
+      "term": "läkemedelsbehandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817321",
+      "term": "medicinteknisk behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817329",
+      "term": "funktions- och aktivitetsträning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817336",
+      "term": "stödjande samtal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817344",
+      "term": "psykologisk och psykosocial behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817359",
+      "term": "manuell behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817367",
+      "term": "vårdåtagande",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beslut av mottagande vårdenhet att acceptera vårdbegäran",
+      "source": null
+    },
+    {
+      "id": "15517138817375",
+      "term": "vårdprocess",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "process avseende hälso- och sjukvård som hanterar ett eller flera relaterade hälsoproblem eller hälsotillstånd i syfte att främja ett avsett resultat",
+      "source": null
+    },
+    {
+      "id": "15517138817383",
+      "term": "behandlingstid",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(på recept:) tidsperiod under vilken en förskriven läkemedelsprodukt ska användas per expediering",
+      "source": null
+    },
+    {
+      "id": "15517138817392",
+      "term": "dosering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(av läkemedelsprodukt:) uppgift om dos och periodicitet",
+      "source": "3 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (HSLF-FS 2017:37) om ordination och hantering av läkemedel i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138817400",
+      "term": "doseringsanvisning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(för läkemedelsprodukt:) beskrivning av dosering, användning och ändamål riktad till patient",
+      "source": null
+    },
+    {
+      "id": "15517138817408",
+      "term": "dospatient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "patient som gett samtycke till att få vissa av sina läkemedel dosdispenserade samt till att ge förskrivare och legitimerad hälso- och sjukvårdspersonal tillgång till receptinformation som finns lagrad hos E-hälsomyndigheten",
+      "source": null
+    },
+    {
+      "id": "15517138817415",
+      "term": "engångsrecept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept som är avsett att expedieras endast en gång",
+      "source": null
+    },
+    {
+      "id": "15517138817422",
+      "term": "e-receptsamling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samling av e-recept för en patient, utfärdade av en och samma förskrivare, som överförts vid ett och samma tillfälle",
+      "source": null
+    },
+    {
+      "id": "15517138817430",
+      "term": "expedierat recept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept som någon gång har expedierats",
+      "source": null
+    },
+    {
+      "id": "15517138817439",
+      "term": "expedieringsintervall",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "minsta tidsintervall som ska förflyta mellan två expedieringar på samma recept",
+      "source": null
+    },
+    {
+      "id": "15517138817446",
+      "term": "förskriven totalmängd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den mängd som enligt receptet är avsedd att totalt expedieras över alla iterationer",
+      "source": null
+    },
+    {
+      "id": "15517138817461",
+      "term": "insättning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(av läkemedel:) påbörjande av behandling med ett visst läkemedel, som beslutats av behörig hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138817470",
+      "term": "itererat recept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept som är avsett att expedieras mer än en gång",
+      "source": null
+    },
+    {
+      "id": "15517138817478",
+      "term": "läkemedelsordination",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ordination som avser läkemedelsbehandling",
+      "source": null
+    },
+    {
+      "id": "15517138817488",
+      "term": "läkemedelsprodukt",
+      "synonyms": [
+        "preparat"
+      ],
+      "status": "rekommenderad",
+      "definition": "namngivet läkemedel med viss styrka och läkemedelsform",
+      "source": null
+    },
+    {
+      "id": "15517138817499",
+      "term": "läkemedelsartikel",
+      "synonyms": [
+        "läkemedelsvara",
+        "preparat"
+      ],
+      "status": "rekommenderad",
+      "definition": "artikel bestående av en läkemedelsprodukt och dess förpackning",
+      "source": null
+    },
+    {
+      "id": "15517138817508",
+      "term": "mängd att expediera",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den mängd av en läkemedelsprodukt som enligt ett recept är avsedd att utlämnas per läkemedelsexpediering",
+      "source": null
+    },
+    {
+      "id": "15517138817516",
+      "term": "mängd kvar på receptet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skillnad mellan förskriven totalmängd och utlämnad mängd",
+      "source": null
+    },
+    {
+      "id": "15517138817524",
+      "term": "pappersrecept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept skrivet på receptblankett i pappersform",
+      "source": null
+    },
+    {
+      "id": "15517138817542",
+      "term": "välfärdsteknologi",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kunskapen om välfärdsteknik",
+      "source": null
+    },
+    {
+      "id": "15517138817551",
+      "term": "recept på generisk nivå",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(för läkemedel:) recept som specificerar aktiv substans, styrka och läkemedelsform",
+      "source": null
+    },
+    {
+      "id": "15517138817558",
+      "term": "styrka",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(i läkemedel:) halt av en aktiv substans",
+      "source": null
+    },
+    {
+      "id": "15517138817566",
+      "term": "läkemedelsrelaterat problem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse eller omständighet i samband med en persons användning av läkemedel som har medfört eller skulle kunna medföra att bästa möjliga hälsoutfall inte uppnås",
+      "source": null
+    },
+    {
+      "id": "15517138817573",
+      "term": "utgånget recept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept vars sista giltighetsdag passerats",
+      "source": null
+    },
+    {
+      "id": "15517138817581",
+      "term": "utsättning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(av läkemedel:) avslutande av behandling med ett visst läkemedel, som beslutats av behörig hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138817589",
+      "term": "uttömt recept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept där den förskrivna totalmängden har expedierats",
+      "source": null
+    },
+    {
+      "id": "15517138817598",
+      "term": "överkänslighetsreaktion",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "reaktion som orsakas av en viss överkänslighet",
+      "source": null
+    },
+    {
+      "id": "15517138817606",
+      "term": "yrkeskategori",
+      "synonyms": [
+        "kvalifikation"
+      ],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817617",
+      "term": "återrapportering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "meddelande från apotek till förskrivaren som anger vad som faktiskt expedierats",
+      "source": null
+    },
+    {
+      "id": "15517138817624",
+      "term": "boendeutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom familjerätt:) utredning som syftar till att ge domstol underlag för beslut om barns boende då föräldrar inte är överens",
+      "source": null
+    },
+    {
+      "id": "15517138817631",
+      "term": "LVM-hem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hem för vård eller boende avsett för tvångsvård av personer med missbruksproblem",
+      "source": null
+    },
+    {
+      "id": "15517138817639",
+      "term": "mellantvång",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förebyggande insats i öppen form enligt LVU som socialnämnden får besluta om för ungdom oberoende av dennes eller vårdnadshavares samtycke",
+      "source": null
+    },
+    {
+      "id": "15517138817647",
+      "term": "umgängesutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utredning som syftar till att ge domstol underlag för beslut om barns umgänge med förälder som barnet inte stadigvarande bor hos",
+      "source": null
+    },
+    {
+      "id": "15517138817655",
+      "term": "vårdnadsutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utredning som syftar till att ge domstol underlag för beslut om ensam eller gemensam vårdnad om barn",
+      "source": null
+    },
+    {
+      "id": "15517138817663",
+      "term": "medicinskt måldatum",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tidpunkt i en vårdprocess då beslutade hälso- och sjukvårdsåtgärder bör inledas",
+      "source": null
+    },
+    {
+      "id": "15517138817740",
+      "term": "väntetid till behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817753",
+      "term": "välfärdsteknik",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "digital teknik som syftar till att bibehålla eller öka trygghet, aktivitet, delaktighet eller självständighet för en person som har eller löper förhöjd risk att få en funktionsnedsättning",
+      "source": null
+    },
+    {
+      "id": "15517138817767",
+      "term": "annullerat recept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept som av förskrivare har stoppats för expediering",
+      "source": null
+    },
+    {
+      "id": "15517138817780",
+      "term": "försäljningssätt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelsstatistiken:) försäljning i öppen vård och försäljning till sluten vård",
+      "source": null
+    },
+    {
+      "id": "15517138817793",
+      "term": "smittspårningspliktig sjukdom",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till smittsam sjukdom",
+      "source": null
+    },
+    {
+      "id": "15517138817803",
+      "term": "ekonomiskt bistånd",
+      "synonyms": [
+        "socialbidrag"
+      ],
+      "status": "rekommenderad",
+      "definition": "bistånd av ekonomisk art",
+      "source": null
+    },
+    {
+      "id": "15517138817814",
+      "term": "personsanering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sanering av person",
+      "source": null
+    },
+    {
+      "id": "15517138817822",
+      "term": "livräddande personsanering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "omedelbar personsanering i syfte att rädda liv",
+      "source": null
+    },
+    {
+      "id": "15517138817830",
+      "term": "fullständig personsanering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138817838",
+      "term": "C-händelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skadehändelse med spridning av kemiska ämnen eller toxiner",
+      "source": null
+    },
+    {
+      "id": "15517138817846",
+      "term": "RN-händelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skadehändelse med spridning av joniserande, radioaktiva eller nukleära ämnen",
+      "source": null
+    },
+    {
+      "id": "15517138817854",
+      "term": "het zon",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av skadeområde eller riskområde där det bedöms föreligga omedelbar eller överhängande fara för liv och hälsa för oskyddad personal",
+      "source": null
+    },
+    {
+      "id": "15517138817865",
+      "term": "kall zon",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av skadeområde där det inte bedöms föreligga fara för liv eller hälsa för oskyddad personal",
+      "source": null
+    },
+    {
+      "id": "15517138817873",
+      "term": "varm zon",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av skadeområde eller riskområde där det bedöms föreligga fara för liv eller hälsa för oskyddad personal",
+      "source": null
+    },
+    {
+      "id": "15517138817882",
+      "term": "indikering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(vid skadehändelse med farligt ämne:) påvisande av farligt ämne",
+      "source": null
+    },
+    {
+      "id": "15517138817891",
+      "term": "personsaneringsområde",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "saneringsområde vid gränsen mellan varm och kall zon för sanering av personer",
+      "source": null
+    },
+    {
+      "id": "15517138817903",
+      "term": "uppsamlingsplats för kontaminerade",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) plats inom skadeområde där kontaminerade personer samlas i väntan på personsanering",
+      "source": null
+    },
+    {
+      "id": "15517138817911",
+      "term": "saneringsplats för insatspersonal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "saneringsplats inom ett skadeområde där kontaminerad personal från insatsen saneras",
+      "source": null
+    },
+    {
+      "id": "15517138817921",
+      "term": "hälsofrämjande åtgärd",
+      "synonyms": [
+        "hälsofrämjande insats"
+      ],
+      "status": "rekommenderad",
+      "definition": "åtgärd för att stärka eller bibehålla människors fysiska, psykiska och sociala välbefinnande",
+      "source": null
+    },
+    {
+      "id": "15517138817932",
+      "term": "förebyggande åtgärd",
+      "synonyms": [
+        "förebyggande insats"
+      ],
+      "status": "rekommenderad",
+      "definition": "(inom vård och omsorg:) åtgärd för att förhindra uppkomst av eller påverka förlopp av sjukdomar, skador, fysiska, psykiska eller sociala problem",
+      "source": null
+    },
+    {
+      "id": "15517138817942",
+      "term": "primärprevention",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förebyggande åtgärd för att förhindra uppkomst av sjukdomar, skador, fysiska, psykiska eller sociala problem",
+      "source": null
+    },
+    {
+      "id": "15517138817949",
+      "term": "sekundärprevention",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förebyggande åtgärd för att\n- i tidigt skede förhindra en negativ utveckling av fysiska, psykiska eller sociala problem,\n- förhindra återinsjuknande i tidigare genomliden sjukdom eller\n- förhindra att latent sjukdomstillstånd utvecklas till kliniskt fastställd sjukdom",
+      "source": null
+    },
+    {
+      "id": "15517138817957",
+      "term": "profylax",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till primärprevention",
+      "source": null
+    },
+    {
+      "id": "15517138817964",
+      "term": "screening",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "systematisk undersökning av en population för att identifiera individer som är omedvetna om att de har ohälsa eller är i riskzonen för att utveckla ohälsa",
+      "source": null
+    },
+    {
+      "id": "15517138817973",
+      "term": "levnadsvana",
+      "synonyms": [
+        "livsstil"
+      ],
+      "status": "rekommenderad",
+      "definition": "specifikt beteende i vardagliga aktiviteter och som individen själv kan påverka",
+      "source": null
+    },
+    {
+      "id": "15517138817982",
+      "term": "livsvillkor",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förutsättningar för människors levnadsförhållanden och som ofta ligger utanför den enskilda individens omedelbara kontroll",
+      "source": null
+    },
+    {
+      "id": "15517138817992",
+      "term": "levnadsförhållanden",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "den miljö i vilken människor lever och verkar",
+      "source": null
+    },
+    {
+      "id": "15517138818001",
+      "term": "FÖR-protokoll",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "protokoll som upprättas i samband med föräldraskapsutredning",
+      "source": null
+    },
+    {
+      "id": "15517138818009",
+      "term": "anmälan om missförhållanden gällande barn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) anmälan till socialnämnd om att socialnämnden kan behöva ingripa till ett barns skydd",
+      "source": null
+    },
+    {
+      "id": "15517138818018",
+      "term": "rådgivning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "insats i form av information och kunskap från en expert i en specifik fråga och som ges vid enstaka tillfällen",
+      "source": null
+    },
+    {
+      "id": "15517138818026",
+      "term": "homeopatiskt läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedel som framställts enligt en homeopatisk tillverkningsmetod",
+      "source": null
+    },
+    {
+      "id": "15517138818035",
+      "term": "NPL-ID",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "unik identifierare av läkemedelsprodukt enligt Nationellt produktregister för läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138818043",
+      "term": "NPL-pack-ID",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "unik identifierare av läkemedelsartikel enligt Nationellt produktregister för läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138818050",
+      "term": "traditionellt växtbaserat läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138818059",
+      "term": "växtbaserat läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138818068",
+      "term": "samordnad vård- och omsorgsplanering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplanering som utförs gemensamt av berörda inom olika verksamheter",
+      "source": null
+    },
+    {
+      "id": "15517138818076",
+      "term": "samordnad individuell plan",
+      "synonyms": [
+        "individuell plan enligt SoL och HSL"
+      ],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan som beskriver insatser/åtgärder som den enskilde har behov av från både hälso- och sjukvård och socialtjänst och som tagits fram genom samordnad vård- och omsorgsplanering",
+      "source": null
+    },
+    {
+      "id": "15517138818085",
+      "term": "samordnad plan enligt LPT och LRV",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan som beskriver insatser/åtgärder från hälso- och sjukvård och/eller socialtjänst för den enskilde och som efter samordnad vård- och omsorgsplanering upprättats inför ansökan till förvaltningsrätten om öppen psykiatrisk tvångsvård eller öppen rättspsykiatrisk vård",
+      "source": null
+    },
+    {
+      "id": "15517138818092",
+      "term": "rehabiliteringsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan som beskriver rehabilitering för den enskilde",
+      "source": null
+    },
+    {
+      "id": "15517138818199",
+      "term": "habiliteringsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan som beskriver habilitering för den enskilde",
+      "source": null
+    },
+    {
+      "id": "15517138818208",
+      "term": "individuell plan enligt LSS",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan för beslutade insatser/åtgärder som upprättats på begäran av och tagits fram i samråd med den enskilde som har beviljats insats enligt lagen om stöd och service till vissa funktionshindrade",
+      "source": null
+    },
+    {
+      "id": "15517138818215",
+      "term": "vårdplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan som beskriver hälso- och sjukvård för en enskild patient",
+      "source": null
+    },
+    {
+      "id": "15517138818224",
+      "term": "parenteral näringstillförsel",
+      "synonyms": [
+        "parenteral nutrition"
+      ],
+      "status": "rekommenderad",
+      "definition": "intravenös näringstillförsel",
+      "source": null
+    },
+    {
+      "id": "15517138818232",
+      "term": "doseringsintervall",
+      "synonyms": [
+        "administreringsintervall"
+      ],
+      "status": "rekommenderad",
+      "definition": "tidsintervall mellan administreringstillfällen av samma läkemedelsprodukt",
+      "source": null
+    },
+    {
+      "id": "15517138818241",
+      "term": "expediering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "färdigställande och utlämning av förskrivet eller rekvirerat läkemedel, hjälpmedel, livsmedel och teknisk sprit",
+      "source": null
+    },
+    {
+      "id": "15517138818249",
+      "term": "varurad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till expedieringsdel",
+      "source": null
+    },
+    {
+      "id": "15517138818258",
+      "term": "vårdrelaterad infektion",
+      "synonyms": [
+        "VRI"
+      ],
+      "status": "rekommenderad",
+      "definition": "infektion som uppkommer hos person under sluten vård eller till följd av åtgärd i form av diagnostik, behandling eller omvårdnad inom övrig vård och omsorg, eller som personal som arbetar inom vård och omsorg ådrar sig till följd av sin yrkesutövning",
+      "source": null
+    },
+    {
+      "id": "15517138818275",
+      "term": "artificiell näringstillförsel",
+      "synonyms": [
+        "artificiell nutrition"
+      ],
+      "status": "rekommenderad",
+      "definition": "näringstillförsel på konstgjord väg",
+      "source": null
+    },
+    {
+      "id": "15517138818285",
+      "term": "enteral näringstillförsel",
+      "synonyms": [
+        "enteral nutrition"
+      ],
+      "status": "rekommenderad",
+      "definition": "Näringstillförsel direkt till mag-tarmkanalen",
+      "source": null
+    },
+    {
+      "id": "15517138818305",
+      "term": "kakexi",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "progressiv förlust av muskulatur och annan kroppsvävnad beroende på en kombination av undernäring och katabolism orsakade av underliggande sjukdom",
+      "source": null
+    },
+    {
+      "id": "15517138818314",
+      "term": "katabolism",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "metabola processer som medför nedbrytning av kroppsvävnad",
+      "source": null
+    },
+    {
+      "id": "15517138818323",
+      "term": "kosttillskott",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "komplement till näringsintag som innehåller ämnen med näringsmässig eller fysiologisk verkan i koncentrerad form",
+      "source": null
+    },
+    {
+      "id": "15517138818332",
+      "term": "kosttillägg",
+      "synonyms": [
+        "oralt nutritionsstöd"
+      ],
+      "status": "rekommenderad",
+      "definition": "komplement till näringsintag som innehåller tillsatta mikro- och makronäringsämnen",
+      "source": null
+    },
+    {
+      "id": "15517138818342",
+      "term": "näringsrubbning",
+      "synonyms": [
+        "malnutrition",
+        "felnäring"
+      ],
+      "status": "rekommenderad",
+      "definition": "obalans av näringsämnen som orsakar sjukdom eller försämring av kroppssammansättning, funktionsförmåga eller sjukdomsförlopp",
+      "source": null
+    },
+    {
+      "id": "15517138818351",
+      "term": "nasoduodenal sond",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sond via näsan till tolvfingertarmen för enteral nutrition",
+      "source": null
+    },
+    {
+      "id": "15517138818360",
+      "term": "nasogastrisk sond",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sond via näsan till magsäcken för enteral nutrition",
+      "source": null
+    },
+    {
+      "id": "15517138818368",
+      "term": "nasojejunal sond",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sond via näsan till tunntarmen för enteral nutrition",
+      "source": null
+    },
+    {
+      "id": "15517138818377",
+      "term": "nutrition",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "Definition saknas, se anmärkning.",
+      "source": null
+    },
+    {
+      "id": "15517138818385",
+      "term": "näringsdryck",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "flytande kosttillägg",
+      "source": null
+    },
+    {
+      "id": "15517138818393",
+      "term": "sarkopeni",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "minskad muskelstyrka och muskelmassa",
+      "source": null
+    },
+    {
+      "id": "15517138818402",
+      "term": "sondnäring",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "näringslösning som ges vid enteral näringstillförsel",
+      "source": null
+    },
+    {
+      "id": "15517138818411",
+      "term": "undernäring",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "näringsrubbning i form av brist på näringsämnen",
+      "source": null
+    },
+    {
+      "id": "15517138818419",
+      "term": "vårdrelaterat smittbärarskap",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "symtomfritt bärarskap av smittämne, vilket överförts antingen till person som erhåller vård och omsorg i samband med åtgärd i form av diagnostik, behandling eller omvårdnad utförd av personal inom vård och omsorg, eller till personal under yrkesutövning inom vård och omsorg",
+      "source": null
+    },
+    {
+      "id": "15517138818427",
+      "term": "livshotande tillstånd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tillstånd som på grund av sjukdom eller skada innebär fara för en människas liv",
+      "source": null
+    },
+    {
+      "id": "15517138818435",
+      "term": "palliativ vård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvård som syftar till att lindra lidande och främja livskvalitet för personer med tillstånd som kan leda till döden inom dagar, veckor eller år, och som innebär beaktande av fysiska, psykiska, sociala och existentiella behov samt stöd till närstående",
+      "source": null
+    },
+    {
+      "id": "15517138818442",
+      "term": "palliativ sedering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sedering som åstadkoms genom att en patient i livets slutskede får intermittent eller kontinuerlig tillförsel av lugnande och ångestdämpande läkemedel i den dos som är tillräcklig för att framkalla sådan sänkning av medvetandegraden att patienten inte längre uppfattar svåra symtom",
+      "source": null
+    },
+    {
+      "id": "15517138818458",
+      "term": "palliativ vård i livets slutskede",
+      "synonyms": [
+        "terminalvård"
+      ],
+      "status": "rekommenderad",
+      "definition": "palliativ vård som ges under patientens sista tid i livet när målet med vården är att lindra lidande och främja livskvalitet",
+      "source": null
+    },
+    {
+      "id": "15517138818469",
+      "term": "palliativt förhållningssätt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förhållningssätt som kännetecknas av helhetssyn på människan, och som prioriterar livskvalitet samt individuella önskemål och behov vid avvägning av insatser",
+      "source": null
+    },
+    {
+      "id": "15517138818477",
+      "term": "döende",
+      "synonyms": [
+        "döendefas"
+      ],
+      "status": "rekommenderad",
+      "definition": "det skede när individens livsviktiga funktioner sviktar och symtom visar att döden är nära",
+      "source": null
+    },
+    {
+      "id": "15517138818487",
+      "term": "brytpunkt till palliativ vård i livets slutskede",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "övergång till palliativ vård i livets slutskede när det huvudsakliga målet med vården ändras från att vara livsförlängande till att vara lindrande",
+      "source": null
+    },
+    {
+      "id": "15517138818495",
+      "term": "efterlevandesamtal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samtal mellan vård- och omsorgspersonal och den avlidnas närstående en tid efter dödsfallet",
+      "source": null
+    },
+    {
+      "id": "15517138818503",
+      "term": "allmän palliativ vård",
+      "synonyms": [
+        "basal palliativ vård"
+      ],
+      "status": "rekommenderad",
+      "definition": "palliativ vård som ges till patienter vars behov kan tillgodoses av personal med grundläggande kunskap och kompetens i palliativ vård",
+      "source": null
+    },
+    {
+      "id": "15517138818513",
+      "term": "specialiserad palliativ vård",
+      "synonyms": [
+        "avancerad palliativ vård"
+      ],
+      "status": "rekommenderad",
+      "definition": "palliativ vård som ges till patienter med komplexa symtom eller vars livssituation medför särskilda behov, och som utförs av ett multiprofessionellt team med särskild kunskap och kompetens i palliativ vård",
+      "source": null
+    },
+    {
+      "id": "15517138818531",
+      "term": "multiprofessionellt team",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom vård och omsorg:) grupp av vård- och omsorgspersonal med olika professioner och/eller kompetenser som samarbetar kring den enskilde",
+      "source": null
+    },
+    {
+      "id": "15517138818550",
+      "term": "begäran om LSS-insats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "begäran till ansvarig nämnd om insats enligt lagen om stöd och service till vissa funktionshindrade",
+      "source": null
+    },
+    {
+      "id": "15517138818559",
+      "term": "ärende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) avgränsad fråga som handläggs av en nämnd och som det ska fattas beslut i",
+      "source": null
+    },
+    {
+      "id": "15517138818569",
+      "term": "biståndsutredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "undersökning som syftar till att göra det möjligt för nämnden att fatta beslut i ett ärende som rör den enskildes behov av bistånd enligt socialtjänstlagen",
+      "source": null
+    },
+    {
+      "id": "15517138818577",
+      "term": "LSS-utredning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "undersökning som syftar till att göra det möjligt för nämnden att fatta beslut i ett ärende som rör den enskildes behov av insatser enligt lagen om stöd och service till vissa funktionshindrade",
+      "source": null
+    },
+    {
+      "id": "15517138818585",
+      "term": "utredningsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) plan som beskriver aktiviteter för att inhämta och analysera information som behövs för att bedöma den enskildes behov av insatser",
+      "source": null
+    },
+    {
+      "id": "15517138818593",
+      "term": "handläggningsbeslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beslut under handläggningen av ett ärende som kan påverka ärendets utgång men som inte avgör det slutligt",
+      "source": null
+    },
+    {
+      "id": "15517138818601",
+      "term": "verkställighetsbeslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beslut om hur och/eller var ett slutligt beslut ska verkställas",
+      "source": null
+    },
+    {
+      "id": "15517138818609",
+      "term": "slutligt beslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beslut genom vilket beslutsfattaren skiljer sig från saken",
+      "source": null
+    },
+    {
+      "id": "15517138818616",
+      "term": "bifallsbeslut",
+      "synonyms": [
+        "bifall"
+      ],
+      "status": "rekommenderad",
+      "definition": "slutligt beslut om att helt eller delvis bevilja en ansökan om bistånd eller begäran om LSS-insats",
+      "source": null
+    },
+    {
+      "id": "15517138818626",
+      "term": "avslagsbeslut",
+      "synonyms": [
+        "avslag"
+      ],
+      "status": "rekommenderad",
+      "definition": "slutligt beslut om att helt eller delvis avslå en ansökan om bistånd eller begäran om LSS-insats",
+      "source": null
+    },
+    {
+      "id": "15517138818635",
+      "term": "avskrivningsbeslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "slutligt beslut om att avsluta handläggningen av ett ärende utan att det prövats i sak",
+      "source": null
+    },
+    {
+      "id": "15517138818642",
+      "term": "avvisningsbeslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "slutligt beslut om att, av formella skäl, inte ta upp ett ärende till prövning i sak",
+      "source": null
+    },
+    {
+      "id": "15517138818650",
+      "term": "biståndsbeslut",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "slutligt beslut om att helt eller delvis bifalla eller avslå en ansökan om bistånd enligt socialtjänstlagen",
+      "source": null
+    },
+    {
+      "id": "15517138818658",
+      "term": "rättidsprövning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "prövning av om en skrivelse med ett överklagande kommit in i rätt tid",
+      "source": null
+    },
+    {
+      "id": "15517138818665",
+      "term": "verkställighet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vidtagande av åtgärder efter beslut i ett ärende",
+      "source": null
+    },
+    {
+      "id": "15517138818673",
+      "term": "livsuppehållande behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "behandling som ges vid livshotande tillstånd för att upprätthålla en patients liv",
+      "source": null
+    },
+    {
+      "id": "15517138818681",
+      "term": "utlokaliserad patient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "inskriven patient som vårdas på annan vårdenhet än den som har specifik kompetens och medicinskt ansvar för patienten",
+      "source": null
+    },
+    {
+      "id": "15517138818688",
+      "term": "överbeläggning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse när en inskriven patient vårdas på vårdplats som inte uppfyller kraven på disponibel vårdplats",
+      "source": null
+    },
+    {
+      "id": "15517138818696",
+      "term": "asteriskkod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138818703",
+      "term": "daggerkod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till asteriskkod",
+      "source": null
+    },
+    {
+      "id": "15517138818711",
+      "term": "diagnoskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "statistisk kod för klassificering av sjukdomar och relaterade hälsoproblem",
+      "source": null
+    },
+    {
+      "id": "15517138818719",
+      "term": "ställa diagnos",
+      "synonyms": [
+        "diagnostisera"
+      ],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till diagnoskod",
+      "source": null
+    },
+    {
+      "id": "15517138818728",
+      "term": "huvuddiagnos",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "det tillstånd som är den huvudsakliga anledningen till en vårdkontakt, fastställd vid vårdkontaktens slut",
+      "source": null
+    },
+    {
+      "id": "15517138818735",
+      "term": "bidiagnos",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "annat tillstånd än huvuddiagnos som blivit föremål för bedömning, utredning eller behandling under en vårdkontakt",
+      "source": null
+    },
+    {
+      "id": "15517138818743",
+      "term": "samverkan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "övergripande gemensamt handlande på organisatoriskt plan för ett visst syfte",
+      "source": null
+    },
+    {
+      "id": "15517138818751",
+      "term": "samarbete",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "gemensamt bedrivet arbete som gäller en avgränsad uppgift",
+      "source": null
+    },
+    {
+      "id": "15517138818759",
+      "term": "samråd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "överläggning för att om möjligt enas om ett gemensamt handlande eller en gemensam ståndpunkt",
+      "source": null
+    },
+    {
+      "id": "15517138818767",
+      "term": "synkronisering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "process för att åstadkomma samtidigt agerande",
+      "source": null
+    },
+    {
+      "id": "15517138818774",
+      "term": "standardiserad vårdplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom hälso- och sjukvård:) vård- och omsorgsplan som på förhand fastlagts utifrån systematiskt framtaget kunskapsunderlag och som beskriver rekommenderade hälso- och sjukvårdsåtgärder för specifika hälsoproblem",
+      "source": null
+    },
+    {
+      "id": "15517138818783",
+      "term": "aktiv substans",
+      "synonyms": [
+        "verksam substans"
+      ],
+      "status": "rekommenderad",
+      "definition": "(i läkemedel:) beståndsdel vars syfte är att ge terapeutisk effekt eller möjlighet att ställa diagnos",
+      "source": null
+    },
+    {
+      "id": "15517138818792",
+      "term": "kontraindikation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "omständighet som utgör skäl för att inte vidta en viss åtgärd",
+      "source": null
+    },
+    {
+      "id": "15517138818801",
+      "term": "läkemedelsadministrering",
+      "synonyms": [
+        "administrering av läkemedel"
+      ],
+      "status": "rekommenderad",
+      "definition": "tillförsel av läkemedel till kroppen",
+      "source": "3 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (HSLF-FS 2017:37) om ordination och hantering av läkemedel i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138818811",
+      "term": "ordinationsorsak",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "indikation som en ordinatör anger som skäl till en viss ordination",
+      "source": null
+    },
+    {
+      "id": "15517138818819",
+      "term": "ordinatör",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person behörig att ordinera hälso- och sjukvårdsåtgärd",
+      "source": null
+    },
+    {
+      "id": "15517138818826",
+      "term": "läkemedelsexpediering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till expedieringsdel",
+      "source": null
+    },
+    {
+      "id": "15517138818834",
+      "term": "etableringsersättning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till introduktionsersättning",
+      "source": null
+    },
+    {
+      "id": "15517138818843",
+      "term": "evidens",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(i vetenskapliga sammanhang:) empiriskt insamlade belägg för eller emot ett antagande",
+      "source": null
+    },
+    {
+      "id": "15517138818851",
+      "term": "evidensbaserad praktik",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "medveten och systematisk användning av den bästa tillgängliga kunskapen, tillsammans med den professionelles expertis samt den berörda personens situation, erfarenhet och önskemål för beslut om interventioner (insatser/åtgärder) till enskilda personer",
+      "source": null
+    },
+    {
+      "id": "15517138818859",
+      "term": "brukare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) person som får, eller som är föremål för en utredning om att få, individuellt behovsprövade insatser från socialtjänsten",
+      "source": null
+    },
+    {
+      "id": "15517138818866",
+      "term": "assistansanvändare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "brukare som har personlig assistans enligt lagen (1993:387) om stöd och service till vissa funktionshindrade samt personlig assistans som utförs med assistansersättning som regleras i 51 kap. socialförsäkringsbalken (2010:110)",
+      "source": null
+    },
+    {
+      "id": "15517138818874",
+      "term": "familjehemsplacerat barn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "brukare som är minderårig och som har blivit placerad i familjehem enligt socialtjänstlagen (2001:453), lagen (1990:52) med särskilda bestämmelser om vård av unga eller lagen (1993:387) om stöd och service till vissa funktionshindrade",
+      "source": null
+    },
+    {
+      "id": "15517138818882",
+      "term": "klient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) brukare som delvis med egen medverkan får stöd eller insats vid regelbundet återkommande möten med anställda inom socialtjänsten",
+      "source": null
+    },
+    {
+      "id": "15517138818890",
+      "term": "tvångsomhändertagen",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "brukare som får vård enligt lagen (1990:52) med särskilda bestämmelser om vård av unga eller lagen (1988:870) om vård av missbrukare i vissa fall",
+      "source": null
+    },
+    {
+      "id": "15517138818899",
+      "term": "akut öppenvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök där patients tillstånd kräver omedelbar bedömning",
+      "source": null
+    },
+    {
+      "id": "15517138818909",
+      "term": "anhörigsamtal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "möte där en eller flera personer med nära relation till en patient möter hälso- och sjukvårdspersonal utan att patienten är med",
+      "source": null
+    },
+    {
+      "id": "15517138818917",
+      "term": "ej akut öppenvårdsbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök där patients tillstånd inte kräver omedelbar bedömning",
+      "source": null
+    },
+    {
+      "id": "15517138818926",
+      "term": "ej akut vårdtillfälle",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdtillfälle när patients tillstånd inte kräver omedelbart omhändertagande",
+      "source": null
+    },
+    {
+      "id": "15517138818933",
+      "term": "sökorsak",
+      "synonyms": [
+        "kontaktorsak"
+      ],
+      "status": "rekommenderad",
+      "definition": "orsak till vårdbegäran som anges av patient, företrädare för patient eller tredje part",
+      "source": null
+    },
+    {
+      "id": "15517138818941",
+      "term": "förvaltare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som är utsedd att företräda en viss person som är ur stånd att vårda sig själv eller sin egendom och där dennes rättshandlingsförmåga är begränsad",
+      "source": null
+    },
+    {
+      "id": "15517138818950",
+      "term": "god man",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som är utsedd att företräda en viss person som på grund av sjukdom, psykisk störning, försvagat hälsotillstånd eller liknande förhållande behöver hjälp med att bevaka sin rätt, förvalta sin egendom eller sörja för sin person utan att dennes rättshandlingsförmåga begränsas",
+      "source": null
+    },
+    {
+      "id": "15517138818957",
+      "term": "flerbäddsrum",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) rum i särskilt boende som är avsett för två eller fler personer",
+      "source": null
+    },
+    {
+      "id": "15517138818966",
+      "term": "sammanboende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "som bor tillsammans med annan person",
+      "source": null
+    },
+    {
+      "id": "15517138818975",
+      "term": "inskrivningsmeddelande",
+      "synonyms": [
+        "intagningsmeddelande"
+      ],
+      "status": "rekommenderad",
+      "definition": "skriftligt meddelande från sluten vård om att en patient har skrivits in och kan komma att behöva fortsatta insatser efter utskrivningen",
+      "source": null
+    },
+    {
+      "id": "15517138818985",
+      "term": "vårdenhet",
+      "synonyms": [
+        "sjukvårdsinrättning"
+      ],
+      "status": "rekommenderad",
+      "definition": "organisatorisk enhet som tillhandahåller hälso- och sjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138818993",
+      "term": "arbetsplatskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kod för unik identifiering av förskrivarens organisatoriska tillhörighet vid förskrivningstillfället",
+      "source": null
+    },
+    {
+      "id": "15517138819009",
+      "term": "dosdispensering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom apoteket:) uttag ur tillverkarens originalförpackning och färdigställande av läkemedelsprodukter för varje administreringstillfälle till enskild person",
+      "source": null
+    },
+    {
+      "id": "15517138819017",
+      "term": "dosexpediering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedelsexpediering som inkluderar dosdispensering",
+      "source": null
+    },
+    {
+      "id": "15517138819025",
+      "term": "e-recept",
+      "synonyms": [
+        "elektroniskt recept"
+      ],
+      "status": "rekommenderad",
+      "definition": "recept som överförts från förskrivare till apotek via dator eller motsvarande enligt fastställt och strukturerat format",
+      "source": null
+    },
+    {
+      "id": "15517138819035",
+      "term": "förskrivare",
+      "synonyms": [
+        "receptutfärdare",
+        "utfärdare"
+      ],
+      "status": "rekommenderad",
+      "definition": "person behörig att utfärda recept, livsmedelsanvisning eller hjälpmedelskort",
+      "source": null
+    },
+    {
+      "id": "15517138819081",
+      "term": "förskrivarkod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "av Socialstyrelsen utfärdad kod som identifierar en förskrivare eller en grupp av förskrivare",
+      "source": null
+    },
+    {
+      "id": "15517138819088",
+      "term": "läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "substans eller kombination av substanser som tillhandahålls med uppgift om att den har egenskaper för att förebygga eller behandla sjukdom hos människor eller djur, eller som kan användas på eller tillföras människor eller djur i syfte att återställa, korrigera eller modifiera fysiologiska funktioner genom farmakologisk, immunologisk eller metabolisk verkan eller för att ställa diagnos",
+      "source": "2 kap. 1 § läkemedelslagen 2015:315"
+    },
+    {
+      "id": "15517138819096",
+      "term": "medicinskt verksamhetsområde",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819104",
+      "term": "receptblankett",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "blankett fastställd av Läkemedelsverket för förskrivning",
+      "source": null
+    },
+    {
+      "id": "15517138819112",
+      "term": "reciperad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till expedieringsdel",
+      "source": null
+    },
+    {
+      "id": "15517138819121",
+      "term": "telefonrecept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "recept som rings in av förskrivare till apotek",
+      "source": null
+    },
+    {
+      "id": "15517138819130",
+      "term": "avlastningssamtal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) kortare gruppgenomgång av upplevelser direkt efter en kritisk händelse",
+      "source": null
+    },
+    {
+      "id": "15517138819138",
+      "term": "brytpunkt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) geografisk plats dit räddningsenhet dirigeras i avvaktan på insats",
+      "source": null
+    },
+    {
+      "id": "15517138819146",
+      "term": "risk",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "möjlighet att en negativ händelse ska inträffa",
+      "source": null
+    },
+    {
+      "id": "15517138819153",
+      "term": "sektor",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) del av skadeområde eller skadeplats",
+      "source": null
+    },
+    {
+      "id": "15517138819162",
+      "term": "uppsamlingsplats för döda",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) plats inom skadeområde dit avlidna förs för identifiering och registrering efter att ha dödförklarats av läkare",
+      "source": null
+    },
+    {
+      "id": "15517138819171",
+      "term": "uppsamlingsplats för gods",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) plats inom skadeområde för uppsamling och omhändertagande av gods",
+      "source": null
+    },
+    {
+      "id": "15517138819179",
+      "term": "uppsamlingsplats för oskadade",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) plats inom skadeområde för omhändertagande och registrering av drabbade som är kroppsligt oskadade",
+      "source": null
+    },
+    {
+      "id": "15517138819189",
+      "term": "uppsamlingsplats för skadade",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) plats inom skadeområde dit skadade förs för prioritering, behandling och registrering före avtransport",
+      "source": null
+    },
+    {
+      "id": "15517138819197",
+      "term": "boendedygn",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "tidsmått för individuellt behovsprövat boende utan vård eller behandling",
+      "source": null
+    },
+    {
+      "id": "15517138819206",
+      "term": "hänvisning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(i samband med avslag av vårdbegäran eller vid avslut av vårdåtagande:) anvisning till annan vårdenhet eller till egenvård",
+      "source": null
+    },
+    {
+      "id": "15517138819214",
+      "term": "anmälningspliktig sjukdom",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till smittsam sjukdom",
+      "source": null
+    },
+    {
+      "id": "15517138819222",
+      "term": "smittskydd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "verksamhet till skydd mot att smittsamma sjukdomar sprids bland människor",
+      "source": null
+    },
+    {
+      "id": "15517138819232",
+      "term": "smittspårning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärder behandlande läkare, smittskyddsläkare eller annan hälso- och sjukvårdspersonal med särskild kompetens har att vidta för att kunna utreda varifrån smitta kommit och till vilka den kan ha överförts",
+      "source": null
+    },
+    {
+      "id": "15517138819242",
+      "term": "verksamhetschef",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819250",
+      "term": "gruppbesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök där fler än en patient samtidigt möter hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138819259",
+      "term": "teambesök",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "öppenvårdsbesök där patient möter ett vårdteam",
+      "source": null
+    },
+    {
+      "id": "15517138819267",
+      "term": "byteskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kod som anger typ av byte som har skett vid expedieringen, från förskriven läkemedelsprodukt till generiskt, parallellimporterat eller parallelldistribuerat läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138819274",
+      "term": "byte tillåtet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819283",
+      "term": "DC90 %",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "de läkemedelsprodukter som svarar för 90 % av läkemedelskostnaderna",
+      "source": null
+    },
+    {
+      "id": "15517138819293",
+      "term": "DU90 %",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "de läkemedelsprodukter som svarar för 90 % av volymen DDD",
+      "source": null
+    },
+    {
+      "id": "15517138819304",
+      "term": "duplikat",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedelsprodukt som är identisk med annan läkemedelsprodukt men med annat läkemedelsnamn",
+      "source": null
+    },
+    {
+      "id": "15517138819314",
+      "term": "egenavgift",
+      "synonyms": [
+        "patientavgift"
+      ],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelsstatistiken:) den kostnad som patient själv betalar för sådant som ingår i läkemedelsförmånerna",
+      "source": null
+    },
+    {
+      "id": "15517138819323",
+      "term": "frikort",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(för läkemedel och förbrukningsartiklar:) rätt att kostnadsfritt erhålla förskrivna läkemedelsprodukter och förbrukningsartiklar för stomi under resten av en tolvmånadersperiod räknat från första inköpstillfället",
+      "source": null
+    },
+    {
+      "id": "15517138819331",
+      "term": "förmånsberättigat läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedelsprodukt som ingår i läkemedelsförmånerna",
+      "source": null
+    },
+    {
+      "id": "15517138819338",
+      "term": "förmånstyp",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "typ av förmån inom ramen för läkemedelsförmånerna",
+      "source": null
+    },
+    {
+      "id": "15517138819346",
+      "term": "förskrivarkategorikod",
+      "synonyms": [
+        "utfärdarkategorikod"
+      ],
+      "status": "rekommenderad",
+      "definition": "apotekets kod för yrkeskategori som har rätt att utfärda förskrivning",
+      "source": null
+    },
+    {
+      "id": "15517138819356",
+      "term": "förskrivningstyp",
+      "synonyms": [
+        "förskrivningssätt",
+        "ordinationstyp"
+      ],
+      "status": "rekommenderad",
+      "definition": "typ av förskrivning som anger hur förskrivningen registreras i läkemedelsstatistiken",
+      "source": null
+    },
+    {
+      "id": "15517138819367",
+      "term": "generiskt läkemedel",
+      "synonyms": [
+        "generikum"
+      ],
+      "status": "rekommenderad",
+      "definition": "läkemedel med samma aktiva substans som annat läkemedel och där läkemedlen kan anses likvärdiga",
+      "source": null
+    },
+    {
+      "id": "15517138819377",
+      "term": "hjälpmedelskort",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "handling, utfärdad av förskrivare, som innebär auktorisation för apotek att expediera en viss förbrukningsartikel",
+      "source": null
+    },
+    {
+      "id": "15517138819385",
+      "term": "högkostnadsskydd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "reducering av kostnaden för inköp av förmånsberättigade varor",
+      "source": null
+    },
+    {
+      "id": "15517138819395",
+      "term": "incidenstal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelsstatistiken:) andel av befolkningen som får en läkemedelsprodukt nyinsatt under en definierad tidsperiod",
+      "source": null
+    },
+    {
+      "id": "15517138819402",
+      "term": "inleveransstatistik",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "statistik över apotekets totala inköp av läkemedel och andra varor som ingår i läkemedelsförmånerna",
+      "source": null
+    },
+    {
+      "id": "15517138819411",
+      "term": "licensläkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedelsprodukt som inte godkänts för den svenska marknaden, men som behövs i särskilda fall och som säljs med särskilt tillstånd",
+      "source": null
+    },
+    {
+      "id": "15517138819529",
+      "term": "livsmedelsanvisning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "handling, utfärdad av förskrivare, som innebär auktorisation för apotek att expediera ett visst livsmedel",
+      "source": null
+    },
+    {
+      "id": "15517138819538",
+      "term": "läkemedelsförmån",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förmån som innebär reducering av kostnad vid köp av vissa produkter via recept, hjälpmedelskort eller livsmedelsanvisning",
+      "source": null
+    },
+    {
+      "id": "15517138819546",
+      "term": "merkostnad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelsstatistiken:) skillnaden mellan det pris som patient betalar för förskriven läkemedelsprodukt och priset för ett föreslaget utbytbart läkemedel när patienten inte accepterar bytet",
+      "source": null
+    },
+    {
+      "id": "15517138819557",
+      "term": "områdeskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kodsystem som definierats för indelning av invånare i ett område",
+      "source": null
+    },
+    {
+      "id": "15517138819565",
+      "term": "OTC-försäljning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "försäljning av läkemedel utan recept",
+      "source": null
+    },
+    {
+      "id": "15517138819573",
+      "term": "parallelldistribuerat läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedelsprodukt, godkänd av EU-kommissionen, som importerats till Sverige vid sidan av läkemedelstillverkarens avtalade import- eller försäljningskanaler",
+      "source": null
+    },
+    {
+      "id": "15517138819581",
+      "term": "parallellimporterat läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedelsprodukt, godkänd av Läkemedelsverket, som importerats till Sverige vid sidan av läkemedelstillverkarens avtalade import- eller försäljningskanaler",
+      "source": null
+    },
+    {
+      "id": "15517138819589",
+      "term": "prevalenstal",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelsstatistiken:) andel av befolkningen som behandlas med en viss läkemedelsprodukt vid ett givet tillfälle",
+      "source": null
+    },
+    {
+      "id": "15517138819597",
+      "term": "receptbelagt läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedel som efter beslut av Läkemedelsverket endast får lämnas ut från apotek mot recept eller rekvisition",
+      "source": null
+    },
+    {
+      "id": "15517138819613",
+      "term": "rikslicens",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "licens som omfattar hela rikets behov av en viss läkemedelsprodukt för vilken ingen part erhållit godkännande för försäljning, men som tillverkas och lagerhålls av Apotek produktion och laboratorier (APL)",
+      "source": null
+    },
+    {
+      "id": "15517138819621",
+      "term": "riksslask",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av landstingens läkemedelskostnad som ej kan fördelas på län, kommun eller församling då personnummer är ogiltigt eller saknas vid expedieringstillfället",
+      "source": null
+    },
+    {
+      "id": "15517138819630",
+      "term": "solidarisk läkemedelsfinansiering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "system för att fördela läkemedelskostnaden för geografiskt snedfördelade sjukdomar",
+      "source": null
+    },
+    {
+      "id": "15517138819638",
+      "term": "specialutbildningskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kod från förskrivarregistret för läkares specialistkompetens",
+      "source": null
+    },
+    {
+      "id": "15517138819646",
+      "term": "startförpackning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "minsta förpackningsstorlek av en viss läkemedelsprodukt som en patient får för att prova ett läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138819654",
+      "term": "upptrappningsförpackning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förpackning som används vid upptrappning av dosering av en läkemedelsprodukt",
+      "source": null
+    },
+    {
+      "id": "15517138819661",
+      "term": "utbildningskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kod från förskrivarregistret för klassificering av utbildning inom hälso- och sjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138819668",
+      "term": "yrkeskod",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kod från förskrivarregistret för yrkeskategori",
+      "source": null
+    },
+    {
+      "id": "15517138819676",
+      "term": "ålder",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819693",
+      "term": "ägarform",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819701",
+      "term": "rådgivning och annat personligt stöd",
+      "synonyms": [
+        "råd och stöd"
+      ],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819710",
+      "term": "insats",
+      "synonyms": [
+        "åtgärd"
+      ],
+      "status": "rekommenderad",
+      "definition": "aktivitet som är inriktad på visst resultat",
+      "source": null
+    },
+    {
+      "id": "15517138819735",
+      "term": "objektanställning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "anställning för att utföra service eller omvårdnad till namngiven person",
+      "source": null
+    },
+    {
+      "id": "15517138819743",
+      "term": "förebyggande hälso- och sjukvård",
+      "synonyms": [
+        "förebyggande behandling"
+      ],
+      "status": "rekommenderad",
+      "definition": "åtgärder som syftar till att bevara god hälsa, förhindra uppkomst av sjukdom, skada eller försämrat hälsotillstånd",
+      "source": null
+    },
+    {
+      "id": "15517138819753",
+      "term": "vård och omsorg",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärder och insatser till enskilda personer gällande socialtjänst, stöd och service till funktionshindrade samt hälso- och sjukvård enligt gällande lagar",
+      "source": null
+    },
+    {
+      "id": "15517138819765",
+      "term": "jourhem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) enskilt hem som på uppdrag av socialnämnden eller motsvarande tar emot barn och ungdomar för tillfällig vård och fostran och vars verksamhet inte bedrivs yrkesmässigt",
+      "source": null
+    },
+    {
+      "id": "15517138819776",
+      "term": "väntetid till första vårdkontakt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819787",
+      "term": "personskadehändelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skadehändelse där personskador uppstår",
+      "source": null
+    },
+    {
+      "id": "15517138819795",
+      "term": "abort",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "avbrytande av graviditet",
+      "source": null
+    },
+    {
+      "id": "15517138819802",
+      "term": "patient",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som erhåller eller är registrerad för att erhålla hälso- och sjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138819812",
+      "term": "distanskontakt via telefon",
+      "synonyms": [
+        "telefonkontakt"
+      ],
+      "status": "rekommenderad",
+      "definition": "Definition saknas, se anmärkningen till <i>distanskontakt</i>.",
+      "source": null
+    },
+    {
+      "id": "15517138819821",
+      "term": "vårdgivare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "statlig myndighet, region, kommun, annan juridisk person eller enskild näringsidkare som bedriver hälso- och sjukvårdsverksamhet",
+      "source": "2 kap. 3 § hälso- och sjukvårdslagen (2017:30)"
+    },
+    {
+      "id": "15517138819829",
+      "term": "akutbil",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bil bemannad med hälso- och sjukvårdspersonal och försedd med medicinteknisk utrustning, och som saknar transportkapacitet för sjuka eller skadade",
+      "source": null
+    },
+    {
+      "id": "15517138819836",
+      "term": "beredskapsläge",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819845",
+      "term": "första hjälpen",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärder som omedelbart måste vidtas för att upprätthålla livsviktiga kroppsfunktioner",
+      "source": null
+    },
+    {
+      "id": "15517138819853",
+      "term": "förstahandsutrustning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "sjukvårdsutrustning som bärs individuellt och som innehåller sjukvårdsmaterial anpassat för att kunna utföra prehospital akutsjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138819861",
+      "term": "förstärkningsläge",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) beredskapsläge som innebär att en särskild sjukvårdsledning vidtar åtgärder för förstärkning av vissa viktiga funktioner",
+      "source": null
+    },
+    {
+      "id": "15517138819871",
+      "term": "hälso- och sjukvårdspersonal",
+      "synonyms": [
+        "vårdgivare"
+      ],
+      "status": "rekommenderad",
+      "definition": "person eller personer som i sitt yrke utför hälso- och sjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138819881",
+      "term": "ilastningsplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) plats där patient lastas i ambulans för transport till vårdenhet",
+      "source": null
+    },
+    {
+      "id": "15517138819890",
+      "term": "krisberedskap",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beredskap för att kunna förebygga, motstå och hantera krissituationer",
+      "source": null
+    },
+    {
+      "id": "15517138819898",
+      "term": "katastrofläge",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beredskapsläge som innebär att en särskild sjukvårdsledning vidtar åtgärder för förstärkning av alla viktiga funktioner",
+      "source": null
+    },
+    {
+      "id": "15517138819905",
+      "term": "katastrofsjukvårdsenhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "flyttbar enhet som innehåller kringutrustning och/eller tilläggsutrustning",
+      "source": null
+    },
+    {
+      "id": "15517138819913",
+      "term": "kringutrustning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) utrustning utöver förstahandsutrustning och tilläggsutrustning som behövs för prehospital akutsjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138819924",
+      "term": "ledningsplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "plats varifrån ledning utövas",
+      "source": null
+    },
+    {
+      "id": "15517138819935",
+      "term": "prioritetsmarkering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "markering som anger prioritet för omhändertagande av drabbad vid personskadehändelse i ett skadeområde",
+      "source": null
+    },
+    {
+      "id": "15517138819944",
+      "term": "katastrofmedicinsk kommitté",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "kommitté som har till uppgift att vara samordnande, rådgivande och planerande inom den katastrofmedicinska beredskapen",
+      "source": null
+    },
+    {
+      "id": "15517138819953",
+      "term": "sjukvårdsinsats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138819961",
+      "term": "skadepanorama",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samlad bild över konsekvenserna efter en skadehändelse",
+      "source": null
+    },
+    {
+      "id": "15517138819968",
+      "term": "stab",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "grupp tillsatt utifrån kompetenser som krävs för att lösa en viss uppgift och som utgör ledningsstöd åt chef",
+      "source": null
+    },
+    {
+      "id": "15517138819976",
+      "term": "stabschef",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person som leder en stabs arbete",
+      "source": null
+    },
+    {
+      "id": "15517138819984",
+      "term": "stabsläge",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beredskapsläge som innebär att en särskild sjukvårdsledning håller sig underrättad om läget, vidtar nödvändiga åtgärder och följer händelseutvecklingen",
+      "source": null
+    },
+    {
+      "id": "15517138819993",
+      "term": "tilläggsutrustning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom katastrofmedicinsk beredskap:) sjukvårdsutrustning som utgör förstärkning och komplement till förstahandsutrustningen",
+      "source": null
+    },
+    {
+      "id": "15517138820001",
+      "term": "typhändelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "påhittad händelse av bestämd omfattning och med bestämd konsekvens",
+      "source": null
+    },
+    {
+      "id": "15517138820011",
+      "term": "patientsäkerhetsarbete",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "del av en vårdgivares systematiska kvalitetsarbete som syftar till skydd mot vårdskada",
+      "source": null
+    },
+    {
+      "id": "15517138820019",
+      "term": "MF-protokoll",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "protokoll som upprättas i samband med faderskapsutredning om parterna inte är sambor eller om de är sambor och omständigheter har framkommit som ifrågasätter faderskapet",
+      "source": null
+    },
+    {
+      "id": "15517138820027",
+      "term": "Ä-protokoll",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "protokoll som upprättas i samband med faderskapsutredning om det ifrågasätts att mannen i äktenskapet är far till barnet",
+      "source": null
+    },
+    {
+      "id": "15517138820035",
+      "term": "rehabilitering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "insatser som ska bidra till att en person med förvärvad funktionsnedsättning, utifrån dennes behov och förutsättningar, återvinner eller bibehåller bästa möjliga funktionsförmåga samt skapar goda villkor för ett självständigt liv och ett aktivt deltagande i samhällslivet",
+      "source": null
+    },
+    {
+      "id": "15760791289257",
+      "term": "funktionsnedsättning",
+      "synonyms": [
+        "handikapp"
+      ],
+      "status": "rekommenderad",
+      "definition": "nedsättning av fysisk, psykisk eller intellektuell funktionsförmåga",
+      "source": null
+    },
+    {
+      "id": "15517138820054",
+      "term": "habilitering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "insatser som ska bidra till att en person med medfödd eller tidigt förvärvad funktionsnedsättning, utifrån dennes behov och förutsättningar, utvecklar och bibehåller bästa möjliga funktionsförmåga samt skapar goda villkor för ett självständigt liv och ett aktivt deltagande i samhällslivet",
+      "source": null
+    },
+    {
+      "id": "15517138820062",
+      "term": "patientsäkerhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skydd mot vårdskada",
+      "source": null
+    },
+    {
+      "id": "15517138820071",
+      "term": "vårdskada",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "skada på patient som hade kunnat undvikas om adekvata åtgärder hade vidtagits vid patientens kontakt med hälso- och sjukvården",
+      "source": "Baserad på patientsäkerhetslagen (2010:659)"
+    },
+    {
+      "id": "15517138820081",
+      "term": "ambulans",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "transportmedel avsett och utrustat för ambulanssjukvård och transport av sjuka och skadade",
+      "source": null
+    },
+    {
+      "id": "15517138820089",
+      "term": "ambulanssjukvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvård som utförs av hälso- och sjukvårdspersonal i eller i anslutning till ambulans",
+      "source": null
+    },
+    {
+      "id": "15517138820098",
+      "term": "prio 2",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom ambulanssjukvård:) uppdrag där patient bedöms ha akuta men inte livshotande symtom",
+      "source": null
+    },
+    {
+      "id": "15517138820109",
+      "term": "prio 3",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom ambulanssjukvård:) uppdrag där rimlig väntetid inte bedöms påverka en patients tillstånd",
+      "source": null
+    },
+    {
+      "id": "15517138820119",
+      "term": "hämtplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom ambulanssjukvård och katastrofmedicinsk beredskap:) plats där personal i ambulanssjukvård hämtar patient",
+      "source": null
+    },
+    {
+      "id": "15517138820128",
+      "term": "prio 1",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom ambulanssjukvård:) uppdrag där patient bedöms ha akuta livshotande symtom",
+      "source": null
+    },
+    {
+      "id": "15517138820137",
+      "term": "sjuktransport",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till sjuktransportorganisation",
+      "source": null
+    },
+    {
+      "id": "15517138820145",
+      "term": "medicinskt ansvarig sjuksköterska",
+      "synonyms": [
+        "MAS"
+      ],
+      "status": "rekommenderad",
+      "definition": "sjuksköterska som har ett särskilt medicinskt ansvar för hälso- och sjukvård i en kommun",
+      "source": null
+    },
+    {
+      "id": "15517138820155",
+      "term": "hemtjänst",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bistånd i form av service och personlig omvårdnad i den enskildes bostad eller motsvarande",
+      "source": null
+    },
+    {
+      "id": "15517138820163",
+      "term": "farligt ämne",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ämne vars kemiska, biologiska, radiologiska eller nukleära egenskaper innebär en fara för människa eller miljö",
+      "source": null
+    },
+    {
+      "id": "15517138820172",
+      "term": "larmoperatör",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "person på larmcentral som tar emot larm, bedömer och prioriterar behov av hjälpinsatser eller vidarebefordrar larm till berörda instanser",
+      "source": null
+    },
+    {
+      "id": "15517138820179",
+      "term": "riskområde",
+      "synonyms": [
+        "riskzon"
+      ],
+      "status": "rekommenderad",
+      "definition": "område inom vilket skada på människor, miljö eller egendom kan befaras, eller där ytterligare skada kan ske",
+      "source": null
+    },
+    {
+      "id": "15517138820190",
+      "term": "sanering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "åtgärd för att avlägsna farligt ämne från person, miljö eller egendom",
+      "source": null
+    },
+    {
+      "id": "15517138820197",
+      "term": "personsaneringsenhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "enhet med utrustning som är avsedd för sanering av personer",
+      "source": null
+    },
+    {
+      "id": "15517138820207",
+      "term": "skadeområde",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "område i anslutning till skadeplats inom vilket hälso- och sjukvårds-, polis- och räddningsinsatser leds och organiseras vid en skadehändelse",
+      "source": null
+    },
+    {
+      "id": "15517138820215",
+      "term": "kontaktperson",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(enligt 3 kap. 6 § SoL:) person som utses av socialnämnden med uppgift att hjälpa den enskilde och hans eller hennes närmaste i personliga angelägenheter\n\n(enligt 22 § LVU:) person som utses av socialnämnden och som den unge ska hålla regelbunden kontakt med enligt vad som anges i behandlingsplanen\n\n(enligt LSS:) person som utses av kommunen med uppgift att ge icke-professionellt stöd åt person med funktionsnedsättning",
+      "source": null
+    },
+    {
+      "id": "15517138820223",
+      "term": "korttidsvistelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "LSS-insats i form av vistelse utanför det egna hemmet för miljöombyte och rekreation för person med funktionsnedsättning eller avlösning i omvårdnadsarbetet för anhöriga",
+      "source": null
+    },
+    {
+      "id": "15517138820232",
+      "term": "ledsagning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) individuellt inriktad insats i form av följeslagare ute i samhället för person med funktionsnedsättning",
+      "source": null
+    },
+    {
+      "id": "15517138820239",
+      "term": "bostadsanpassning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "behovsprövad anpassning av en ordinär bostads fasta funktioner för att bibehålla eller öka självständighet för en person med funktionsnedsättning",
+      "source": null
+    },
+    {
+      "id": "15517138820246",
+      "term": "ADL",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820262",
+      "term": "bistånd",
+      "synonyms": [
+        "insats enligt SoL"
+      ],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) individuellt inriktad insats som beslutas med stöd av SoL",
+      "source": null
+    },
+    {
+      "id": "15517138820273",
+      "term": "daglig verksamhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "LSS-insats i form av sysselsättning för personer med funktionsnedsättning som är i yrkesverksam ålder, saknar förvärvsarbete och inte är under utbildning",
+      "source": null
+    },
+    {
+      "id": "15517138820283",
+      "term": "dagverksamhet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bistånd i form av sysselsättning, gemenskap, behandling eller rehabilitering utanför den egna bostaden",
+      "source": null
+    },
+    {
+      "id": "15517138820292",
+      "term": "S-protokoll",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "protokoll som upprättas i samband med faderskapsutredning om parterna är sambor och övertygade om att barnet är deras gemensamma eller kommit till genom assisterad befruktning och inga omständigheter har framkommit som ifrågasätter faderskapet",
+      "source": null
+    },
+    {
+      "id": "15517138820300",
+      "term": "ohälsa",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "brister i hälsa",
+      "source": null
+    },
+    {
+      "id": "15517138820308",
+      "term": "folkbokföringsförsamling",
+      "synonyms": [
+        "hemort"
+      ],
+      "status": "rekommenderad",
+      "definition": "den församling där den enskilde är folkbokförd",
+      "source": null
+    },
+    {
+      "id": "15517138820317",
+      "term": "vård- och omsorgsplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "dokumenterad plan som beskriver planerade insatser/åtgärder inom vård och omsorg",
+      "source": null
+    },
+    {
+      "id": "15517138820326",
+      "term": "AIP",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820334",
+      "term": "läkemedelshantering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ordination, rekvisition, förvaring, expediering, iordningställande, överlämnande och administrering av läkemedel",
+      "source": null
+    },
+    {
+      "id": "15517138820343",
+      "term": "AUP",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820350",
+      "term": "dosrecept",
+      "synonyms": [],
+      "status": null,
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820362",
+      "term": "humanläkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "läkemedel avsett för människor",
+      "source": null
+    },
+    {
+      "id": "15517138820370",
+      "term": "särskilt läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820379",
+      "term": "varuidentitet",
+      "synonyms": [],
+      "status": null,
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820386",
+      "term": "varunummer",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "unik identifierare av handelsvaruartikel eller icke-unik identifierare av läkemedelsartikel",
+      "source": null
+    },
+    {
+      "id": "15517138820394",
+      "term": "veterinärmedicinskt läkemedel",
+      "synonyms": [
+        "djurläkemedel"
+      ],
+      "status": "rekommenderad",
+      "definition": "läkemedel avsett för djur",
+      "source": null
+    },
+    {
+      "id": "15517138820404",
+      "term": "vissa utvärtes läkemedel",
+      "synonyms": [
+        "VUM"
+      ],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820414",
+      "term": "genomförandeplan",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) vård- och omsorgsplan som beskriver hur en beslutad insats praktiskt ska genomföras för den enskilde",
+      "source": null
+    },
+    {
+      "id": "15517138820421",
+      "term": "diagnos",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "bestämning och benämning av sjukdom, skada, störning eller förändring i kroppsfunktion",
+      "source": null
+    },
+    {
+      "id": "15517138820429",
+      "term": "ordination",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beslut av behörig hälso- och sjukvårdspersonal som är avsett att påverka en patients hälsotillstånd genom en hälso- och sjukvårdsåtgärd",
+      "source": null
+    },
+    {
+      "id": "15517138820437",
+      "term": "disponibel vårdplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdplats i sluten vård med fysisk utformning, utrustning och bemanning som säkerställer patientsäkerhet och arbetsmiljö",
+      "source": null
+    },
+    {
+      "id": "15517138820445",
+      "term": "fastställd vårdplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdplats i sluten vård beslutad av huvudman",
+      "source": null
+    },
+    {
+      "id": "15517138820453",
+      "term": "teknisk vårdplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "disponibel vårdplats på vårdenhet med särskilda resurser",
+      "source": null
+    },
+    {
+      "id": "15517138820461",
+      "term": "vårdplats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ligg- eller sittplats på vårdenhet som kan användas för vård och behandling",
+      "source": null
+    },
+    {
+      "id": "15517138820470",
+      "term": "extemporeberedning",
+      "synonyms": [
+        "extemporeläkemedel",
+        "ex tempore-beredning"
+      ],
+      "status": "rekommenderad",
+      "definition": "läkemedel med viss läkemedelsform och styrka som tillverkas på apotek eller verksamhet med särskilt tillstånd för ett visst tillfälle för viss patient, viss sjukvårdsavdelning, visst djur eller viss djurbesättning",
+      "source": null
+    },
+    {
+      "id": "15517138820481",
+      "term": "förskrivning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utfärdande av recept, livsmedelsanvisning eller hjälpmedelskort av behörig hälso- och sjukvårdspersonal",
+      "source": null
+    },
+    {
+      "id": "15517138820489",
+      "term": "läkemedelspost",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till expedieringsdel",
+      "source": null
+    },
+    {
+      "id": "15517138820497",
+      "term": "recept",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelshantering:) handling, utfärdad av en förskrivare, som innebär auktorisation för apotek att expediera en viss läkemedelsprodukt till en viss person",
+      "source": null
+    },
+    {
+      "id": "15517138820505",
+      "term": "receptpost",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till expedieringsdel",
+      "source": null
+    },
+    {
+      "id": "15517138820515",
+      "term": "recipe",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till expedieringsdel",
+      "source": null
+    },
+    {
+      "id": "15517138820526",
+      "term": "introduktionsersättning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ekonomisk ersättning till flyktingar och vissa andra utlänningar som har tagits emot i kommunen",
+      "source": null
+    },
+    {
+      "id": "15517138820535",
+      "term": "ansökan om bistånd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "begäran till ansvarig nämnd om stöd och hjälp enligt socialtjänstlagen",
+      "source": null
+    },
+    {
+      "id": "15517138820545",
+      "term": "socialtjänst",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820553",
+      "term": "samordning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "koordination av resurser och arbetsinsatser för att erhålla högre kvalitet och större effektivitet",
+      "source": null
+    },
+    {
+      "id": "15517138820562",
+      "term": "expedieringsdel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelsstatistiken och apoteksverksamheten:) del av läkemedelsexpediering då olika läkemedelsvaror av samma läkemedelsprodukt lämnas ut",
+      "source": null
+    },
+    {
+      "id": "15517138820570",
+      "term": "dos",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelshantering:) mängd av ett visst läkemedel med en given styrka, som ska administreras",
+      "source": null
+    },
+    {
+      "id": "15517138820579",
+      "term": "läkemedelsform",
+      "synonyms": [
+        "beredningsform"
+      ],
+      "status": "rekommenderad",
+      "definition": "form som läkemedel förekommer i",
+      "source": null
+    },
+    {
+      "id": "15517138820588",
+      "term": "indikation",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "omständighet som utgör skäl för att vidta en viss åtgärd",
+      "source": null
+    },
+    {
+      "id": "15517138820595",
+      "term": "hemsjukvård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvård när den ges i patients bostad eller motsvarande och som är sammanhängande över tiden",
+      "source": null
+    },
+    {
+      "id": "15517138820603",
+      "term": "inskrivning i sluten vård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse när ett vårdtillfälle påbörjas och vårdplats i sluten vård ställs till patients förfogande",
+      "source": null
+    },
+    {
+      "id": "15517138820610",
+      "term": "sluten vård",
+      "synonyms": [
+        "slutenvård"
+      ],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvård när den ges till patient vars tillstånd kräver resurser som inte kan tillgodoses inom öppen vård eller hemsjukvård",
+      "source": null
+    },
+    {
+      "id": "15517138820620",
+      "term": "utskrivning från sluten vård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse när ett vårdtillfälle avslutas och vårdplats i sluten vård inte längre står till patientens förfogande",
+      "source": null
+    },
+    {
+      "id": "15517138820627",
+      "term": "öppen vård",
+      "synonyms": [
+        "öppenvård"
+      ],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvård när den ges till patient vars tillstånd medger att aktuell vårdinsats förväntas kunna avslutas inom ett begränsat antal timmar",
+      "source": null
+    },
+    {
+      "id": "15517138820636",
+      "term": "brytpunktssamtal vid övergång till palliativ vård i livets slutskede",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samtal mellan ansvarig läkare eller tjänstgörande läkare och patient om ställningstagandet att övergå till palliativ vård i livets slutskede, där innehållet i den fortsatta vården diskuteras utifrån patientens tillstånd, behov och önskemål",
+      "source": null
+    },
+    {
+      "id": "15517138820643",
+      "term": "SoL",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820660",
+      "term": "särskilt boende (som insats)",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "individuellt inriktad insats i form av boende som ges med stöd av socialtjänstlagen eller lagen om stöd och service till vissa funktionshindrade",
+      "source": null
+    },
+    {
+      "id": "15517138820668",
+      "term": "vidbehovsordination",
+      "synonyms": [
+        "vid behov-ordination"
+      ],
+      "status": "rekommenderad",
+      "definition": "ordination som avser läkemedelsbehandling där patienten själv får bedöma behovet och doseringen, inom givna ramar, beroende på omständigheterna",
+      "source": null
+    },
+    {
+      "id": "15517138820677",
+      "term": "behandlingsändamål",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(om läkemedel:) ändamål med behandlingen",
+      "source": null
+    },
+    {
+      "id": "15517138820685",
+      "term": "boende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) organisatorisk enhet som yrkesmässigt bedriver socialtjänst i form av att tillhandahålla bostäder eller platser för heldygnsvistelse på uppdrag av socialnämnd eller motsvarande i kombination med insatser och som har tillgång till personal med relevant kompetens för dessa insatser",
+      "source": null
+    },
+    {
+      "id": "15517138820693",
+      "term": "bostad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "utrymme avsett att bo i",
+      "source": null
+    },
+    {
+      "id": "15517138820701",
+      "term": "heldygnsvistelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) vistelse även under nattetid som ges med stöd av SoL, LSS, LVU eller LVM",
+      "source": null
+    },
+    {
+      "id": "15517138820708",
+      "term": "särskilt ungdomshem",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hem för vård eller boende avsett för tvångsvård av barn och ungdomar som behöver stå under särskilt noggrann tillsyn enligt lagen (1990:52) med särskilda bestämmelser om vård av unga, LVU",
+      "source": null
+    },
+    {
+      "id": "15517138820716",
+      "term": "särskilt boende för äldre",
+      "synonyms": [
+        "äldreboende"
+      ],
+      "status": "rekommenderad",
+      "definition": "boende som tillhandahåller bostäder eller platser för heldygnsvistelse tillsammans med insatser i form av vård och omsorg för äldre personer med behov av särskilt stöd",
+      "source": null
+    },
+    {
+      "id": "15517138820726",
+      "term": "bostad med särskild service",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "boende som tillhandahåller bostäder för personer med funktionsnedsättning och med behov av stöd och särskild service enligt LSS eller SoL",
+      "source": null
+    },
+    {
+      "id": "15517138820734",
+      "term": "gruppbostad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) bostad med särskild service som är avsedd för ett begränsat antal personer som har omfattande tillsyns- och omvårdnadsbehov",
+      "source": null
+    },
+    {
+      "id": "15517138820742",
+      "term": "servicebostad",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "15517138820750",
+      "term": "stödboende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänsten:) boende som tillhandahåller platser för heldygnsvistelse avsedda för personer som behöver insatser i form av tillsyn och stöd men inte vård eller behandling",
+      "source": null
+    },
+    {
+      "id": "15517138820894",
+      "term": "skyddat boende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "boende inom socialtjänsten som tillhandahåller platser för tillfällig heldygnsvistelse tillsammans med individanpassat stöd åt enskilda i behov av skydd mot hot, våld eller andra övergrepp",
+      "source": "3 kap. 1 b § socialtjänstförordningen (2001:937)"
+    },
+    {
+      "id": "15517138820902",
+      "term": "gruppboende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till gruppbostad och särskilt boende för äldre",
+      "source": null
+    },
+    {
+      "id": "15517138820910",
+      "term": "process",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "serie aktiviteter som främjar ett bestämt ändamål eller ett avsett resultat",
+      "source": "Socialstyrelsens föreskrifter och allmänna råd (SOSFS 2011:9) om ledningssystem för systematiskt kvalitetsarbete"
+    },
+    {
+      "id": "15517138820920",
+      "term": "standardiserad vårdprocess",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdprocess som är förutbestämd avseende hälso- och sjukvård för en grupp eller kategori av patienter med ett eller flera relaterade hälsoproblem eller hälsotillstånd",
+      "source": null
+    },
+    {
+      "id": "15517138820927",
+      "term": "individanpassad vårdprocess",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdprocess som är anpassad för en enskild patient",
+      "source": null
+    },
+    {
+      "id": "15517138820936",
+      "term": "hälsoärende",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ärende som håller samman vårddokumentation från en eller flera relaterade individanpassade vårdprocesser",
+      "source": null
+    },
+    {
+      "id": "15517138820943",
+      "term": "riskhantering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "det att rapportera, analysera och dokumentera risker, vidta adekvata åtgärder samt sammanställa och återföra resultaten",
+      "source": null
+    },
+    {
+      "id": "15517138820950",
+      "term": "individuellt inriktad insats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) insats som en brukare kan få efter en individuell behovsprövning",
+      "source": null
+    },
+    {
+      "id": "15517138820958",
+      "term": "ledsagare",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till <i>ledsagning</i>",
+      "source": null
+    },
+    {
+      "id": "15517138820965",
+      "term": "personlig assistent",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se under anmärkning till <i>personlig assistans</i>",
+      "source": null
+    },
+    {
+      "id": "15517138820974",
+      "term": "avvikelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse som medfört eller som hade kunnat medföra något oönskat",
+      "source": null
+    },
+    {
+      "id": "15517138820982",
+      "term": "aktualisering",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom socialtjänst:) det att en omständighet som kan föranleda en åtgärd av socialnämnden kommer till dess kännedom",
+      "source": null
+    },
+    {
+      "id": "15517138820990",
+      "term": "hjälpmedel för det dagliga livet",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "individuellt utprovad produkt som syftar till att bibehålla eller öka aktivitet, delaktighet eller självständighet genom att kompensera en funktionsnedsättning",
+      "source": null
+    },
+    {
+      "id": "15517138821001",
+      "term": "off label-användning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "avsiktlig användning av läkemedel för medicinska ändamål som innebär ett avsteg från användning enligt den godkända produktinformationen",
+      "source": null
+    },
+    {
+      "id": "15517138821021",
+      "term": "negativ händelse",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "händelse som medfört något oönskat",
+      "source": null
+    },
+    {
+      "id": "15517138821038",
+      "term": "läkemedelshanteringsfel",
+      "synonyms": [
+        "fel i läkemedelshantering",
+        "medicineringsfel",
+        "läkemedelsfel"
+      ],
+      "status": "rekommenderad",
+      "definition": "oavsiktlig avvikelse i läkemedelshanteringen, som leder till eller som skulle kunna leda till en vårdskada",
+      "source": null
+    },
+    {
+      "id": "15517138821053",
+      "term": "telemedicin",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälso- och sjukvård som bedrivs på distans med hjälp av informations- och kommunikationsteknik",
+      "source": null
+    },
+    {
+      "id": "15517138821063",
+      "term": "LSS-insats",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "individuellt inriktad insats som beslutas med stöd av LSS",
+      "source": null
+    },
+    {
+      "id": "15517138821085",
+      "term": "distanskontakt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "vårdkontakt i öppen vård där hälso- och sjukvårdspersonal och patient är rumsligt åtskilda",
+      "source": null
+    },
+    {
+      "id": "15517138821093",
+      "term": "vårdkontakt i öppen vård",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "Definition saknas, se anmärkningen.",
+      "source": null
+    },
+    {
+      "id": "15517138821101",
+      "term": "distanskontakt via videolänk",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "Definition saknas, se anmärkningen till <i>distanskontakt</i>.",
+      "source": null
+    },
+    {
+      "id": "15517138821109",
+      "term": "generellt direktiv om läkemedelsbehandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "beslut om läkemedelsbehandling som gäller patienter på en viss vårdenhet och vid särskilt angivna tillstånd",
+      "source": "3 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (HSLF-FS 2017:37) om ordination och hantering av läkemedel i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138821117",
+      "term": "skriftlig distanskontakt",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "Definition saknas, se anmärkningen till <i>distanskontakt</i>.",
+      "source": null
+    },
+    {
+      "id": "15517138821126",
+      "term": "iordningställande av läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "färdigställande av ett ordinerat läkemedel inför administrering",
+      "source": "3 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (HSLF-FS 2017:37) om ordination och hantering av läkemedel i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138821134",
+      "term": "läkemedelslista",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "lista med uppgifter om läkemedelsordinationer som avser en viss patient",
+      "source": "3 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (HSLF-FS 2017:37) om ordination och hantering av läkemedel i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138821148",
+      "term": "överlämnande av läkemedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "det att ett läkemedel som ska tillföras till en patient lämnas över till patienten själv eller till en tredje person som administrerar läkemedlet",
+      "source": "3 kap. 1 § Socialstyrelsens föreskrifter och allmänna råd (HSLF-FS 2017:37) om ordination och hantering av läkemedel i hälso- och sjukvården"
+    },
+    {
+      "id": "15517138821176",
+      "term": "hjälpmedel för vård och behandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "förskriven medicinteknisk produkt som syftar till att kontrollera, bibehålla eller förbättra ett medicinskt tillstånd och som är avsedd att kunna användas utan hälso- och sjukvårdsutbildning",
+      "source": null
+    },
+    {
+      "id": "15517138821191",
+      "term": "hjälpmedel",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hjälpmedel för det dagliga livet eller hjälpmedel för vård och behandling",
+      "source": null
+    },
+    {
+      "id": "15517138821205",
+      "term": "prehospital sjukvårdsledning",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ledningsfunktion inom ambulanssjukvården som åstadkommer inriktning och samordning av hälso- och sjukvårdens insatser utanför vårdenhet",
+      "source": null
+    },
+    {
+      "id": "15517138821221",
+      "term": "funktionstillstånd",
+      "synonyms": [
+        "hälsotillstånd"
+      ],
+      "status": "rekommenderad",
+      "definition": "tillstånd hos en persons kroppsfunktioner och kroppsstrukturer samt förmåga till aktivitet och delaktighet",
+      "source": null
+    },
+    {
+      "id": "15762428654221",
+      "term": "funktionshinder",
+      "synonyms": [
+        "handikapp"
+      ],
+      "status": "rekommenderad",
+      "definition": "begränsning som en funktionsnedsättning innebär för en person i relation till omgivningen",
+      "source": null
+    },
+    {
+      "id": "15735543558487",
+      "term": "nutritionsbehandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "behandling som syftar till att tillgodose en patients behov av näringsämnen",
+      "source": null
+    },
+    {
+      "id": "15735546321352",
+      "term": "medicinsk nutritionsbehandling",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "nutritionsbehandling där patienten får kosttillägg, sondnäring eller intravenös näringslösning",
+      "source": null
+    },
+    {
+      "id": "15735649647695",
+      "term": "näringsämne",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "ämne som kan metaboliseras av en organism för att upprätthålla livsnödvändiga processer",
+      "source": null
+    },
+    {
+      "id": "15735653335774",
+      "term": "gastrostomisond",
+      "synonyms": [
+        "PEG"
+      ],
+      "status": "rekommenderad",
+      "definition": "sond genom bukväggen till magsäcken",
+      "source": null
+    },
+    {
+      "id": "15760780806052",
+      "term": "samordnad plan vid utskrivning",
+      "synonyms": [
+        "samordnad vårdplan",
+        "upprättad vårdplan",
+        "vård- och omsorgsplan",
+        "vårdplan"
+      ],
+      "status": "rekommenderad",
+      "definition": "vård- och omsorgsplan som upprättats vid utskrivning från sluten vård för att beskriva den enskildes fortsatta behov av insatser/åtgärder från hälso- och sjukvård och/eller socialtjänst och som är ett resultat av samordnad vård- och omsorgsplanering",
+      "source": null
+    },
+    {
+      "id": "15783932736779",
+      "term": "ändringsorsak",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "se anmärkningen till ordinationsorsak",
+      "source": null
+    },
+    {
+      "id": "15814926533357",
+      "term": "sällsynt hälsotillstånd",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "hälsotillstånd med låg prevalens",
+      "source": null
+    },
+    {
+      "id": "15911837867071",
+      "term": "flerfunktionsnedsättning",
+      "synonyms": [],
+      "status": null,
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "16184027859826",
+      "term": "missbruk",
+      "synonyms": [],
+      "status": null,
+      "definition": "se anmärkning",
+      "source": null
+    },
+    {
+      "id": "16184031474200",
+      "term": "beroende",
+      "synonyms": [],
+      "status": null,
+      "definition": "se anmärkning till <i>missbruk</i>",
+      "source": null
+    },
+    {
+      "id": "16239333400710",
+      "term": "administreringstillfälle",
+      "synonyms": [
+        "doseringstillfälle"
+      ],
+      "status": "rekommenderad",
+      "definition": "tillfälle för läkemedelsadministrering",
+      "source": null
+    },
+    {
+      "id": "16239358460924",
+      "term": "avdelad dos",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelshantering:) dos som skapas vid läkemedelstillverkningen eller med hjälp av en medicinteknisk produkt vid administreringstillfället",
+      "source": null
+    },
+    {
+      "id": "16239366255590",
+      "term": "dosenhet",
+      "synonyms": [
+        "doseringsenhet"
+      ],
+      "status": "rekommenderad",
+      "definition": "enhet för dos",
+      "source": null
+    },
+    {
+      "id": "16239391352314",
+      "term": "styrkebeteckning",
+      "synonyms": [
+        "styrkebenämning"
+      ],
+      "status": "rekommenderad",
+      "definition": "(inom läkemedelshantering:) uppgift om styrka",
+      "source": null
+    },
+    {
+      "id": "17599243669260",
+      "term": "samtal vid allvarlig sjukdom",
+      "synonyms": [],
+      "status": "rekommenderad",
+      "definition": "samtal där hälso- och sjukvårdspersonal och en person vars tillstånd kan leda till döden inom dagar, veckor eller år, och/eller dennes närstående, diskuterar innehållet i den fortsatta vården utifrån personens hälsotillstånd, behov och önskemål",
+      "source": null
+    }
+  ]
+}

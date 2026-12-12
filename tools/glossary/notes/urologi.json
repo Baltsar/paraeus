@@ -1,0 +1,170 @@
+[
+  {
+    "id": "urologi-01",
+    "area": "urologi",
+    "text": "Kontaktorsak: Oförmåga att kasta vatten sedan i går kväll, kraftig suprapubisk smärta. Aktuellt: Känd prostatahyperplasi sedan flera år, står på Tamsulosin. Åt en tablett Difenhydramin mot klåda i går kväll. Status: Buken spänd, palpabel blåsa upp till naveln, öm över symfysen. Kateter 14 Ch sattes och avlastade 1100 ml. Prov: kreatinin 132, CRP 8, urinsticka utan nitrit. Bedömning: Akut urinretention vid benign prostatahyperplasi, utlöst av antikolinergika. Åtgärd: Kvarliggande kateter med urinpåse, Tamsulosin fortsätter och Difenhydramin sätts ut. Kontroll av kreatinin om en vecka, kateterväxling om två veckor inför prövning utan kateter. Remiss till urologmottagning för bedömning av prostataoperation.",
+    "hardWords": [
+      "suprapubisk",
+      "prostatahyperplasi",
+      "Tamsulosin",
+      "Difenhydramin",
+      "palpabel blåsa",
+      "symfysen",
+      "Kateter",
+      "urinretention",
+      "antikolinergika",
+      "urologmottagning"
+    ]
+  },
+  {
+    "id": "urologi-02",
+    "area": "urologi",
+    "text": "Kontaktorsak: Plötslig kolikartad smärta i vänster flank som strålar mot ljumsken, illamående och en episod av kräkning. Aktuellt: Ingen feber och ingen dysuri. Njursten för tre år sedan. Status: BT 148/88, puls 96, temp 37,4. Ömhet i vänster flank och positiv slagömhet över njuren. Urinsticka visar mikroskopisk hematuri, nitrit negativ. DT utan kontrast visar en sex millimeter stor sten i vänster uretär med lätt hydronefros. Kreatinin 92. Bedömning: Njursten i uretären med hydronefros men utan infektion. Åtgärd: Smärtlindring med Naproxen och Oxikodon vid behov, rikligt drickande och sil för att fånga stenen. Paracetamol som tillägg. Återbesök vid feber eller utebliven effekt, stenanalys planeras.",
+    "hardWords": [
+      "kolikartad",
+      "flank",
+      "dysuri",
+      "slagömhet",
+      "hematuri",
+      "uretär",
+      "hydronefros",
+      "Naproxen",
+      "Oxikodon",
+      "stenanalys"
+    ]
+  },
+  {
+    "id": "urologi-03",
+    "area": "urologi",
+    "text": "Kontaktorsak: Sveda vid miktion och täta trängningar sedan tre dagar. Aktuellt: Ingen feber, ingen ryggsmärta och inga flytningar. Sexuellt aktiv med fast partner. Två episoder av blåskatarr det senaste året. Status: Temp 37,2, buken mjuk och ingen ömhet över njurlogerna. Urinsticka: nitrit positiv, leukocyter positiv, blod negativ. Bedömning: Nedre urinvägsinfektion utan komplikationer. Åtgärd: Pivmecillinam 400 mg x 3 i fem dygn. Drick rikligt och töm blåsan efter samlag. Återbesök vid feber, flankvärk eller kvarstående besvär efter behandlingen. Information om att nitrit kan vara falskt negativ vid täta miktioner och att behandlingen ska fullföljas även om besvären lindras.",
+    "hardWords": [
+      "miktion",
+      "trängningar",
+      "blåskatarr",
+      "njurlogerna",
+      "nitrit",
+      "leukocyter",
+      "urinvägsinfektion",
+      "Pivmecillinam",
+      "falskt negativ"
+    ]
+  },
+  {
+    "id": "urologi-04",
+    "area": "urologi",
+    "text": "Kontaktorsak: Planerad kontroll efter prostatektomi. Aktuellt: Opererades för två år sedan med robotassisterad radikal prostatektomi. Mår bra, ingen inkontinens kvar och god erektil funktion med PDE5-hämmare. Status: Ärr efter operationen läkt, inga ömmande områden över bäckenet. PSA mindre än 0,1 och testosteron normalt. Bedömning: Radikalt opererad prostatacancer utan tecken till recidiv. Åtgärd: Fortsätter med årliga PSA-kontroller, ingen efterbehandling behövs. Patienten får kopia av provsvaret och erbjuds deltagande i rehabiliteringsprogram med bäckenbottenträning. Information om att kontakta mottagningen vid blod i urinen, bensmärta eller nya besvär från urinvägarna.",
+    "hardWords": [
+      "prostatektomi",
+      "robotassisterad",
+      "radikal",
+      "inkontinens",
+      "erektil funktion",
+      "PDE5-hämmare",
+      "PSA",
+      "recidiv",
+      "efterbehandling",
+      "bäckenbottenträning"
+    ]
+  },
+  {
+    "id": "urologi-05",
+    "area": "urologi",
+    "text": "Kontaktorsak: Feber och flankvärk sedan två dagar, allmän påverkan och minskad ork. Aktuellt: Känd diabetes typ 2, tablettbehandlad. Inga kräkningar men har druckit dåligt. Status: Temp 38,8, BT 138/82, puls 104 och andningsfrekvens 20. Öm vänster njurloge, ingen peritonit. Urinodling skickad. Prov: CRP 168, LPK 15,2, kreatinin 108 och blodsocker 14. Bedömning: Akut pyelonefrit hos patient med diabetes. Åtgärd: Cefotaxim intravenöst, vätska och febernedsättande. Inläggning för observation. Justering av antibiotika efter odlingssvar. Uppföljning av njurfunktion och blodsocker. Patienten är informerad om vikten av att fullfölja behandlingen och om att söka vid försämrat allmäntillstånd.",
+    "hardWords": [
+      "flankvärk",
+      "njurloge",
+      "Urinodling",
+      "pyelonefrit",
+      "Cefotaxim",
+      "LPK",
+      "peritonit",
+      "odlingssvar",
+      "kreatinin"
+    ]
+  },
+  {
+    "id": "urologi-06",
+    "area": "urologi",
+    "text": "Kontaktorsak: Plötslig kraftig smärta i vänster testikel sedan fyra timmar, illamående och svettning. Aktuellt: Inget trauma och ingen tidigare episod. Status: Vänster hemiscrotum svullet, högt belägen testikel med horisontellt läge, kraftig ömhet och diffus rodnad. Cremasterreflexen saknas på vänster sida och Prehn-tecknet är negativt. Bedömning: Misstänkt testikeltorsion, kirurgiskt akutfall. Åtgärd: Direkt till operation för exploration och detorsion samt fixation av båda testiklarna. Ultraljud med doppler görs inte om det fördröjer ingreppet. Information om risk för testikelnekros vid fördröjning och om att kontrollera läget postoperativt. Patienten ska höra av sig vid tilltagande svullnad eller feber.",
+    "hardWords": [
+      "hemiscrotum",
+      "testikel",
+      "Cremasterreflexen",
+      "Prehn-tecknet",
+      "testikeltorsion",
+      "detorsion",
+      "fixation",
+      "doppler",
+      "testikelnekros",
+      "exploration"
+    ]
+  },
+  {
+    "id": "urologi-07",
+    "area": "urologi",
+    "text": "Kontaktorsak: Trög urinstråle, startproblem och nattliga miktioner tre till fyra gånger. Aktuellt: Besvären har ökat det senaste året men ingen retention. IPSS 18 poäng och måttlig påverkan på livskvaliteten. Status: Buken mjuk, prostata palpabelt förstorad utan knölar och med mjuk konsistens. Urinflödesmätning visar maxflöde 8 ml per sekund och residualurin 120 ml. PSA 2,4 och kreatinin normalt. Bedömning: Symtomgivande benign prostatahyperplasi med måttligt nedsatt flöde. Åtgärd: Startar Tamsulosin 0,4 mg till natten, information om yrsel vid resning och om att blodtrycket kan sjunka. Utvärdering efter sex veckor. Vid utebliven effekt övervägs kombination med 5-alfareduktashämmare eller TURP.",
+    "hardWords": [
+      "urinstråle",
+      "miktioner",
+      "retention",
+      "IPSS",
+      "residualurin",
+      "prostatahyperplasi",
+      "Tamsulosin",
+      "5-alfareduktashämmare",
+      "TURP",
+      "Urinflödesmätning"
+    ]
+  },
+  {
+    "id": "urologi-08",
+    "area": "urologi",
+    "text": "Kontaktorsak: Blod i urinen upptäckt vid hälsokontroll, inga besvär i övrigt. Aktuellt: Röker tio cigaretter dagligen sedan trettio år. Ingen smärta, ingen feber och inga trängningar. Status: Buken mjuk, njurlogerna ömma och inga palpabla resistenser. Urinsticka visar makroskopisk hematuri, odling negativ. Cytologi i urinen utan maligna celler. DT urografi visar en kontrastladdande förändring i höger njurbäcken, cirka två centimeter. Bedömning: Misstänkt urotelial tumör i njurbäckenet, utreds vidare. Åtgärd: Remiss till urologklinik för ureteroskopi och biopsi. Rökstopp rekommenderas starkt och stödsamtal erbjuds. Information om att blod i urinen ska utredas även när det inte gör ont.",
+    "hardWords": [
+      "hälsokontroll",
+      "makroskopisk hematuri",
+      "Cytologi",
+      "maligna",
+      "DT urografi",
+      "njurbäcken",
+      "urotelial tumör",
+      "ureteroskopi",
+      "biopsi",
+      "urologklinik"
+    ]
+  },
+  {
+    "id": "urologi-09",
+    "area": "urologi",
+    "text": "Kontaktorsak: Smärta och svullnad i höger scrotum sedan tre dagar, feber och tyngdkänsla. Aktuellt: Ingen dysuri och ingen flytning. Sexuellt aktiv utan ny partner. Status: Temp 38,1, höger epididymis kraftigt ömmande och förstorad, testikeln normalt belägen och inte öm. Prehn-tecknet positivt. Urinodling visar E. coli. CRP 96 och LPK 11,8. Bedömning: Akut epididymit, sannolikt urinvägsbetingad. Åtgärd: Ciprofloxacin 500 mg två gånger dagligen i tio dagar samt Doxycyklin i tio dagar. Scrotal upphöjning och smärtlindring med Ibuprofen. Sexuell avhållsamhet under behandlingen, partnerbehandling övervägs. Återbesök vid utebliven förbättring inom 48 timmar eller om svullnaden tilltar.",
+    "hardWords": [
+      "scrotum",
+      "epididymis",
+      "Prehn-tecknet",
+      "Urinodling",
+      "epididymit",
+      "Ciprofloxacin",
+      "Doxycyklin",
+      "Scrotal upphöjning",
+      "avhållsamhet",
+      "partnerbehandling"
+    ]
+  },
+  {
+    "id": "urologi-10",
+    "area": "urologi",
+    "text": "Kontaktorsak: Ofrivilligt urinläckage vid hosta, nysning och trappgång. Aktuellt: Tre graviditeter och två vaginala förlossningar. Läcker några droppar dagligen och använder trosskydd. Ingen trängningsinkontinens och inga miktioner nattetid. Status: Buken mjuk utan palpabel resistens. Gynekologisk undersökning visar lätt framfall av främre slidväggen. Urinodling negativ. Bedömning: Ansträngningsinkontinens med lätt cystocele. Åtgärd: Bäckenbottenträning med instruktion och hemövningar tre gånger dagligen. Viktreduktion och behandling av förstoppning. Utvärdering efter tre månader, vid utebliven effekt remiss för urodynamik och eventuell slingplastik.",
+    "hardWords": [
+      "urinläckage",
+      "trosskydd",
+      "trängningsinkontinens",
+      "framfall",
+      "cystocele",
+      "Ansträngningsinkontinens",
+      "Bäckenbottenträning",
+      "urodynamik",
+      "slingplastik",
+      "miktioner"
+    ]
+  }
+]

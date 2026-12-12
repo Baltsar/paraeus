@@ -1,0 +1,10 @@
+{
+  "name": "Paraeus",
+  "short_name": "Paraeus",
+  "start_url": "./",
+  "display": "standalone",
+  "lang": "sv",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1f2a24",
+  "icons": []
+}

@@ -1,0 +1,101 @@
+<?xml version="1.0"?>
+<!DOCTYPE martif SYSTEM "http://www.i-term.dk/tbx/TBXcoreStructV02.dtd">
+<martif type="TBX-Basic" xml:lang="en-US">
+  <martifHeader>
+    <fileDesc>
+      <sourceDesc>
+        <p>Socialstyrelsens termbank 4.3.6, 2025-12-17</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p type="XCSURI">http://www.i-term.dk/tbx/tbxxcsv02.xcs</p>
+    </encodingDesc>
+  </martifHeader>
+  <text>
+    <body>
+      <termEntry>
+        <descrip type="subjectField">Vårdkontakter</descrip>
+        <note>publicerad</note>
+        <langSet xml:lang="swe" id="15517138816526">
+          <descrip type="definition">orsak till vårdkontakt som hälso- och sjukvårdspersonal anger</descrip>
+          <note>Begreppet ska inte förväxlas med sökorsak, som anges av patient, företrädare för patient eller tredje part.
+
+Termen &lt;i&gt;vårdkontaktsorsak&lt;/i&gt; ersatte &lt;i&gt;besöksorsak&lt;/i&gt; som rekommenderad term 2021.</note>
+          <transacGrp>
+            <transac type="transactionType">origination</transac>
+            <date/>
+          </transacGrp>
+          <transacGrp>
+            <transac type="transactionType">modification</transac>
+            <date/>
+          </transacGrp>
+          <transacGrp>
+            <transac type="transactionType">approval</transac>
+            <date>Senast beslutad 2021</date>
+          </transacGrp>
+          <tig>
+            <term>vårdkontaktsorsak</term>
+            <termNote type="administrativeStatus">rekommenderad</termNote>
+            <ref type="crossReference">[[sökorsak]]
+[[vårdkontakt]]</ref>
+          </tig>
+          <tig>
+            <term>besöksorsak</term>
+            <termNote type="administrativeStatus">avrådd</termNote>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <descrip type="subjectField">Hälso- och sjukvård</descrip>
+        <note>publicerad</note>
+        <langSet xml:lang="swe" id="15517138816668">
+          <descrip type="definition">vårdbegäran från hälso- och sjukvårdspersonal som utgör beställning av tjänst eller begäran om övertagande av vårdansvar för en patient</descrip>
+          <note>Observera att denna definition skiljer sig något från den definition som finns i Socialstyrelsens föreskrifter och allmänna råd (SOSFS 2004:11) om ansvar för remisser för patienter inom hälso- och sjukvården, tandvården m.m.:
+handling om patient som utgör beställning av tjänst eller begäran om övertagande av vårdansvar</note>
+          <transacGrp>
+            <transac type="transactionType">origination</transac>
+            <date/>
+          </transacGrp>
+          <transacGrp>
+            <transac type="transactionType">modification</transac>
+            <date/>
+          </transacGrp>
+          <transacGrp>
+            <transac type="transactionType">approval</transac>
+            <date>Senast beslutad 2021</date>
+          </transacGrp>
+          <tig>
+            <term>remiss</term>
+            <termNote type="administrativeStatus">rekommenderad</termNote>
+            <ref type="crossReference">[[vårdbegäran]]</ref>
+          </tig>
+        </langSet>
+      </termEntry>
+      <termEntry>
+        <descrip type="subjectField">Hälso- och sjukvård</descrip>
+        <note>utkast</note>
+        <langSet xml:lang="swe" id="15517138817054">
+          <descrip type="definition">vårdenhet med mottagningsverksamhet inom primärvård</descrip>
+          <note>Vårdcentral kan drivas i såväl offentlig som privat regi.</note>
+          <transacGrp>
+            <transac type="transactionType">origination</transac>
+            <date/>
+          </transacGrp>
+          <transacGrp>
+            <transac type="transactionType">modification</transac>
+            <date/>
+          </transacGrp>
+          <transacGrp>
+            <transac type="transactionType">approval</transac>
+            <date>Beslutad 2004</date>
+          </transacGrp>
+          <tig>
+            <term>vårdcentral</term>
+            <termNote type="administrativeStatus">rekommenderad</termNote>
+            <ref type="crossReference">[[vårdenhet]]</ref>
+          </tig>
+        </langSet>
+      </termEntry>
+</body>
+  </text>
+</martif>

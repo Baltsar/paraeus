@@ -1,0 +1,152 @@
+[
+  {
+    "id": "fysioterapi-01",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Ryggsmärta med utstrålning. Aktuellt: Fyrtiofem år, lyfte tungt för två veckor sedan. Smärta i ländryggen som strålar ut i vänster ben till foten, domningar i tårna. Hosta och nysning förvärrar. Status: Antalgi vid gång, positivt Lasègue vänster, nedsatt kraft i fotens dorsalflexion, normala reflexer. Bedömning: Misstänkt diskbråck L5–S1. Åtgärd: Råd om att hålla igång trots smärta, undvik sängläge. NSAID vid behov. Remiss till MR om kraftnedsättningen tilltar eller vid påverkan på blåsa och tarm. Återbesök om två veckor.",
+    "hardWords": [
+      "utstrålning",
+      "Antalgi",
+      "Lasègue",
+      "dorsalflexion",
+      "diskbråck",
+      "kraftnedsättningen",
+      "sängläge",
+      "blåsa och tarm"
+    ]
+  },
+  {
+    "id": "fysioterapi-02",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Rehabilitering efter knäoperation. Aktuellt: Tjugofyra år, fotbollsspelare, opererad för främre korsbandsruptur för tre veckor sedan. Går med en krycka, har svårt att sträcka ut knät helt. Svullnad kvarvarande. Status: Rörelseomfång 5–110 grader, quadricepsatrofi, ingen hydrops. Bedömning: Normal postoperativ fas, behöver öka extensionen. Åtgärd: Fortsatt sjukgymnastik med fokus på att nå full extension och aktivera vastus medialis. Cykling utan motstånd. Undvik vridningar och hopp de första månaderna. Planerad återgång till fotboll tidigast nio månader postoperativt.",
+    "hardWords": [
+      "främre korsbandsruptur",
+      "Rörelseomfång",
+      "quadricepsatrofi",
+      "hydrops",
+      "postoperativ",
+      "extensionen",
+      "vastus medialis",
+      "sjukgymnastik"
+    ]
+  },
+  {
+    "id": "fysioterapi-03",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Smärta i höger axel vid lyft. Aktuellt: Femtiotvå år, arbetar som snickare, smärta vid arbete över axelhöjd sedan fyra månader. Värk på natten när han ligger på sidan. Status: Smärta vid abduktion mellan 70 och 120 grader, positivt Neer-test, nedsatt utåtrotation, ingen kraftnedsättning i biceps. Bedömning: Subakromiellt smärtsyndrom, impingement, troligen rotatorcuffrelaterat. Åtgärd: Egen träning med gummiband för utåtrotation och skulderbladskontroll. Undvik tunga lyft över huvudet under sex veckor. Vid utebliven förbättring remiss till ortoped för ultraljud.",
+    "hardWords": [
+      "abduktion",
+      "Neer-test",
+      "utåtrotation",
+      "Subakromiellt smärtsyndrom",
+      "rotatorcuffrelaterat",
+      "skulderbladskontroll",
+      "ortoped",
+      "impingement"
+    ]
+  },
+  {
+    "id": "fysioterapi-04",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Nacksmärta och huvudvärk. Aktuellt: Trettioåtta år, kontorsarbete framför skärm åtta timmar per dag. Stelhet i nacken, huvudvärk från bakhuvudet och framåt, värst på eftermiddagen. Inga domningar i armarna, ingen yrsel. Status: Ömhet i övre trapezius och suboccipitalt, nedsatt rotation åt båda håll, normal kraft i armarna. Bedömning: Cervikogen huvudvärk med myalgi. Åtgärd: Ergonomisk genomgång av arbetsplatsen, pausgymnastik varje timme. Träning av djup nackflexion. Paracetamol vid behov. Uppföljning om fyra veckor.",
+    "hardWords": [
+      "trapezius",
+      "suboccipitalt",
+      "Cervikogen huvudvärk",
+      "myalgi",
+      "Ergonomisk",
+      "pausgymnastik",
+      "nackflexion",
+      "rotation"
+    ]
+  },
+  {
+    "id": "fysioterapi-05",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Vrickning av fotleden. Aktuellt: Nitton år, spelade innebandy och trampade snett för fyra dagar sedan. Svullnad och blåmärke på utsidan av fotleden, svårt att stödja fullt. Status: Svullnad över laterala malleolen, ömhet vid främre talofibulära ligamentet, ingen ömhet över benen i underbenet, kan gå fyra steg. Bedömning: Distorsion grad II, fraktur osannolik enligt Ottawa-reglerna. Åtgärd: Kompression och tidig rörelseträning, balansövning på ett ben. Kryckor vid behov i några dagar. Information om att svullnaden kan hålla i sig veckor. Återbesök vid kvarstående instabilitet.",
+    "hardWords": [
+      "laterala malleolen",
+      "talofibulära ligamentet",
+      "Distorsion grad II",
+      "fraktur",
+      "Ottawa-reglerna",
+      "balansövning",
+      "instabilitet",
+      "Kompression"
+    ]
+  },
+  {
+    "id": "fysioterapi-06",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Smärta i höger höft. Aktuellt: Sextioåtta år, värk vid gång och när hon reser sig från stol, tilltagande sedan ett år. Kan gå ungefär 300 meter innan det tar stopp. Status: Inskränkt inåtrotation i höften, smärta vid extension, normal kraft i benen, ingen ömhet över trochanter. Röntgen visar minskat ledspalt och osteofyter i höger höftled. Bedömning: Höftartros, måttlig. Åtgärd: Fortsatt träning med fokus på sätesmuskulatur och gångförmåga, paracetamol dagligen vid behov. Käpp i motsatt hand. Remiss till ortoped för bedömning av protes.",
+    "hardWords": [
+      "inåtrotation",
+      "trochanter",
+      "ledspalt",
+      "osteofyter",
+      "Höftartros",
+      "sätesmuskulatur",
+      "protes",
+      "extension"
+    ]
+  },
+  {
+    "id": "fysioterapi-07",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Smärta på utsidan av armbågen. Aktuellt: Fyrtioåtta år, målare, smärta vid grepp och vid lyft med handflatan nedåt sedan tre månader. Värk även i vila på kvällen. Status: Ömhet över laterala epicondylen, smärta vid resisted handledsextension, ingen svullnad, normal kraft i handen. Bedömning: Lateral epikondylit. Åtgärd: Belastningsanpassning, undvik tunga grepp och skruvdragning under sex veckor. Progressiv träning med handledsstöd. Information om att läkningen tar månader och att injektion inte ger bättre resultat än träning.",
+    "hardWords": [
+      "laterala epicondylen",
+      "handledsextension",
+      "Lateral epikondylit",
+      "Belastningsanpassning",
+      "Progressiv träning",
+      "handledsstöd",
+      "injektion",
+      "resisted handledsextension"
+    ]
+  },
+  {
+    "id": "fysioterapi-08",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Gångträning efter stroke. Aktuellt: Sjuttio år, insjuknade för sex veckor sedan med vänstersidig svaghet. Går nu med rollator inomhus, behöver stöd utomhus. Svårt att lyfta vänster fot, risk att snubbla. Status: Nedsatt kraft i vänster ben, spasticitet i vaden, nedsatt balans i stående, kan resa sig själv. Ingen neglect, inga tecken på apraxi. Bedömning: Hemipares vänster med gångsvårigheter. Åtgärd: Fortsatt gångträning med fokus på fotlyft och balans, hjälpmedelsbedömning för utomhusbruk. Undersöker behov av fotortos. Träning två gånger per vecka i fyra veckor, sedan utvärdering.",
+    "hardWords": [
+      "spasticitet",
+      "Hemipares",
+      "gångsvårigheter",
+      "fotlyft",
+      "hjälpmedelsbedömning",
+      "fotortos",
+      "neglect",
+      "apraxi"
+    ]
+  },
+  {
+    "id": "fysioterapi-09",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Hälspänning på morgonen. Aktuellt: Fyrtiotvå år, springer tre gånger i veckan. Smärta under hälen de första stegen på morgonen, avtar efter en stund men kommer tillbaka efter löpning. Status: Ömhet vid tuberositas calcanei och vid sträckning av fascian, normal fotvalv, inga domningar. Bedömning: Plantar fasciit. Åtgärd: Stretching av vadmuskeln och fascian, inlägg med hälkudde, successivt minska löpmängden. Undvik barfota på hårt golv. Information om att besvären ofta tar månader att läka. Återbesök om sex veckor.",
+    "hardWords": [
+      "tuberositas calcanei",
+      "fascian",
+      "fotvalv",
+      "Plantar fasciit",
+      "vadmuskeln",
+      "inlägg",
+      "hälkudde",
+      "barfota"
+    ]
+  },
+  {
+    "id": "fysioterapi-10",
+    "area": "fysioterapi",
+    "text": "Kontaktorsak: Läckage av urin vid ansträngning. Aktuellt: Trettiofyra år, födde sitt andra barn för fem månader sedan. Läcker urin vid hopp och hosta, använder trosskydd dagligen. Känner ingen tyngdkänsla i underlivet. Status: Svag viljemässig kontraktion av bäckenbotten, ingen framfall, normal sensibilitet. Bedömning: Stressinkontinens efter graviditet. Åtgärd: Instruktion i knipövningar, tre set per dag, samt undvik att kissa i förebyggande syfte. Remiss till gynekologisk fysioterapi vid utebliven effekt. Uppföljning om åtta veckor med kontraktionsbedömning.",
+    "hardWords": [
+      "trosskydd",
+      "bäckenbotten",
+      "framfall",
+      "sensibilitet",
+      "Stressinkontinens",
+      "knipövningar",
+      "gynekologisk fysioterapi",
+      "kontraktionsbedömning"
+    ]
+  }
+]

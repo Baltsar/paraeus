@@ -1,0 +1,174 @@
+[
+  {
+    "id": "ortopedi-01",
+    "area": "ortopedi",
+    "text": "Fall i hemmet, kan inte stödja på höger ben, benet utåtrotterat och förkortat. Status: Smärtpåverkad, BT 148/82, puls 92, Hb 108. Ingen sensibilitetsnedsättning i foten och inga cirkulationsstörningar. Röntgen visar dislocerad femurhalsfraktur, Garden III. Bedömning: Höftfraktur som kräver operation. Åtgärd: Inläggning, fastande från midnatt, smärtlindring med morfin, trycksårsförebyggande madrass och kompressionsstrumpor. Blodgruppering och bastest, trombosprofylax med Fragmin. Operation med halvprotes planeras nästa dag. Mobilisering med rullator dag ett postoperativt enligt ERAS-programmet. Anhörig informerad.",
+    "hardWords": [
+      "utåtrotterat",
+      "dislocerad",
+      "femurhalsfraktur",
+      "Garden III",
+      "trycksårsförebyggande",
+      "kompressionsstrumpor",
+      "trombosprofylax",
+      "Fragmin",
+      "halvprotes",
+      "postoperativt",
+      "ERAS-programmet"
+    ]
+  },
+  {
+    "id": "ortopedi-02",
+    "area": "ortopedi",
+    "text": "Fem dagar efter artroskopi med partiell meniskresektion medialt i höger knä. Status: Såren läker utan tecken till infektion, lindrig svullnad kring knät, rörelseomfång 0-110 grader och god quadricepsaktivering. Inga tecken till blödning i leden. Bedömning: Postoperativt förlopp utan komplikation. Åtgärd: Fortsatt fysioterapi med fokus på knäextension och benträning. Belastning efter smärta, kryckor ytterligare två veckor. Ingen simning förrän såren är helt läkta. Återbesök hos ortoped om sex veckor, eller tidigare vid rodnad, sårsekretion eller tilltagande smärta.",
+    "hardWords": [
+      "artroskopi",
+      "meniskresektion",
+      "rörelseomfång",
+      "quadricepsaktivering",
+      "Postoperativt",
+      "knäextension",
+      "benträning",
+      "kryckor",
+      "sårsekretion",
+      "ortoped"
+    ]
+  },
+  {
+    "id": "ortopedi-03",
+    "area": "ortopedi",
+    "text": "Återbesök efter distal radiusfraktur, behandlad med gips i fem veckor, gipset avlägsnat i dag. Status: Svullnad kvarstår, stelhet i handleden, ingen känselnedsättning och god kapillär återfyllnad. Röntgen visar läkning i förväntad takt och ingen sekundär dislokation. Bedömning: Läkt fraktur med kvarstående funktionsnedsättning. Åtgärd: Handterapi med rörelseövningar, handledsstöd vid belastning och undvikande av tunga lyft i fyra veckor. Information om att stelheten kan ta månader att gå över. Kontroll endast vid tilltagande smärta eller nytillkommen domning i fingrarna.",
+    "hardWords": [
+      "radiusfraktur",
+      "gipset",
+      "känselnedsättning",
+      "kapillär återfyllnad",
+      "sekundär dislokation",
+      "funktionsnedsättning",
+      "Handterapi",
+      "handledsstöd",
+      "stelheten",
+      "domning"
+    ]
+  },
+  {
+    "id": "ortopedi-04",
+    "area": "ortopedi",
+    "text": "Ryggmottagning. Sex veckor med ischiassmärta vänster, utstrålning till foten och kraftnedsättning vid dorsalflexion av stortån. Achillesreflexen svag. MR visar diskbråck i nivå L4-L5 med påverkan på nervrot L5. Ingen blås- eller tarmpåverkan. Bedömning: Diskbråck med kvarstående bortfall trots konservativ behandling. Åtgärd: Planeras för mikrodiskektomi. Information om risker, bland annat sårinfektion, blödning och kvarstående domning. Preoperativ bedömning med blodprov och EKG. Rökstopp två veckor före ingreppet. Sjukgymnastik efter operation och lyftförbud i sex veckor.",
+    "hardWords": [
+      "ischiassmärta",
+      "utstrålning",
+      "dorsalflexion",
+      "Achillesreflexen",
+      "diskbråck",
+      "nervrot",
+      "bortfall",
+      "konservativ behandling",
+      "mikrodiskektomi",
+      "Preoperativ",
+      "Sjukgymnastik",
+      "lyftförbud"
+    ]
+  },
+  {
+    "id": "ortopedi-05",
+    "area": "ortopedi",
+    "text": "Skada vid badminton, hörde en smäll i vaden och kan inte stå på tå. Status: Palpabel grop i senan cirka fyra centimeter ovanför hälen, positivt Thompson-test och nedsatt plantarflexion. Röntgen utan fraktur. Bedömning: Total akillesseneruptur. Åtgärd: Operation med senan suturerad, gips i spetsfotställning och därefter successiv nedtrappning i vinkel. Trombosprofylax i fyra veckor. Ingen belastning de första två veckorna, sedan gradvis i ortos. Fysioterapi med tidig rörlighet men ingen aktiv plantarflexion mot motstånd de första sex veckorna. Information om risken för reruptur.",
+    "hardWords": [
+      "Palpabel",
+      "Thompson-test",
+      "plantarflexion",
+      "akillesseneruptur",
+      "spetsfotställning",
+      "nedtrappning",
+      "Trombosprofylax",
+      "ortos",
+      "reruptur"
+    ]
+  },
+  {
+    "id": "ortopedi-06",
+    "area": "ortopedi",
+    "text": "Inkommen efter fall på cykel. Vänster arm hålls fixerad i lätt abduktion och utåtrotation, uttalad smärta. Status: Konturförlust över laterala axeln, nedsatt känsel över deltoideus lateralt, normal puls i radialis. Röntgen visar främre axelluxation utan fraktur. Åtgärd: Reposition under sedering med Propofol, lyckad, och kontrollröntgen visar normal ledställning. Armen i mitella två veckor med tidig rörlighet men utan utåtrotation de första veckorna för att undvika recidiv. Information om hög recidivrisk, särskilt hos unga. Uppföljning på ortopedmottagning om två veckor.",
+    "hardWords": [
+      "abduktion",
+      "utåtrotation",
+      "Konturförlust",
+      "deltoideus",
+      "radialis",
+      "axelluxation",
+      "sedering",
+      "Propofol",
+      "mitella",
+      "recidivrisk",
+      "ledställning"
+    ]
+  },
+  {
+    "id": "ortopedi-07",
+    "area": "ortopedi",
+    "text": "Remissbedömning hallux valgus. Besvär med skavsår över stortåns led, svårt att hitta skor och smärta vid gång. Status: Valgusvinkel cirka 35 grader, andretån överlappar, ingen rodnad och god cirkulation. Inga sår eller sårskorpor. Röntgen visar ökad intermetatarsalvinkel och artros i första metatarsofalangealleden. Bedömning: Symptomgivande hallux valgus med artros. Åtgärd: Operationsplanering med osteotomi av första metatarsalbenet och mjukdelsrelease. Information om sex veckors gips och belastning på häl. Uppföljning med röntgen efter sex veckor och därefter successiv återgång till skor.",
+    "hardWords": [
+      "hallux valgus",
+      "skavsår",
+      "Valgusvinkel",
+      "intermetatarsalvinkel",
+      "artros",
+      "metatarsofalangealleden",
+      "osteotomi",
+      "mjukdelsrelease",
+      "återgång"
+    ]
+  },
+  {
+    "id": "ortopedi-08",
+    "area": "ortopedi",
+    "text": "Tibisfraktur efter spark mot benet. Status: Uttalad svullnad, hårt spänd muskulatur i underbenet, smärta som inte lindras av morfin, smärta vid passiv sträckning av tårna och domning mellan tårna. Pulsar känns svagt, kapillär återfyllnad förlängd. Röntgen visar en tvärgående tibiafraktur. Bedömning: Misstanke om kompartmentsyndrom, ett akut kirurgiskt tillstånd. Åtgärd: Omedelbar kontakt med ortopedjour, tryckmätning i främre loge, fasciotomi utförd akut och såret lämnas öppet. Övervakning på observationsavdelning med upprepade kontroller av tryck och känsel. Smärtlindring med epiduralkateter.",
+    "hardWords": [
+      "Tibisfraktur",
+      "passiv sträckning",
+      "tibiafraktur",
+      "kompartmentsyndrom",
+      "ortopedjour",
+      "tryckmätning",
+      "loge",
+      "fasciotomi",
+      "observationsavdelning",
+      "epiduralkateter"
+    ]
+  },
+  {
+    "id": "ortopedi-09",
+    "area": "ortopedi",
+    "text": "Ryggsmärta sedan lyft, debuterade akut och gör det svårt att resa sig. Känd osteoporos, behandlas med Alendronat och kalcium. Status: Ömhet över ländryggen, ingen neurologisk påverkan och inga bortfall. Röntgen visar kompressionsfraktur i Th12 med cirka 30 procents höjdminskning och utan bakre kantpåverkan. Bedömning: Osteoporotisk kotkompression, stabil. Åtgärd: Smärtlindring, rörelseträning med sjukgymnast, ryggortos vid behov och undvikande av tunga lyft. Fortsatt bisfosfonat och kontroll av D-vitamin. Ny röntgen endast vid ökad smärta eller nya neurologiska symtom. Information om att frakturen läker långsamt.",
+    "hardWords": [
+      "osteoporos",
+      "Alendronat",
+      "kompressionsfraktur",
+      "höjdminskning",
+      "kantpåverkan",
+      "kotkompression",
+      "ryggortos",
+      "bisfosfonat",
+      "D-vitamin",
+      "neurologiska symtom"
+    ]
+  },
+  {
+    "id": "ortopedi-10",
+    "area": "ortopedi",
+    "text": "Tre veckor efter knäprotesoperation. Feber 38,4, ökad smärta i knät, rodnad kring operationsärret och sekretion från en fistel. Såret har varit torrt fram till i går. Status: Varmt och svullet knä, rörelse 0-70 grader, god perifer cirkulation. CRP 96, LPK 12, SR 68. Ledpunktion visar grumlig vätska, odling skickad. Bedömning: Misstänkt protesinfektion. Åtgärd: Inläggning, provtagning med blododlingar, intravenös antibiotika efter odlingssvar och övervägande av revision med spolning och utbyte av rörlig del. Patienten informerad om att protesen kan behöva avlägsnas. Ortopedjour kontaktad.",
+    "hardWords": [
+      "knäprotesoperation",
+      "sekretion",
+      "fistel",
+      "Ledpunktion",
+      "grumlig vätska",
+      "protesinfektion",
+      "blododlingar",
+      "revision",
+      "spolning",
+      "Ortopedjour"
+    ]
+  }
+]

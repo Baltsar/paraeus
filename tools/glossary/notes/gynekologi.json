@@ -1,0 +1,156 @@
+[
+  {
+    "id": "gynekologi-01",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Förstagångsbesök i graviditeten. Aktuellt: Gravid i vecka 10 enligt senaste menstruation, planerad graviditet, mår illa på morgonen men behåller mat. Inga blödningar eller smärtor. Status: Allmäntillstånd gott, BMI 24. Livmoder motsvarande graviditetslängd, inga patologiska fynd vid gynekologisk undersökning. Bedömning: Normal tidig graviditet. Åtgärd: Blodprov för blodgrupp, Hb, ferritin och antikroppar tas. Remiss för rutinultraljud i vecka 18–20. Information om folsyra, mat och levnadsvanor. Kallelse till barnmorska för fortsatta kontroller.",
+    "hardWords": [
+      "Förstagångsbesök",
+      "graviditetslängd",
+      "patologiska fynd",
+      "ferritin",
+      "antikroppar",
+      "rutinultraljud",
+      "folsyra",
+      "barnmorska",
+      "Allmäntillstånd"
+    ]
+  },
+  {
+    "id": "gynekologi-02",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Önskemål om preventivmedel. Aktuellt: Tjugotreårig kvinna, ingen graviditet, inga tidigare operationer. Vill ha något som inte behöver tas dagligen, har svårt att komma ihåg tabletter. Migrän utan aura, inga blodproppar i släkten. Status: Normalt gynekologiskt status, ingen flytning eller sår. Bedömning: Lämplig kandidat för p-stav. Åtgärd: Information om blödningsrubbning som vanlig biverkan. P-stav sätts i vänster överarm efter samtycke, prevention i tre år. Kontroll om tre månader eller tidigare vid besvär. Råd om kondom som komplement vid skydd mot sexuellt överförbara infektioner.",
+    "hardWords": [
+      "preventivmedel",
+      "Migrän utan aura",
+      "gynekologiskt status",
+      "p-stav",
+      "blödningsrubbning",
+      "biverkan",
+      "samtycke",
+      "sexuellt överförbara infektioner"
+    ]
+  },
+  {
+    "id": "gynekologi-03",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Värmevallningar och sömnproblem. Aktuellt: Femtioåtta år, senaste menstruation för två år sedan. Fyra till fem vallningar per dygn, svettningar på natten, irriterad och trött på dagarna. Ingen blödning efter senaste mensen. Status: Torra slemhinnor, ingen atrofi som ger besvär, brösten utan knöl. Bedömning: Klimakteriebesvär som påverkar livskvaliteten. Åtgärd: Erbjuds lokal östrogenbehandling och diskuterar systemisk behandling med östradiol och gestagen. Kontroll av blodtryck och vikt. Information om ökad risk för blodpropp och bröstcancer, samt om att besvären oftast avtar inom några år.",
+    "hardWords": [
+      "Värmevallningar",
+      "atrofi",
+      "Klimakteriebesvär",
+      "livskvaliteten",
+      "östrogenbehandling",
+      "systemisk behandling",
+      "östradiol",
+      "gestagen",
+      "blodpropp"
+    ]
+  },
+  {
+    "id": "gynekologi-04",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Oregelbundna menstruationer. Aktuellt: Tjugonio år, mensen kommer ibland med tre månaders mellanrum. Har gått upp sju kilo det senaste året, svårt att bli av med acne. Ingen graviditet önskad just nu. Status: BMI 31, ökad behåring på överläppen och nedre delen av buken. Bedömning: Misstanke om polycystiskt ovariesyndrom. Åtgärd: Prov för testosteron, SHBG, TSH och HbA1c tas. Gynekologiskt ultraljud beställs. Information om viktnedgångens betydelse för ägglossning och om att metformin kan bli aktuellt. Återbesök med provsvar.",
+    "hardWords": [
+      "behåring",
+      "polycystiskt ovariesyndrom",
+      "testosteron",
+      "SHBG",
+      "HbA1c",
+      "ägglossning",
+      "metformin",
+      "viktnedgångens"
+    ]
+  },
+  {
+    "id": "gynekologi-05",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Kraftiga menssmärtor. Aktuellt: Trettiotvå år, smärta som börjar dagen innan mensen och håller i sig fyra dagar, hjälper inte med ibuprofen. Smärta även vid samlag och vid tarmtömning under mensen. Ingen graviditet. Status: Ömhet i lilla bäckenet vid undersökning, inga knölar. Bedömning: Misstänkt endometrios. Åtgärd: Påbörja p-piller kontinuerligt för att minska blödning och smärta. Remiss till gynekolog för transvaginalt ultraljud och eventuell laparoskopi. Vid konstaterade endometriom övervägs operation. Information om att diagnosen ofta fördröjs och att fertiliteten kan påverkas.",
+    "hardWords": [
+      "bäckenet",
+      "tarmtömning",
+      "endometrios",
+      "transvaginalt ultraljud",
+      "laparoskopi",
+      "endometriom",
+      "fertiliteten",
+      "fördröjs"
+    ]
+  },
+  {
+    "id": "gynekologi-06",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Provsvar från gynekologisk cellprovtagning. Aktuellt: Cellprov visar låggradiga cellförändringar, HPV positiv för högrisktyper. Inga besvär, ingen blödning mellan mensen. Status: Portio utan synliga förändringar, ingen kontaktblödning. Bedömning: Låggradig intraepitelial lesion, HPV-positiv. Åtgärd: Nytt cellprov om tolv månader enligt programmet. Om förändringen kvarstår blir det kolposkopi. Information om att de flesta låggradiga förändringar läker ut av sig själva och att rökstopp förbättrar chansen. Patienten är orolig och får tid för samtal.",
+    "hardWords": [
+      "cellprovtagning",
+      "låggradiga cellförändringar",
+      "HPV",
+      "högrisktyper",
+      "Portio",
+      "kontaktblödning",
+      "intraepitelial lesion",
+      "kolposkopi",
+      "rökstopp"
+    ]
+  },
+  {
+    "id": "gynekologi-07",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Klåda och flytning. Aktuellt: Sedan en vecka klåda i underlivet, vit, grynig flytning, sveda vid vattenkastning. Har haft samma besvär två gånger tidigare och behandlats med receptfri kräm. Ingen feber, inga buksmärtor. Status: Rodnad och svullnad i vulva, vit beläggning i vagina, pH under 4,5. Bedömning: Vulvovaginal candidiasis. Åtgärd: Flukonazol 150 mg som engångsdos, alternativt klotrimazolkräm i sju dagar. Råd om att undvika tvål och stringtrosor, samt om att sockerrik kost inte har säker koppling. Ny kontakt vid recidiv, då odling övervägs.",
+    "hardWords": [
+      "grynig flytning",
+      "vattenkastning",
+      "Vulvovaginal candidiasis",
+      "Flukonazol",
+      "klotrimazolkräm",
+      "stringtrosor",
+      "recidiv",
+      "odling"
+    ]
+  },
+  {
+    "id": "gynekologi-08",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Rikliga menstruationer. Aktuellt: Fyrtiofyra år, mensen varar åtta till nio dagar med stora koagel och behov av dubbla skydd. Trötthet och yrsel vid resning. Ingen mellanblödning. Status: Bleka slemhinnor, livmodern något förstorad, inga palpabla resistenser. Bedömning: Menorragi med misstänkt järnbristanemi. Åtgärd: Hb och ferritin tas, järntabletter sätts in. Remiss för transvaginalt ultraljud för att bedöma myom och endometriepolyp. Samtidigt diskuteras hormonspiral som behandling. Återbesök efter provsvar och genomfört ultraljud, då behandlingsval diskuteras.",
+    "hardWords": [
+      "koagel",
+      "mellanblödning",
+      "palpabla resistenser",
+      "Menorragi",
+      "järnbristanemi",
+      "ferritin",
+      "myom",
+      "endometriepolyp",
+      "hormonspiral"
+    ]
+  },
+  {
+    "id": "gynekologi-09",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Insättning av spiral. Aktuellt: Trettiofem år, två barn, vill ha långverkande prevention. Inga besvär mellan mensen, ingen tidigare spiral. Status: Livmoder av normal storlek, portio utan förändringar, ingen flytning. Bedömning: Lämplig för kopparspiral. Åtgärd: Insättning utförd utan komplikation, trådarna klippta till tre centimeter. Information om att blödning och mensvärk kan öka första månaderna och att spiralen skyddar i fem år. Ny kontroll efter sex veckor. Råd om att söka vid feber, illaluktande flytning eller om trådarna inte känns. Graviditetstest vid utebliven mens.",
+    "hardWords": [
+      "långverkande prevention",
+      "portio",
+      "kopparspiral",
+      "komplikation",
+      "illaluktande flytning",
+      "Graviditetstest",
+      "utebliven mens",
+      "mensvärk"
+    ]
+  },
+  {
+    "id": "gynekologi-10",
+    "area": "gynekologi",
+    "text": "Kontaktorsak: Mensvärk som påverkar skolan. Aktuellt: Sjutton år, mens sedan fjorton års ålder. De två första dagarna kraftig molvärk som strålar mot ryggen, kräkningar första dagen, stannar hemma från skolan nästan varje månad. Ingen sexuell debut. Status: Normal gynekologisk undersökning via rektum, ingen ömhet. Bedömning: Primär dysmenorré. Åtgärd: Naproxen 500 mg vid behov, tas i god tid före väntad mens och därefter regelbundet i två dygn. Diskuterar kombinerade p-piller som andrahandsval. Information om att besvären ofta lindras med åldern. Ny kontakt vid utebliven effekt.",
+    "hardWords": [
+      "molvärk",
+      "kräkningar",
+      "sexuell debut",
+      "rektum",
+      "Primär dysmenorré",
+      "Naproxen",
+      "kombinerade p-piller",
+      "andrahandsval"
+    ]
+  }
+]

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "medicin-epikris-01",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Hjärtsvikt med lungödem. Vårdtid: fem dagar på medicinavdelning. Aktuellt: Inkom med andfåddhet och viktuppgång på fyra kilo. Behandlad med intravenös furosemid, svarade snabbt med ökad diures. Ekokardiografi visar vänsterkammarfunktion 30 procent. Åtgärd: Furosemid 40 mg morgon, spironolakton 25 mg, betablockerare trappas upp successivt. Vätskerestriktion och daglig viktkontroll. Uppföljning på hjärtsviktsmottagning om tio dagar, ny kontakt vid viktökning över två kilo på tre dagar. Blodprov för kalium och kreatinin om en vecka.",
+    "hardWords": [
+      "lungödem",
+      "medicinavdelning",
+      "intravenös furosemid",
+      "diures",
+      "Ekokardiografi",
+      "vänsterkammarfunktion",
+      "spironolakton",
+      "Vätskerestriktion",
+      "viktkontroll",
+      "hjärtsviktsmottagning"
+    ]
+  },
+  {
+    "id": "medicin-epikris-02",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Samhällsförvärvad pneumoni. Vårdtid: fyra dagar. Aktuellt: Feber, hosta och andfåddhet, CRP 180 vid inkomst, lungröntgen visade infiltrat i vänster underlob. Behandlad med bensylpenicillin intravenöst i två dygn, därefter fenoximetylpenicillin tablett. Afebril sedan andra dygnet. Åtgärd: Fortsatt fenoximetylpenicillin i totalt sju dagar. Ny lungröntgen endast vid kvarstående symtom efter sex veckor. Återbesök på vårdcentral om två veckor. Information om att söka vid feber över 38,5 eller tilltagande andnöd. Kommentar: Klinisk förbättring, inga tecken på komplikation.",
+    "hardWords": [
+      "Samhällsförvärvad pneumoni",
+      "infiltrat",
+      "underlob",
+      "bensylpenicillin",
+      "fenoximetylpenicillin",
+      "Afebril",
+      "lungröntgen",
+      "andnöd"
+    ]
+  },
+  {
+    "id": "medicin-epikris-03",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Ischemisk stroke. Vårdtid: nio dagar på strokeenhet. Aktuellt: Plötslig vänstersidig svaghet och talsvårigheter, DT visade infarkt i höger hjärnhalva. Trombolys gavs inom tidsfönstret. Nu förbättrad kraft i vänster arm, talar långsamt men förståeligt. Åtgärd: Sekundärprevention med acetylsalicylsyra 75 mg, atorvastatin 40 mg och blodtrycksbehandling. Röntgen av halskärl planeras. Remiss till arbetsterapi och logoped. Körförbud i sex månader. Uppföljning på strokeenheten om sex veckor. Kommentar: Ingen blödningstransformation på kontroll-DT, fortsatt rehabilitering enligt plan.",
+    "hardWords": [
+      "Ischemisk stroke",
+      "strokeenhet",
+      "DT",
+      "infarkt",
+      "hjärnhalva",
+      "Trombolys",
+      "Sekundärprevention",
+      "acetylsalicylsyra",
+      "atorvastatin",
+      "halskärl",
+      "logoped"
+    ]
+  },
+  {
+    "id": "medicin-epikris-04",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Höftfraktur, opererad med höftprotes. Vårdtid: elva dagar. Aktuellt: Föll i hemmet, röntgen visade dislocerad femurnackfraktur. Operation dagen efter inkomsten utan komplikation. Går nu med rollator och kan stödja fullt. Åtgärd: Fortsatt sjukgymnastik enligt schema, utskrivning till hemmet med hemtjänst morgon och kväll. Läkemedel mot benskörhet påbörjas, kalcium och D-vitamin. Blodproppsförebyggande behandling i totalt 28 dagar. Ny röntgenkontroll om sex veckor på ortopedmottagning. Kommentar: Inga tecken på infektion, operationssåret läker normalt.",
+    "hardWords": [
+      "Höftfraktur",
+      "höftprotes",
+      "dislocerad femurnackfraktur",
+      "benskörhet",
+      "Blodproppsförebyggande",
+      "röntgenkontroll",
+      "ortopedmottagning",
+      "sjukgymnastik"
+    ]
+  },
+  {
+    "id": "medicin-epikris-05",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Diabetisk ketoacidos. Vårdtid: tre dagar på medicinavdelning. Aktuellt: Inkom med kräkningar, törst och snabb andning, glukos 28 mmol/L, pH 7,12, ketoner i urinen. Behandlad med vätska och insulininfusion enligt schema, acidosen korrigerades inom tolv timmar. Nu stabila blodsocker med basal insulin. Åtgärd: Basal-bolus insulin, fyra doser dagligen. Information om egenkontroll och om tecken på ketoacidos. Diabetessjuksköterska kontaktar inom två dagar. Nytt HbA1c om tre månader. Uppföljning på diabetesmottagning om två veckor.",
+    "hardWords": [
+      "ketoacidos",
+      "glukos",
+      "ketoner",
+      "insulininfusion",
+      "acidosen",
+      "Basal-bolus insulin",
+      "egenkontroll",
+      "HbA1c",
+      "diabetesmottagning"
+    ]
+  },
+  {
+    "id": "medicin-epikris-06",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Erysipelas i vänster underben. Vårdtid: tre dagar. Aktuellt: Rodnat, varmt och ömmande underben med feber 39,2. CRP 145, LPK 14. Behandlad med intravenöst kloxacillin, snabb förbättring av rodnaden. Åtgärd: Fortsatt kloxacillin tablett i totalt tio dagar, högläge och stödstrumpa. Genomgång av hudens barriär, eksem mellan tårna behandlas för att förebygga recidiv. Ny kontakt vid feber eller tilltagande rodnad. Uppföljning på vårdcentral om en vecka. Kommentar: Afebril, rodnaden avtog inom två dygn, inga blåsor eller nekros.",
+    "hardWords": [
+      "Erysipelas",
+      "kloxacillin",
+      "LPK",
+      "högläge",
+      "stödstrumpa",
+      "recidiv",
+      "Afebril",
+      "nekros"
+    ]
+  },
+  {
+    "id": "medicin-epikris-07",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Försämring av KOL. Vårdtid: fem dagar. Aktuellt: Tilltagande andfåddhet och grön sputum, syrgasbehov 2 liter. Behandlad med inhalationssteroid, bronkdilaterare och prednisolon i fem dagar, samt antibiotika. Blodgas visade förhöjt CO2. Åtgärd: Fortsatt underhållsbehandling med långverkande bronkdilaterare, rökstopp är viktigast. Remiss till lungsjukgymnastik. Syrgas endast enligt ordination. Uppföljning på lungmottagning om fyra veckor, vaccination mot influensa rekommenderas. Kommentar: Andningsfrekvensen normaliserad, syrgasbehovet minskade till under 1 liter i vila. Patienten klarar trappor med hjälp.",
+    "hardWords": [
+      "KOL",
+      "sputum",
+      "syrgasbehov",
+      "inhalationssteroid",
+      "bronkdilaterare",
+      "prednisolon",
+      "Blodgas",
+      "CO2",
+      "lungsjukgymnastik",
+      "lungmottagning"
+    ]
+  },
+  {
+    "id": "medicin-epikris-08",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Övre gastrointestinal blödning. Vårdtid: sex dagar. Aktuellt: Inkom med svart avföring och yrsel, Hb 74 vid inkomst. Gastroskopi visade blödande ulcus i tolvfingertarmen, behandlad med adrenalininjektion och klipp. Fick tre enheter erytrocyter. Hb stabilt på 102 vid utskrivning. Åtgärd: Fortsatt PPI i högdos, utsättning av NSAID. Prov för Helicobacter pylori skickas. Ny gastroskopi om åtta veckor för kontroll av läkning. Ny kontakt vid svart avföring eller yrsel. Kommentar: Ingen pågående blödning vid kontroll, patienten äter och dricker.",
+    "hardWords": [
+      "gastrointestinal blödning",
+      "avföring",
+      "ulcus",
+      "tolvfingertarmen",
+      "adrenalininjektion",
+      "erytrocyter",
+      "PPI",
+      "Helicobacter pylori",
+      "läkning"
+    ]
+  },
+  {
+    "id": "medicin-epikris-09",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Förmaksflimmer med snabb frekvens. Vårdtid: två dagar. Aktuellt: Inkom med hjärtklappning och andfåddhet, EKG visade förmaksflimmer med frekvens 140. Konverterade spontant till sinusrytm under dygnet. Ekokardiografi utan strukturell sjukdom. Åtgärd: Betablockerare som frekvenskontroll, blodförtunnande behandling med apixaban övervägs efter riskbedömning. Ny EKG om fyra veckor. Information om att söka vid återkomst av hjärtklappning eller bröstsmärta. Uppföljning på kardiologmottagning. Kommentar: Patienten observerad på hjärtövervakning, inga recidiv under vårdtiden. Frekvensen låg mellan 60 och 80 i vila.",
+    "hardWords": [
+      "Förmaksflimmer",
+      "frekvens",
+      "sinusrytm",
+      "Ekokardiografi",
+      "frekvenskontroll",
+      "blodförtunnande",
+      "apixaban",
+      "riskbedömning",
+      "kardiologmottagning"
+    ]
+  },
+  {
+    "id": "medicin-epikris-10",
+    "area": "medicin-epikris",
+    "text": "Utskrivningsorsak: Pyelonefrit med sepsis. Vårdtid: fem dagar. Aktuellt: Inkom med feber, flankömhet och förvirring. Blododling visade E. coli, urinodling samma. CRP 230, kreatinin steg till 160 men normaliserades. Behandlad med intravenös cefotaxim i tre dagar, därefter tablettbehandling. Åtgärd: Cefadroxil i totalt tio dagar. Kontroll av kreatinin om en vecka. Ny odling endast vid recidiv. Information om att söka akut vid feber, frysningar eller tilltagande flankömhet. Återbesök på vårdcentral efter avslutad kur.",
+    "hardWords": [
+      "Pyelonefrit",
+      "sepsis",
+      "flankömhet",
+      "Blododling",
+      "urinodling",
+      "kreatinin",
+      "cefotaxim",
+      "Cefadroxil",
+      "frysningar",
+      "recidiv"
+    ]
+  }
+]

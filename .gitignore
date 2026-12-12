@@ -1,0 +1,31 @@
+node_modules/
+dist/
+# The local-model build the flows serve on 4174
+dist-local/
+dist-online/
+dist-byok/
+coverage/
+*.local
+.env*
+# Vercel's local project link, written by vercel dev and its CLI
+.vercel
+# Output from tools/scrub-export: never commit, even scrubbed
+*.scrubbed.json
+.DS_Store
+
+# Playwright output
+apps/web/test-results/
+apps/web/playwright-report/
+apps/web/e2e-shots/
+# The door tool's check images
+tools/door/source/atlas-check.png
+
+# Review sheets for clinicians, filled in by hand; only apply.mjs writes their answers back
+review/
+# Except the app's shelf of made-up notes, which is source and must ship
+!apps/web/src/review/
+
+# Internal planning and night runs stay out of the public repository
+docs/superpowers/
+.night/
+.claude/

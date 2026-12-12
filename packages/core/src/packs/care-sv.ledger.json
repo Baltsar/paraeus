@@ -1,0 +1,319 @@
+[
+  {
+    "term": "remiss",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138816668",
+        "title": "Socialstyrelsens termbank: remiss",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "egenremiss",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "agency-page",
+        "id": "1177-remiss-och-egen-vardbegaran",
+        "title": "1177: Remiss och egen vårdbegäran",
+        "version": "2024-02-16",
+        "url": "https://www.1177.se/sa-fungerar-varden/att-valja-vardmottagning/remiss/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "epikris",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "law",
+        "id": "hslf-fs-2016-40",
+        "title": "HSLF-FS 2016:40 om journalföring, 5 kap.",
+        "version": "t.o.m. HSLF-FS 2025:57",
+        "url": "https://www.socialstyrelsen.se/kunskapsstod-och-regler/regler-och-riktlinjer/foreskrifter-och-allmanna-rad/konsoliderade-foreskrifter/201640-om-journalforing-och-behandling-av-personuppgifter-i-halso--och-sjukvarden/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "återbesök",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138816738",
+        "title": "Socialstyrelsens termbank: återbesök",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "vårdcentral",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138817054",
+        "title": "Socialstyrelsens termbank: vårdcentral",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "sjukskrivning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "agency-page",
+        "id": "fk-sjukskriven-nar-du-ar-anstalld",
+        "title": "Försäkringskassan: Sjukskriven när du är anställd",
+        "version": "2026-06-09",
+        "url": "https://www.forsakringskassan.se/privatperson/sjuk-eller-skadad/ersattning-nar-du-ar-sjuk-eller-skadad-sjukpenning/sjukskriven-nar-du-ar-anstalld",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "läkarintyg",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "law",
+        "id": "sfs-2010-110",
+        "title": "Socialförsäkringsbalk (2010:110) 27 kap.",
+        "version": "t.o.m. SFS 2026:1658",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/socialforsakringsbalk-2010110_sfs-2010-110/",
+        "checkedAt": null
+      },
+      {
+        "kind": "agency-page",
+        "id": "fk-intyg-for-sjukpenning",
+        "title": "Försäkringskassan: Intyg för sjukpenning",
+        "version": "2026-11-09",
+        "url": "https://www.forsakringskassan.se/halso-och-sjukvarden/sjukdom-och-skada/intyg-for-sjukpenning",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "provsvar",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "agency-page",
+        "id": "1177-las-din-journal",
+        "title": "1177: Läs din journal på 1177",
+        "version": "2023-12-12",
+        "url": "https://www.1177.se/om-1177/nar-du-loggar-in-pa-1177.se/det-har-kan-du-gora-nar-du-loggat-in/las-din-journal/las-din-journal-via-natet/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "vårdgaranti",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "law",
+        "id": "sfs-2017-30",
+        "title": "Hälso- och sjukvårdslag (2017:30) 9 kap. 1 §",
+        "version": "t.o.m. SFS 2026:1990",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "högkostnadsskydd",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138819385",
+        "title": "Socialstyrelsens termbank: högkostnadsskydd",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      },
+      {
+        "kind": "law",
+        "id": "sfs-2017-30",
+        "title": "Hälso- och sjukvårdslag (2017:30) 17 kap. 6 §",
+        "version": "t.o.m. SFS 2026:1990",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "frikort",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138819323",
+        "title": "Socialstyrelsens termbank: frikort",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      },
+      {
+        "kind": "law",
+        "id": "sfs-2017-30",
+        "title": "Hälso- och sjukvårdslag (2017:30) 17 kap. 6 §",
+        "version": "t.o.m. SFS 2026:1990",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "patientavgift",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138819314",
+        "title": "Socialstyrelsens termbank: patientavgift",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      },
+      {
+        "kind": "law",
+        "id": "sfs-2017-30",
+        "title": "Hälso- och sjukvårdslag (2017:30) 17 kap. 1 §",
+        "version": "t.o.m. SFS 2026:1990",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/halso-och-sjukvardslag-201730_sfs-2017-30/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "slutenvård",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138820610",
+        "title": "Socialstyrelsens termbank: sluten vård",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "öppenvård",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138820627",
+        "title": "Socialstyrelsens termbank: öppen vård",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "utskrivning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138820620",
+        "title": "Socialstyrelsens termbank: utskrivning från sluten vård",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "Försäkringskassan",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "law",
+        "id": "sfs-2009-1174",
+        "title": "Förordning (2009:1174) med instruktion för Försäkringskassan, 1 §",
+        "version": "t.o.m. SFS 2026:2112",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/forordning-20091174-med-instruktion-for_sfs-2009-1174/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "ny medicinsk bedömning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "law",
+        "id": "sfs-2014-821",
+        "title": "Patientlag (2014:821) 8 kap. 1 §",
+        "version": "t.o.m. SFS 2026:213",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patientlag-2014821_sfs-2014-821/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "vårdplan",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138818215",
+        "title": "Socialstyrelsens termbank: vårdplan",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "journalanteckning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "law",
+        "id": "sfs-2008-355",
+        "title": "Patientdatalag (2008:355) 1 kap. 3 § och 3 kap.",
+        "version": "t.o.m. SFS 2024:241",
+        "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patientdatalag-2008355_sfs-2008-355/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  }
+]

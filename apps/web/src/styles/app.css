@@ -1,0 +1,908 @@
+/* Paraeus web app.
+   A cloister wall: lime plaster, three pigments, the record set like a printed sheet.
+   Two voices: Newsreader sets only what care wrote, Atkinson everything Paraeus says.
+   Geist Mono is for dates and counts only.
+   Verdigris is the source and the way forward, ochre means "read this carefully",
+   ochre is what was said aloud. Colour never carries meaning alone: a shape or a word
+   always does too. One theme on purpose: plaster is the identity. */
+
+:root {
+  --plaster-50: #f7f7f2;
+  --plaster-100: #edefe7;
+  --plaster-200: #e0e2d6;
+  --plaster-300: #cacdbf;
+  --ink-900: #1e211b;
+  --ink-700: #3a3e35;
+  --ink-500: #565b50;
+  --verdigris-700: #2f5c4d;
+  --verdigris-600: #3f6f5f;
+  --verdigris-100: #dbe7df;
+  --sinopia-700: #833c27;
+  --sinopia-600: #9a4b33;
+  --sinopia-100: #f2e2db;
+  --ochre-600: #8a6424;
+  --ochre-100: #efe5cf;
+
+  --font-record: "Newsreader", Georgia, "Times New Roman", serif;
+  --font-plain: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
+  --font-label: "Geist Mono", ui-monospace, Menlo, monospace;
+
+  --t-label: 0.76rem;
+  --t-small: 0.9rem;
+  --t-body: 1.0625rem;
+  --t-lead: 1.25rem;
+  --t-h3: 1.3rem;
+  --t-h2: clamp(1.5rem, 2.8vw, 1.9rem);
+  --t-h1: clamp(2.1rem, 4.6vw, 3rem);
+
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 48px;
+  --s-12: 64px;
+
+  --r-sm: 6px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+  --r-arch: 999px 999px var(--r-md) var(--r-md);
+
+  --line: 0 0 0 1px var(--plaster-300);
+  /* A card that lies on top of the page, like a slip on a desk. */
+  --lift: 0 18px 36px -22px rgba(30, 33, 27, 0.42);
+  --raised: 0 0 0 1px var(--plaster-300), 0 22px 44px -32px rgba(30, 33, 27, 0.55);
+  --ease: cubic-bezier(0.2, 0.6, 0.2, 1);
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-padding-bottom: 7rem; }
+
+body {
+  margin: 0;
+  background: var(--plaster-100);
+  color: var(--ink-900);
+  font-family: var(--font-plain);
+  font-size: var(--t-body);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-plain);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0;
+  text-wrap: balance;
+  margin: 0;
+}
+h1 { font-size: var(--t-h1); letter-spacing: -0.01em; }
+h2 { font-size: var(--t-h2); }
+h3 { font-size: var(--t-h3); }
+p { margin: 0; }
+a { color: var(--verdigris-700); text-underline-offset: 3px; }
+
+:focus-visible { outline: 3px solid var(--verdigris-600); outline-offset: 3px; border-radius: 4px; }
+
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* Frame */
+.shell { min-height: 100vh; display: grid; grid-template-rows: auto auto 1fr auto; }
+.wrap {
+  width: 100%; max-width: 1040px; margin: 0 auto;
+  padding-left: max(var(--s-4), env(safe-area-inset-left, 0px));
+  padding-right: max(var(--s-4), env(safe-area-inset-right, 0px));
+}
+.topbar { container: topbar / inline-size; border-bottom: 1px solid var(--plaster-300); background: var(--plaster-100); }
+.topbar .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); min-height: 64px; }
+.wordmark { display: inline-flex; align-items: center; gap: var(--s-2); color: var(--ink-900); text-decoration: none; font-family: var(--font-record); font-size: 1.35rem; font-weight: 600; }
+.wordmark img { width: 22px; height: 28px; }
+.brand { display: inline-flex; align-items: center; gap: var(--s-3); min-width: 0; }
+.wordmark sup { font-family: var(--font-label); font-size: 0.5rem; font-weight: 400; margin-left: 1px; }
+.topbar nav { display: flex; align-items: center; gap: var(--s-2); flex-wrap: wrap; }
+.topbar nav a { color: var(--ink-700); text-decoration: none; font-weight: 600; padding: var(--s-2) var(--s-2); border-radius: var(--r-sm, 6px); min-height: 40px; display: inline-flex; align-items: center; }
+.topbar nav a:hover { color: var(--ink-900); background: var(--plaster-200); }
+.topbar nav a[aria-current="page"] { color: var(--ink-900); box-shadow: inset 0 -2px 0 var(--verdigris-600); border-radius: 0; }
+.skip { position: absolute; left: var(--s-4); top: -60px; z-index: 20; background: var(--ink-900); color: var(--plaster-50); padding: var(--s-2) var(--s-4); border-radius: var(--r-md); font-weight: 600; }
+.skip:focus { top: var(--s-2); }
+main:focus { outline: none; }
+main { padding-block: var(--s-8) var(--s-12); }
+
+.label { font-size: var(--t-small); font-weight: 600; color: var(--ink-500); }
+.label-date { font-family: var(--font-label); font-weight: 400; font-variant-numeric: tabular-nums; }
+.muted { color: var(--ink-500); }
+.lead { font-size: var(--t-lead); line-height: 1.5; max-width: 60ch; }
+.stack { display: grid; gap: var(--s-4); }
+.stack-lg { display: grid; gap: var(--s-8); }
+.row { display: flex; gap: var(--s-3); flex-wrap: wrap; align-items: center; }
+
+/* Buttons: real buttons, 44px for primary actions */
+.btn {
+  appearance: none; border: 0; cursor: pointer; font: inherit; font-weight: 650;
+  display: inline-flex; align-items: center; justify-content: center; gap: var(--s-2);
+  min-height: 48px; padding: 0 var(--s-5); border-radius: var(--r-md); text-decoration: none;
+  transition: transform 120ms var(--ease), background 120ms var(--ease);
+}
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--ink-900); color: var(--plaster-50); }
+.btn-primary:hover { background: var(--ink-700); }
+.btn-secondary { background: transparent; color: var(--ink-900); box-shadow: inset 0 0 0 1.5px var(--ink-900); }
+.btn-secondary:hover { background: var(--plaster-200); }
+.btn-quiet { background: transparent; color: var(--verdigris-700); min-height: 36px; padding: 0 var(--s-2); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+.btn-small { min-height: 36px; padding: 0 var(--s-3); font-size: var(--t-small); }
+.btn[disabled] { opacity: 0.5; cursor: not-allowed; }
+
+/* The language switch: one button, and a list that also shows what is coming. */
+.language { position: relative; }
+.language-button { appearance: none; border: 0; font: inherit; font-size: var(--t-small); font-weight: 600; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-pill); background: var(--plaster-200); color: var(--ink-900); display: inline-flex; align-items: center; gap: 6px; cursor: pointer; }
+.language-button[aria-expanded="true"] { background: var(--plaster-300); }
+.language-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: max-content; min-width: 16rem; max-width: calc(100vw - 2 * var(--s-4)); max-height: min(70vh, 34rem); overflow: auto; display: grid; gap: 2px; padding: var(--s-2); background: var(--plaster-50); border-radius: var(--r-md); box-shadow: var(--line), 0 12px 32px -12px rgba(30, 33, 27, 0.35); }
+.language-list[hidden] { display: none; }
+.language-list button { appearance: none; border: 0; background: none; font: inherit; text-align: start; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-sm); display: flex; align-items: center; gap: var(--s-2); cursor: pointer; color: var(--ink-900); }
+.language-list button[aria-pressed="true"] { background: var(--verdigris-100); font-weight: 600; }
+.language-list button:not([aria-disabled]):hover { background: var(--plaster-200); }
+.language-list .label { padding: var(--s-3) var(--s-3) var(--s-1); }
+.language-list .language-soon { color: var(--ink-500); cursor: default; }
+.language-name { margin-inline-start: auto; padding-inline-start: var(--s-4); font-size: var(--t-small); }
+.segmented { display: inline-flex; padding: 3px; border-radius: var(--r-pill); background: var(--plaster-200); }
+.segmented button { appearance: none; border: 0; background: transparent; font: inherit; font-size: var(--t-small); font-weight: 600; min-height: 30px; min-width: 40px; padding: 0 var(--s-3); border-radius: var(--r-pill); cursor: pointer; color: var(--ink-700); }
+.segmented button[aria-pressed="true"] { background: var(--plaster-50); color: var(--ink-900); box-shadow: var(--line); }
+
+/* Surfaces */
+.sheet { background: var(--plaster-50); border-radius: var(--r-lg); box-shadow: var(--line); padding: var(--s-6); }
+.sheet-raised { box-shadow: var(--raised); }
+
+/* Notices and the demo band */
+.notice { border-radius: var(--r-md); padding: var(--s-3) var(--s-4); display: flex; gap: var(--s-3); align-items: flex-start; justify-content: space-between; }
+.notice[data-tone="done"] { background: var(--verdigris-100); }
+.notice[data-tone="info"] { background: var(--ochre-100); }
+.demo-band, .test-band { background: var(--ink-900); color: var(--plaster-50); }
+.demo-band .wrap, .test-band .wrap { display: flex; gap: var(--s-3); align-items: center; justify-content: space-between; flex-wrap: wrap; padding-block: var(--s-2); font-size: var(--t-small); }
+.demo-band .btn { min-height: 36px; background: var(--plaster-50); color: var(--ink-900); }
+.demo-band :focus-visible { outline-color: var(--plaster-50); }
+
+/* Welcome: what Paraeus is, the body that turns and one made-up record line.
+   One figure's height decides the columns: the niche is twice as high as it is
+   wide, like its stills, and holds the whole figure from head to toe. The line
+   stands beside the body at the height of the mark, so the thread is straight. */
+/* The first screen needs room for words, the figure and the cards side by side,
+   so on it the page, its bar and its foot are wider. */
+:root:has(.entry) .wrap { max-width: 1240px; }
+.btn-large { min-height: 56px; padding: 0 var(--s-6); font-size: 1.08rem; }
+.entry {
+  --entry-height: clamp(440px, 100dvh - 160px, 760px);
+  --entry-gap: var(--s-12);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) calc(var(--entry-height) / 2) minmax(0, 19rem);
+  grid-template-rows: 1fr auto auto 1fr;
+  grid-template-areas: ". body line" "intro body line" "actions body line" ". body line";
+  column-gap: var(--entry-gap);
+}
+.entry-intro { grid-area: intro; display: grid; gap: var(--s-4); }
+.entry-intro h1 { font-size: clamp(2.2rem, 3.6vw, 2.75rem); line-height: 1.1; }
+.entry-intro h1 { max-width: 16ch; text-wrap: balance; }
+.entry-lead { font-size: var(--t-lead); line-height: 1.45; color: var(--ink-700); max-width: 32rem; text-wrap: pretty; }
+.entry-trust { display: inline-flex; align-items: center; gap: var(--s-2); color: var(--ink-700); }
+.entry-trust svg { flex: none; color: var(--verdigris-700); }
+.entry-body { grid-area: body; }
+/* The line stands beside the body with its first row at the height of the mark,
+   so the thread is straight. Under it, pinned to it, what it means, and then the
+   question it gives. Three cards as the product shows them, lying on the page. */
+.entry-line { grid-area: line; align-self: start; display: grid; padding-top: calc(var(--entry-height) * 0.37 - 5.05rem); }
+.entry-card { position: relative; display: grid; gap: var(--s-2); background: var(--plaster-50); border-radius: var(--r-lg); box-shadow: var(--line), var(--lift); padding: var(--s-4) var(--s-5); }
+.entry-card small { color: var(--ink-500); font-size: var(--t-small); }
+.entry-card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--s-3); }
+.entry-says { font-family: var(--font-record); font-size: 1.12rem; line-height: 1.55; text-wrap: pretty; }
+/* The explained word as a note shows it while its explanation is open. */
+.entry-word { background: var(--verdigris-100); border-radius: 3px; box-shadow: 0 0 0 2px var(--verdigris-100); color: inherit; text-decoration: underline solid var(--verdigris-600); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.entry-means { z-index: 1; gap: var(--s-1); margin: calc(-1 * var(--s-3)) 0 0 var(--s-8); background: var(--verdigris-100); box-shadow: var(--lift); line-height: 1.45; }
+.entry-means .label, .entry-ask .label { color: var(--verdigris-700); }
+.entry-ask { gap: var(--s-1); margin: var(--s-4) var(--s-6) 0 calc(-1 * var(--s-6)); }
+.entry-ask .label { display: inline-flex; align-items: center; gap: var(--s-2); }
+.entry-question { font-weight: 600; line-height: 1.4; text-wrap: pretty; }
+.entry-actions { grid-area: actions; margin-top: var(--s-8); display: grid; justify-items: start; gap: var(--s-3); }
+.entry-actions .btn-primary { margin-top: var(--s-2); white-space: nowrap; }
+.entry-way { display: inline-flex; align-items: center; min-height: 44px; color: var(--verdigris-700); font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
+/* One box for whatever a person has, like a message box: it lies on the page as
+   the cards beside the body do. Text goes in it, a file goes on it, and a file
+   dragged over the page lights it up, since it lands there wherever it is let go. */
+.intake { display: grid; gap: var(--s-2); width: 100%; max-width: 30rem; }
+.intake-box { display: grid; gap: var(--s-2); background: var(--plaster-50); border-radius: var(--r-lg); box-shadow: var(--line), var(--lift); padding: var(--s-3) var(--s-3) var(--s-2) var(--s-4); transition: box-shadow 160ms var(--ease), background 160ms var(--ease); }
+.intake-box:focus-within { box-shadow: 0 0 0 1.5px var(--verdigris-600), 0 0 0 5px var(--verdigris-100), var(--lift); }
+.intake-box[data-over="true"] { background: var(--verdigris-100); box-shadow: 0 0 0 2px var(--verdigris-600), var(--lift); }
+.intake-text { width: 100%; min-height: 4.8rem; max-height: 14rem; field-sizing: content; resize: none; border: 0; padding: 0; background: transparent; color: var(--ink-900); font: inherit; font-family: var(--font-record); font-size: 1.05rem; line-height: 1.5; }
+.intake-text:focus, .intake-text:focus-visible { outline: none; }
+.intake-text::placeholder { color: var(--ink-500); }
+.intake-files { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.intake-file { display: grid; grid-template-columns: minmax(0, auto) 36px; align-items: center; column-gap: var(--s-1); max-width: 100%; padding: var(--s-1) var(--s-1) var(--s-1) var(--s-3); border-radius: var(--r-md); background: var(--ochre-100); }
+.intake-file-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--t-small); font-weight: 600; }
+.intake-file small { grid-column: 1; color: var(--ochre-600); font-size: var(--t-small); }
+/* A file being read is calm, not a warning: the bar under it shows how far it has come. */
+.intake-file[data-state="reading"] { grid-template-columns: minmax(0, auto); padding: var(--s-2) var(--s-3); background: var(--plaster-100); min-width: 12rem; }
+.intake-file[data-state="reading"] small { color: var(--ink-500); font-variant-numeric: tabular-nums; }
+.intake-progress { grid-column: 1; width: 100%; height: 4px; margin-top: var(--s-1); appearance: none; border: 0; border-radius: var(--r-pill); background: var(--plaster-300); overflow: hidden; color: var(--verdigris-600); }
+.intake-progress::-webkit-progress-bar { background: var(--plaster-300); }
+.intake-progress::-webkit-progress-value { background: var(--verdigris-600); transition: width 200ms var(--ease); }
+.intake-progress::-moz-progress-bar { background: var(--verdigris-600); }
+.intake-status { color: var(--verdigris-700); font-size: var(--t-small); max-width: 30rem; }
+.intake-status:empty { margin: 0; }
+.intake-file button { grid-column: 2; grid-row: 1 / span 2; display: grid; place-items: center; width: 36px; height: 36px; appearance: none; border: 0; border-radius: var(--r-sm); background: none; color: var(--ink-700); cursor: pointer; }
+.intake-file button:hover { background: rgba(30, 33, 27, 0.08); }
+.intake-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-2); }
+.intake-attach { appearance: none; border: 0; background: none; font: inherit; font-weight: 600; display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; margin-left: calc(-1 * var(--s-2)); padding: 0 var(--s-3) 0 var(--s-2); border-radius: var(--r-pill); color: var(--verdigris-700); cursor: pointer; }
+.intake-attach svg { flex: none; width: 26px; height: 26px; padding: 5px; border-radius: 50%; box-shadow: inset 0 0 0 1.5px var(--verdigris-600); }
+.intake-attach:hover { background: var(--plaster-200); }
+.intake-attach[disabled] { opacity: 0.5; cursor: not-allowed; }
+.intake-read { min-height: 44px; }
+.intake-local { display: inline-flex; align-items: center; gap: var(--s-2); padding-left: var(--s-4); color: var(--ink-500); font-size: var(--t-small); }
+.intake-local svg { flex: none; color: var(--verdigris-700); }
+.entry-figure { position: relative; width: 100%; height: var(--entry-height); }
+/* The colour of the niche's wall, so nothing flashes before its still is there. */
+/* A true half circle on top, whatever the size: half the width both ways. */
+.entry-niche { position: absolute; inset: 0; overflow: hidden; border-radius: 50% 50% var(--r-md) var(--r-md) / 25% 25% var(--r-md) var(--r-md); background: #cfd0c3; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; box-shadow: inset 0 0 0 1px rgba(30, 33, 27, 0.06); }
+.entry-niche:active { cursor: grabbing; }
+.entry-cast { position: relative; width: 100%; aspect-ratio: 1 / 2; }
+.entry-cast img { display: block; width: 100%; height: 100%; -webkit-user-drag: none; pointer-events: none; }
+/* The light of the wall falls off towards the edge of the niche. */
+.entry-niche::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 10px 30px -14px rgba(30, 33, 27, 0.4); pointer-events: none; }
+.entry-spot { position: absolute; left: calc(var(--x) * 100%); top: calc(var(--y) * 100%); width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; border: 1.5px solid var(--verdigris-600); background: rgba(63, 111, 95, 0.1); pointer-events: none; transition: opacity 160ms var(--ease); }
+.entry-thread { position: absolute; left: calc(var(--x) * 100% + 17px); right: calc(-1 * var(--entry-gap)); top: calc(var(--y) * 100%); height: 1.5px; margin-top: -0.75px; background: var(--verdigris-600); pointer-events: none; transition: opacity 160ms var(--ease); }
+/* The mark and its thread belong to the line, which is about the back: they show only
+   while the back faces the reader, and never while the figure turns. */
+.entry-figure[data-turning="true"] .entry-spot, .entry-figure[data-turning="true"] .entry-thread,
+.entry[data-back="false"] .entry-spot, .entry[data-back="false"] .entry-thread { opacity: 0; }
+/* Without room for three columns the body stands to the right of everything else, the
+   way in comes right after the words, and there is no thread: it would have to cross
+   the figure to reach the line. */
+@media (width < 1120px) {
+  .entry {
+    --entry-height: clamp(440px, 100dvh - 190px, 620px);
+    grid-template-columns: minmax(0, 1fr) calc(var(--entry-height) / 2);
+    grid-template-rows: auto auto auto 1fr;
+    grid-template-areas: "intro body" "actions body" "line body" ". body";
+    gap: var(--s-8);
+  }
+  .entry-line { padding-top: 0; }
+  .entry-ask { margin: var(--s-4) 0 0; }
+  .entry-actions { margin-top: 0; }
+  .entry-thread { display: none; }
+}
+/* On a phone the way in comes right after the words, so it is above the fold, and
+   the niche under it is as wide as the page and shows the figure from the head to
+   the thighs, then the cards. */
+@media (width < 600px) {
+  .entry { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; grid-template-areas: "intro" "actions" "body" "line"; gap: var(--s-6); }
+  .entry-intro { gap: var(--s-3); }
+  .entry-intro h1 { font-size: 2.1rem; }
+  .entry-figure { height: auto; aspect-ratio: 1 / 1.16; }
+  .entry-niche { border-radius: 50% 50% var(--r-md) var(--r-md) / 43.1% 43.1% var(--r-md) var(--r-md); }
+  .entry-cast { transform: translateY(-4.5%); }
+  .entry-means { margin-left: var(--s-6); }
+}
+
+/* Under the first screen, the three steps from a note on 1177 to the questions,
+   each with a small picture of the screen it happens on. */
+.entry-steps { display: grid; gap: var(--s-6); margin-top: var(--s-12); padding-top: var(--s-10); border-top: 1px solid var(--plaster-300); }
+.entry-steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-6); }
+/* After the rule above, or it would win: one column of steps on a phone. */
+@media (width < 1120px) { .entry-steps ol { gap: var(--s-4); } }
+@media (width < 600px) { .entry-steps ol { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); } }
+.entry-step { display: grid; align-content: start; gap: var(--s-2); }
+.entry-step > p:last-child { color: var(--ink-700); line-height: 1.5; text-wrap: pretty; }
+.entry-step-art { position: relative; display: grid; place-items: center; height: 184px; margin-bottom: var(--s-2); padding: var(--s-4); border-radius: var(--r-lg); background: var(--plaster-100); box-shadow: var(--line); overflow: hidden; }
+/* The note as it is pasted: the record's type in the paste box, the caret after it. */
+.entry-step-paste { width: 100%; padding: var(--s-3); border: 1.5px solid var(--ink-500); border-radius: var(--r-md); background: var(--plaster-50); font-family: var(--font-record); font-size: 0.95rem; line-height: 1.5; }
+.entry-step-paste p { display: inline; }
+.entry-step-caret { display: inline-block; width: 1.5px; height: 1.1em; margin-left: 2px; vertical-align: text-bottom; background: var(--ink-900); }
+/* The niche, small, from the head to the waist, with the mark on the lower back. */
+.entry-step-art[data-step="2"] { place-items: end center; padding-bottom: 0; }
+.entry-step-niche { position: relative; width: 112px; height: 152px; overflow: hidden; border-radius: 56px 56px 0 0; background: #cfd0c3; }
+.entry-step-niche img { display: block; width: 100%; height: auto; }
+.entry-step-spot { position: absolute; left: 50%; top: calc(224px * 0.37); width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; border: 1.5px solid var(--verdigris-600); background: rgba(63, 111, 95, 0.15); }
+/* Two questions as the questions screen lists them, the first one chosen. */
+.entry-step-checks { display: grid; gap: var(--s-2); width: 100%; margin: 0; padding: 0; list-style: none; }
+.entry-step-checks li { position: relative; display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: var(--s-2); align-items: start; padding: var(--s-2) var(--s-3); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: var(--line); font-size: 0.88rem; line-height: 1.35; }
+.entry-step-checks li::before { content: ""; width: 16px; height: 16px; margin-top: 1px; border-radius: 4px; border: 1.5px solid var(--ink-500); box-sizing: border-box; }
+.entry-step-checks li[data-chosen="true"]::before { border-color: var(--verdigris-700); background: var(--verdigris-700); }
+.entry-step-checks li[data-chosen="true"]::after { content: ""; position: absolute; left: calc(var(--s-3) + 5px); top: calc(var(--s-2) + 3px); width: 4px; height: 8px; border: solid var(--plaster-50); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+
+/* A promise about where the text is read, said plainly before the text goes in. */
+.trust { color: var(--ink-700); max-width: 60ch; }
+
+/* Overview */
+.overview { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--s-6); align-items: start; }
+.overview-side { display: grid; gap: var(--s-6); }
+.section-title { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-3); }
+.timeline { list-style: none; margin: 0; padding: 0; display: grid; }
+.timeline li { border-top: 1px solid var(--plaster-300); }
+.timeline a { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: var(--s-3); align-items: baseline; padding: var(--s-3) var(--s-1); color: inherit; text-decoration: none; }
+.timeline a:hover { background: var(--plaster-200); }
+.timeline .date { font-family: var(--font-label); font-size: var(--t-small); color: var(--ink-500); font-variant-numeric: tabular-nums; }
+.timeline .issuer { color: var(--ink-500); font-size: var(--t-small); }
+.pill { display: inline-flex; align-items: center; gap: 4px; font-size: 0.82rem; padding: 2px 8px; border-radius: var(--r-pill); background: var(--plaster-200); color: var(--ink-700); white-space: nowrap; }
+.pill[data-kind="careful"] { background: var(--ochre-100); color: var(--ink-900); }
+.pill[data-kind="question"] { background: var(--verdigris-100); color: var(--verdigris-700); }
+.pill[data-kind="aside"] { background: var(--plaster-100); color: var(--ink-500); box-shadow: inset 0 0 0 1px var(--plaster-300); }
+
+/* Questions */
+.question { display: grid; gap: var(--s-1); padding: var(--s-3) var(--s-4); border-left: 3px solid var(--verdigris-600); background: var(--plaster-50); border-radius: 0 var(--r-sm) var(--r-sm) 0; }
+.question p { font-size: var(--t-body); }
+.question a { font-size: var(--t-small); }
+/* Mina frågor: the list you build, your own question, and the record's suggestions. */
+.my-page { max-width: 820px; }
+.my-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.my-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3); align-items: start; padding: var(--s-3) 0; border-top: 1px solid var(--plaster-300); }
+.my-row:last-child { border-bottom: 1px solid var(--plaster-300); }
+.my-ask { display: grid; gap: 2px; }
+.ask-about { font-size: var(--t-small); color: var(--ink-500); }
+.my-remove { appearance: none; border: 0; background: none; cursor: pointer; font: inherit; font-size: var(--t-lead); line-height: 1; color: var(--ink-500); width: 44px; height: 44px; margin-block: calc(-1 * var(--s-2)); border-radius: var(--r-pill); }
+.my-remove:hover { background: var(--plaster-200); color: var(--ink-900); }
+.my-empty { color: var(--ink-500); padding: var(--s-3) 0; border-block: 1px solid var(--plaster-300); }
+.my-own { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.my-own input { flex: 1 1 10rem; min-width: 0; font: inherit; min-height: 48px; padding: 0 var(--s-3); border-radius: var(--r-md); border: 1.5px solid var(--ink-500); background: var(--plaster-50); color: var(--ink-900); }
+.my-suggestions { display: grid; gap: var(--s-2); }
+.my-section-title { font-family: var(--font-plain); font-size: var(--t-body); font-weight: 700; }
+.my-origin { font-size: var(--t-small); color: var(--ink-500); }
+.empty { display: flex; gap: var(--s-3); align-items: flex-start; color: var(--ink-500); padding: var(--s-3) 0; }
+
+/* Note reader */
+.record { font-family: var(--font-record); font-size: 1.22rem; line-height: 1.75; max-width: 66ch; }
+.record p + p { margin-top: var(--s-3); }
+.record .heading { font-family: var(--font-plain); font-weight: 700; font-size: var(--t-small); letter-spacing: 0.02em; }
+.term { appearance: none; border: 0; background: transparent; padding: 0; font: inherit; color: inherit; cursor: pointer; text-decoration: underline dotted var(--verdigris-600); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.term[aria-expanded="true"] { background: var(--verdigris-100); border-radius: 3px; }
+.careful-word { background: var(--ochre-100); border-radius: 3px; box-shadow: 0 0 0 2px var(--ochre-100); }
+.careful-mark { display: inline-flex; vertical-align: 0.1em; margin-left: 4px; color: var(--ink-700); }
+.term-careful { background: var(--ochre-100); border-radius: 3px; box-shadow: 0 0 0 2px var(--ochre-100); }
+.term-careful[aria-expanded="true"] { background: var(--ochre-100); box-shadow: 0 0 0 2px var(--ochre-600); }
+.term-heading { font-family: var(--font-plain); font-weight: 700; font-size: var(--t-small); letter-spacing: 0.02em; }
+.explain { font-family: var(--font-plain); font-size: var(--t-body); line-height: 1.55; background: var(--verdigris-100); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); margin: var(--s-2) 0 var(--s-3); display: grid; gap: 2px; }
+.explain small { color: var(--ink-500); font-size: var(--t-small); }
+/* The AI on this computer, in the build made for it: a quiet button under the
+   header, a small mark after each word it explained, nothing louder. The offer
+   of AI in Sweden, in the online build, sits in the same place and looks the same. */
+.ai-read { display: grid; gap: var(--s-2); justify-items: start; margin-top: var(--s-2); }
+/* What AI gets wrong, said once in the tab under the first AI explanation. */
+.ai-notice { display: grid; gap: var(--s-1); margin-top: var(--s-2); font-size: var(--t-small); color: var(--ink-700); }
+.ai-line { font-size: var(--t-small); color: var(--ink-500); }
+.ai-mark { font-size: 0.82rem; color: var(--ink-500); margin-left: 3px; }
+/* The mark stays on the line of its word; an AI phrase is three words at most. */
+.ai-term { white-space: nowrap; }
+/* A reviewer's answer under an explanation. The chosen one is drawn thicker in
+   verdigris, so it is not told by colour alone; the focus ring stays an outline. */
+.explain-review { display: grid; gap: var(--s-2); margin-top: var(--s-2); }
+.explain-marks { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.explain-marks .btn[aria-pressed="true"] { box-shadow: inset 0 0 0 3px var(--verdigris-700); }
+.explain-change { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: end; }
+.explain-change .field { flex: 1 1 16rem; }
+.explain-change input { min-height: 36px; }
+.explain-changed { font-size: var(--t-small); }
+
+/* #/granska: a plain table of the reviewer's answers. */
+.review-table { border-collapse: collapse; width: 100%; max-width: 40rem; font-size: var(--t-small); }
+.review-table th, .review-table td { text-align: left; padding: var(--s-2) var(--s-3) var(--s-2) 0; border-bottom: 1px solid var(--plaster-300); vertical-align: top; }
+.review-table thead th { font-size: var(--t-small); font-weight: 600; color: var(--ink-500); }
+.review-table tbody th { font-weight: 600; }
+.review-table .number { text-align: right; font-variant-numeric: tabular-nums; padding-right: 0; padding-left: var(--s-3); }
+
+/* Body */
+.body-map { container-type: inline-size; }
+.body-panel { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-4); align-items: center; }
+.body-canvas { aspect-ratio: 3 / 5; width: 100%; max-width: 260px; justify-self: center; border-radius: var(--r-arch); background: var(--plaster-200); overflow: hidden; }
+/* About the rings in the figure, so it follows the figure also where the list
+   stands below. */
+.body-panel > .muted { font-size: var(--t-small); text-align: center; text-wrap: balance; }
+/* Half of the card has to hold the longest name and a count of three digits. The
+   card decides and not the window: it is narrower in the column of a small
+   laptop than it is alone on a tablet. */
+@container (width >= 22rem) {
+  .body-panel { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .body-panel > .muted { grid-area: 2 / 1 / auto / -1; text-align: start; }
+}
+.region-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.region-list li { border-top: 1px solid var(--plaster-300); }
+.region-list a { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: var(--s-2); align-items: center; min-height: 44px; padding: var(--s-2) var(--s-1); color: inherit; text-decoration: none; }
+.region-list a:hover { background: var(--plaster-200); }
+/* Any further out, and the lines between the rows run through the ring. */
+.region-list a:focus-visible { outline-offset: 0; }
+.region-list svg { color: var(--verdigris-700); }
+.region-list .count { font-family: var(--font-label); font-variant-numeric: tabular-nums; }
+.body-all { justify-self: start; min-height: 44px; padding: 0; }
+
+/* Kroppen: the figure, and one slot per place the record mentions */
+.atlas-head { display: grid; gap: var(--s-2); margin-bottom: var(--s-8); }
+.atlas-summary { font-size: var(--t-lead); line-height: 1.4; margin-top: var(--s-2); }
+/* The threads are drawn by script, and only where this says that the slots
+   stand beside the figure. */
+.atlas-stage { --atlas-lines: off; position: relative; display: grid; gap: var(--s-6); }
+.atlas-figure { display: grid; gap: var(--s-3); justify-items: center; }
+/* No border or padding: a place is a fraction of this box. */
+.atlas-frame { position: relative; width: min(100%, 280px); height: 380px; border-radius: var(--r-arch); background: var(--plaster-200); overflow: hidden; }
+.atlas-frame .body-canvas { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; aspect-ratio: auto; border-radius: inherit; background: none; }
+/* The 3D body waits over the flat one until it has drawn itself. It keeps its
+   box meanwhile: a canvas without a size never draws. */
+.atlas-body { position: absolute; inset: 0; }
+.atlas-frame[data-view="2d"] .atlas-body { opacity: 0; }
+/* fiber sets pointer-events on its own elements. */
+.atlas-frame[data-view="2d"] .atlas-body * { pointer-events: none !important; }
+/* The spots grow with the figure, and at this size they would cover it. */
+.atlas-frame [data-place] { r: 2.3px; stroke-width: 1.1px; }
+.atlas-frame [data-place][fill="none"] { r: 3.1px; }
+/* The sides in 3D and the hint in 2D take turns on the first row, which is as
+   high for both. On a phone the list is below, and must not move when the 3D
+   body is there. */
+.atlas-controls { display: grid; grid-template-rows: minmax(48px, auto); gap: var(--s-1); place-items: center; }
+.atlas-controls:empty { display: none; }
+.atlas-controls > .btn { grid-row: 2; }
+.atlas-controls .muted { font-size: var(--t-small); line-height: 1.4; text-align: center; text-wrap: balance; }
+.atlas-threads { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.atlas-thread { transition: opacity 120ms var(--ease); }
+.atlas-thread path { fill: none; stroke: rgba(30, 33, 27, 0.22); stroke-width: 1; transition: stroke 120ms var(--ease); }
+.atlas-thread circle { fill: var(--verdigris-600); }
+.atlas-thread[data-away="true"] path { stroke-dasharray: 4 4; }
+.atlas-thread[data-tone="hover"] path { stroke: var(--ink-700); }
+.atlas-thread[data-tone="chosen"] path { stroke: var(--verdigris-600); stroke-width: 1.5; }
+/* Only the threads step back for the chosen one; the slots keep their ink. */
+.atlas-threads:has([data-tone="chosen"]) [data-tone="base"] { opacity: 0.6; }
+.atlas-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); width: 100%; max-width: 720px; justify-self: center; }
+.atlas-slot { position: relative; container-type: inline-size; min-width: 0; border-radius: var(--r-lg); background: var(--plaster-50); box-shadow: var(--line); transition: transform 120ms var(--ease), box-shadow 120ms var(--ease); }
+.atlas-slot[data-open="true"] { box-shadow: 0 0 0 2px var(--verdigris-600); transform: translateY(-2px); }
+.atlas-slot h2 { font: inherit; letter-spacing: normal; }
+/* The name and the count share the first line; a long name wraps before the
+   count does, and the mark takes a line of its own. */
+.atlas-slot h2 > button { appearance: none; border: 0; background: transparent; font: inherit; color: inherit; text-align: left; cursor: pointer; width: 100%; min-height: 48px; padding: var(--s-4) var(--s-5) var(--s-3); border-radius: var(--r-lg); display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-2) var(--s-3); align-items: baseline; }
+/* A closed card is pressed anywhere: the header button reaches over the
+   preview, which holds nothing else to press. An open card keeps its links. */
+.atlas-slot[data-open="false"] h2 > button::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+/* Only where a pointer can rest: a tap leaves the hover behind on a phone. */
+@media (hover: hover) {
+  .atlas-slot[data-open="false"]:has(h2 > button:hover) { box-shadow: 0 0 0 1.5px var(--ink-700); }
+}
+/* Inside the header, so the focus ring and the chosen ring stay two rings. */
+.atlas-slot h2 > button:focus-visible { outline-offset: -8px; }
+.atlas-slot h2 .pill { justify-self: start; }
+.atlas-name { font-family: var(--font-plain); font-weight: 650; font-size: var(--t-lead); line-height: 1.3; }
+.atlas-count { font-family: var(--font-label); font-size: var(--t-label); color: var(--ink-500); white-space: nowrap; }
+/* A place or a sentence the note rules out, or a relative's: dimmed, never hidden. */
+.atlas-slot[data-aside] { background: var(--plaster-100); }
+.atlas-slot[data-aside] .atlas-name { color: var(--ink-500); font-weight: 600; }
+/* The label is longer than a count, so it takes its own row under the name. */
+.atlas-slot h2 .pill[data-kind="aside"] { grid-column: 1 / -1; white-space: normal; }
+.atlas-mention[data-aside] { color: var(--ink-500); }
+.atlas-aside { font-family: var(--font-label); font-size: var(--t-label); }
+.atlas-preview, .atlas-panel:not([hidden]) { padding: 0 var(--s-5) var(--s-5); }
+.atlas-preview .label, .atlas-note > a, .atlas-mention { overflow-wrap: anywhere; }
+.atlas-preview .atlas-mention + .label { margin-top: var(--s-3); }
+/* One record line per screen in the record's own type: the first of the open place.
+   The others quote the record in plain type, so the page has one voice at a time. */
+.atlas-mention { font-size: 1.02rem; line-height: 1.5; max-width: 66ch; }
+.atlas-slot[data-open="true"] .atlas-panel > .atlas-note:first-child > .atlas-mention:first-of-type { font-family: var(--font-record); font-size: 1.1rem; }
+.atlas-mark { display: inline-flex; vertical-align: -0.1em; margin-right: 5px; color: var(--ink-700); }
+.atlas-panel:not([hidden]) { display: grid; gap: var(--s-4); }
+.atlas-note { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-3); border-top: 1px solid var(--plaster-300); padding-top: var(--s-3); }
+.atlas-note > a { font-weight: 600; }
+.atlas-note > .atlas-mention { flex-basis: 100%; }
+.atlas-more { justify-self: start; }
+/* Beside the figure on a small screen the name and the count do not fit on one
+   line, so the count gets its own. */
+@container (width < 280px) {
+  .atlas-slot h2 > button { grid-template-columns: minmax(0, 1fr); gap: var(--s-1); padding-inline: var(--s-4); }
+  .atlas-preview, .atlas-panel:not([hidden]) { padding: 0 var(--s-4) var(--s-4); }
+}
+/* Without room beside it, the figure stays at the top while the places scroll
+   under it: a place opened from the figure or from its card comes up right
+   below it, and both stay in view. */
+@media screen and (width <= 820px) {
+  .atlas-figure { position: sticky; top: 0; z-index: 3; background: var(--plaster-100); padding-block: var(--s-2); gap: var(--s-2); }
+  .atlas-frame { width: auto; height: min(380px, 40svh); aspect-ratio: 280 / 380; }
+  .atlas-slot { scroll-margin-top: calc(min(380px, 40svh) + 9rem); }
+}
+.atlas-slot[data-column="left"] { --atlas-column: 1; }
+.atlas-slot[data-column="right"] { --atlas-column: 3; }
+/* On a screen only: paper has no figure, and so no column for it. And only with
+   subgrid: without it the places would lie over the figure, so there a wide
+   window gets what a phone gets. */
+@supports (grid-template-columns: subgrid) {
+  @media screen and (width > 820px) {
+    .atlas-stage { --atlas-lines: on; grid-template-columns: minmax(0, 1fr) 320px minmax(0, 1fr); gap: var(--s-8); }
+    .atlas-figure { grid-area: 1 / 2; align-self: start; position: sticky; top: var(--s-6); }
+    .atlas-frame { width: 100%; height: clamp(280px, 100dvh - 220px, 600px); }
+    /* A figure at its lowest can be higher than the window together with what is
+       under it. Held at its top that would stay below the edge for as long as the
+       list goes on, so here the figure is held at its bottom. */
+    @media (height < 500px) {
+      .atlas-figure { align-self: end; top: auto; bottom: var(--s-2); }
+    }
+    .atlas-frame [data-place] { r: 1.5px; stroke-width: 0.65px; }
+    .atlas-frame [data-place][fill="none"] { r: 2.4px; }
+    /* The two columns share rows, so the list stays one list from head to feet. */
+    .atlas-list { grid-area: 1 / 1 / auto / -1; grid-template-columns: subgrid; column-gap: normal; align-content: start; align-items: start; max-width: none; justify-self: stretch; }
+    .atlas-slot { grid-area: var(--atlas-row) / var(--atlas-column); }
+  }
+}
+
+/* Paste and import */
+textarea.paste { width: 100%; min-height: 220px; resize: vertical; font: inherit; font-family: var(--font-record); font-size: 1.05rem; line-height: 1.6; padding: var(--s-4); border-radius: var(--r-md); border: 1.5px solid var(--ink-500); background: var(--plaster-50); color: var(--ink-900); }
+textarea.paste:focus { border-color: var(--verdigris-600); outline: none; box-shadow: 0 0 0 3px var(--verdigris-100); }
+.field { display: grid; gap: var(--s-1); }
+.field input { font: inherit; min-height: 44px; padding: 0 var(--s-3); border-radius: var(--r-sm); border: 1.5px solid var(--ink-500); background: var(--plaster-50); color: var(--ink-900); }
+.drop { border: 2px dashed var(--ink-500); border-radius: var(--r-lg); padding: var(--s-10) var(--s-6); text-align: center; display: grid; gap: var(--s-3); justify-items: center; background: var(--plaster-50); }
+.drop[data-over="true"] { border-color: var(--verdigris-600); background: var(--verdigris-100); }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); counter-reset: step; }
+.steps > li { counter-increment: step; display: grid; grid-template-columns: 36px minmax(0, 1fr); gap: var(--s-3); align-items: start; }
+.steps > li::before { content: counter(step); width: 32px; height: 32px; border-radius: 50%; background: var(--ink-900); color: var(--plaster-50); display: grid; place-items: center; font-family: var(--font-label); font-size: var(--t-small); }
+details.stuck { font-size: var(--t-small); }
+details.stuck summary { cursor: pointer; color: var(--verdigris-700); font-weight: 600; min-height: 32px; display: inline-flex; align-items: center; }
+.error { background: var(--sinopia-100); color: var(--sinopia-700); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); display: flex; gap: var(--s-2); align-items: flex-start; }
+
+/* The reviewer's shelf (review builds): made-up notes above the paste field.
+   The type is a label; the opening lines are the note's own words. */
+.shelf { display: grid; gap: var(--s-4); }
+.shelf h2 { font-size: var(--t-h3); line-height: 1.25; }
+.shelf-warning { display: flex; gap: var(--s-3); align-items: flex-start; background: var(--ochre-100); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); max-width: 60ch; }
+.shelf-warning svg { flex: none; margin-top: 4px; color: var(--ink-700); }
+.shelf-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 20rem), 1fr)); gap: var(--s-2) var(--s-3); }
+.shelf-note { appearance: none; border: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; width: 100%; height: 100%; display: grid; align-content: start; gap: 2px; padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: var(--line); }
+.shelf-note:hover { box-shadow: 0 0 0 1.5px var(--verdigris-600); }
+.shelf-note[disabled] { cursor: progress; }
+.shelf-type { display: flex; gap: var(--s-2); align-items: center; justify-content: space-between; font-weight: 650; line-height: 1.35; }
+.shelf-type svg { flex: none; color: var(--verdigris-700); }
+.shelf-opening { font-family: var(--font-record); font-size: 0.98rem; line-height: 1.45; color: var(--ink-700); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+
+/* Copy sheet */
+dialog.sheet-dialog { max-height: calc(100dvh - 32px); overflow: auto; border: 0; border-radius: var(--r-lg); padding: 0; max-width: min(640px, calc(100vw - 32px)); width: 100%; background: var(--plaster-50); color: var(--ink-900); box-shadow: var(--raised); }
+dialog.sheet-dialog::backdrop { background: rgba(30, 33, 27, 0.45); }
+.dialog-body { padding: var(--s-6); display: grid; gap: var(--s-4); }
+pre.copy-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-label); font-size: 0.85rem; line-height: 1.55; background: var(--plaster-100); border-radius: var(--r-md); padding: var(--s-4); max-height: 40vh; overflow: auto; }
+.warning { display: flex; gap: var(--s-2); align-items: flex-start; border: 1.5px solid var(--sinopia-600); color: var(--sinopia-700); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); font-weight: 600; }
+
+/* A note as a sheet over the page it was opened from: from below on a phone,
+   from the right on a wider screen. The page behind keeps its place. */
+dialog.note-sheet { position: fixed; inset: 48px 0 0 0; width: auto; height: auto; max-width: none; max-height: none; margin: 0; border: 0; padding: 0; overflow: auto; overscroll-behavior: contain; background: var(--plaster-50); color: var(--ink-900); border-radius: var(--r-lg) var(--r-lg) 0 0; box-shadow: var(--raised); }
+dialog.note-sheet[open] { animation: note-sheet-up 220ms var(--ease); }
+dialog.note-sheet::backdrop { background: rgba(30, 33, 27, 0.45); }
+.note-sheet-body { --sheet-pad: var(--s-4); min-height: 100%; display: grid; gap: var(--s-4); align-content: start; padding: 0 var(--sheet-pad) calc(var(--s-10) + env(safe-area-inset-bottom, 0px)); }
+.note-sheet-top { position: sticky; top: 0; z-index: 1; display: grid; margin-inline: calc(-1 * var(--sheet-pad)); padding: 0 var(--sheet-pad) var(--s-1); background: var(--plaster-50); }
+/* While a note is open the page behind holds still: the wheel over the dimmed side does not move it. */
+html:has(dialog.note-sheet[open]) { overflow: hidden; scrollbar-gutter: stable; }
+.note-sheet-handle { justify-self: center; display: grid; place-items: center; width: 64px; height: 28px; cursor: grab; touch-action: none; }
+.note-sheet-handle::before { content: ""; width: 36px; height: 4px; border-radius: var(--r-pill); background: var(--plaster-300); }
+.note-sheet-back { justify-self: start; appearance: none; border: 0; background: none; font: inherit; font-weight: 600; color: var(--ink-900); min-height: 44px; padding: 0 var(--s-3); margin-left: calc(-1 * var(--s-3)); border-radius: var(--r-pill); cursor: pointer; }
+.note-sheet-back:hover { background: var(--plaster-200); }
+/* Inside the sheet, one column and four text sizes: the title, the record,
+   body text (section headings too, in bold) and small text. */
+.note-column { display: grid; gap: var(--s-6); min-width: 0; }
+.note-top { display: grid; gap: var(--s-1); }
+.note-meta { font-size: var(--t-small); color: var(--ink-500); }
+.note-title { font-size: var(--t-h2); }
+.note-reading { display: grid; gap: var(--s-3); }
+.note-hint { font-size: var(--t-small); color: var(--ink-500); }
+.note-careful-hint { display: flex; gap: var(--s-2); align-items: baseline; font-size: var(--t-small); color: var(--ink-700); }
+.note-careful-hint svg { flex: none; align-self: center; }
+.note-section-title { font-family: var(--font-plain); font-size: var(--t-body); font-weight: 700; line-height: 1.4; }
+.note-sheet .ai-mark { font-size: var(--t-small); }
+.ai-box { display: grid; gap: var(--s-3); justify-items: start; padding: var(--s-4); border-radius: var(--r-md); background: var(--plaster-100); box-shadow: var(--line); }
+.ai-box-line { font-weight: 600; }
+.ai-box .ai-read { margin-top: 0; }
+.ai-box .ai-read:empty { display: none; }
+.ai-route { font-size: var(--t-small); color: var(--ink-700); }
+/* A finger-sized target on a small line: the margins give back the height, so the line keeps its rhythm. */
+.ai-route .link-button { display: inline-flex; align-items: center; min-height: 44px; margin-block: calc(-1 * var(--s-3)); padding-inline: var(--s-1); margin-inline: calc(-1 * var(--s-1)); }
+.note-asks { display: grid; gap: var(--s-2); }
+.ask-list { list-style: none; margin: 0; padding: 0; display: grid; }
+.ask-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3); align-items: start; padding: var(--s-3) 0; border-top: 1px solid var(--plaster-300); }
+.ask-row:last-child { border-bottom: 1px solid var(--plaster-300); }
+.ask-toggle { appearance: none; border: 0; cursor: pointer; font: inherit; font-size: var(--t-small); font-weight: 600; white-space: nowrap; min-height: 44px; margin-block: calc(-1 * var(--s-2)); padding: 0 var(--s-3); border-radius: var(--r-pill); background: transparent; color: var(--verdigris-700); box-shadow: inset 0 0 0 1.5px var(--verdigris-600); }
+.ask-toggle:hover { background: var(--verdigris-100); }
+.ask-toggle[aria-pressed="true"] { background: var(--verdigris-100); box-shadow: none; }
+.note-places { display: grid; }
+.place-row { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); min-height: 52px; padding: 0 var(--s-1); border-top: 1px solid var(--plaster-300); color: var(--ink-900); text-decoration: none; font-weight: 600; }
+.place-row:last-child { border-bottom: 1px solid var(--plaster-300); }
+/* Right after the questions the place row joins their list: one rule between them, not two with a gap. */
+.note-asks + .note-places { margin-top: calc(-1 * var(--s-6)); }
+.note-asks + .note-places .place-row:first-child { border-top: 0; }
+.place-row:hover { background: var(--plaster-100); }
+.place-row svg { flex: none; color: var(--verdigris-700); }
+.useful { display: grid; gap: var(--s-2); }
+.useful-answers { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.useful-answers .btn { min-height: 44px; }
+.useful-failed { font-size: var(--t-small); color: var(--ink-500); }
+.note-copy { justify-self: start; font-size: var(--t-small); min-height: 44px; color: var(--ink-700); }
+@keyframes note-sheet-up { from { transform: translateY(100%); } }
+@keyframes note-sheet-in { from { transform: translateX(100%); } }
+@media (width > 820px) {
+  dialog.note-sheet { inset: 0 0 0 auto; width: min(560px, 100vw); border-radius: 0; }
+  dialog.note-sheet[open] { animation-name: note-sheet-in; }
+  .note-sheet-handle { display: none; }
+  .note-sheet-body { --sheet-pad: var(--s-8); padding: 0 var(--sheet-pad) var(--s-10); }
+  .note-sheet-top { padding-top: var(--s-6); }
+}
+
+/* Consent sheet (online build). The note's own words are the only Newsreader in
+   it, and the two answers are one and the same button: neither leads. */
+.consent-sheet h2, .closing-sheet h2 { font-size: var(--t-h3); line-height: 1.25; }
+pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-record); font-size: 1.05rem; line-height: 1.6; background: var(--plaster-100); border-radius: var(--r-md); padding: var(--s-3) var(--s-4); max-height: 32vh; overflow: auto; }
+.consent-masked { font-size: var(--t-small); }
+.consent-small { font-size: var(--t-small); color: var(--ink-500); }
+.consent-choice, .closing-choice { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-3); }
+
+/* The closing question (online build): one card that opens one sheet. Nothing
+   in it is chosen for the reviewer, and the two answers are the same button. */
+.closing-card { max-width: 28rem; }
+.closing-open { appearance: none; border: 0; font: inherit; font-weight: 650; color: var(--ink-900); text-align: left; cursor: pointer; width: 100%; min-height: 56px; display: flex; gap: var(--s-3); align-items: center; justify-content: space-between; padding: var(--s-3) var(--s-4); border-radius: var(--r-lg); background: var(--plaster-50); box-shadow: 0 0 0 1.5px var(--verdigris-600); }
+.closing-open:hover { background: var(--verdigris-100); }
+.closing-open svg { flex: none; color: var(--verdigris-700); }
+.closing-sheet h2:focus { outline: none; }
+.closing-answers { border: 0; margin: 0; padding: 0; min-width: 0; display: grid; gap: var(--s-2); }
+.closing-answers legend { padding: 0; margin-bottom: var(--s-3); }
+.closing-answer { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: var(--s-3); align-items: center; min-height: 48px; padding: var(--s-2) var(--s-4); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: inset 0 0 0 1px var(--plaster-300); cursor: pointer; line-height: 1.35; }
+.closing-answer:hover { background: var(--plaster-100); }
+.closing-answer:has(input:checked) { background: var(--verdigris-100); box-shadow: inset 0 0 0 2px var(--verdigris-600); }
+.closing-answer input { width: 20px; height: 20px; margin: 0; accent-color: var(--verdigris-700); }
+.closing-why { gap: var(--s-2); }
+.closing-why label { font-weight: 650; }
+.closing-help { font-size: var(--t-small); color: var(--ink-500); }
+.closing-why textarea { width: 100%; min-height: 7.5rem; resize: vertical; font: inherit; line-height: 1.5; padding: var(--s-3); border-radius: var(--r-md); border: 1.5px solid var(--ink-500); background: var(--plaster-50); color: var(--ink-900); }
+.closing-why textarea:focus { border-color: var(--verdigris-600); outline: none; box-shadow: 0 0 0 3px var(--verdigris-100); }
+.closing-failed { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: center; }
+.closing-failed .error { flex: 1 1 16rem; }
+.closing-goes { font-size: var(--t-small); color: var(--ink-500); }
+/* After a note's questions: the next step, and where the name comes from. No card:
+   a rule above, like the name story's own. A phone gets the link to copy instead. */
+.next-step { display: grid; gap: var(--s-3); border-top: 1px solid var(--plaster-300); padding-top: var(--s-4); }
+.next-step > h2 { font-size: var(--t-h3); line-height: 1.25; }
+.next-desktop { display: inline-flex; gap: var(--s-2); align-items: center; min-height: 44px; font-weight: 600; text-underline-offset: 4px; }
+.next-desktop svg { flex: none; }
+.next-phone { display: none; gap: var(--s-2); justify-items: start; }
+.next-phone [role="status"] { overflow-wrap: anywhere; }
+.next-step .name-story { margin-top: var(--s-2); }
+@media (max-width: 767px) {
+  .next-desktop { display: none; }
+  .next-phone { display: grid; }
+}
+.about-never { font-size: var(--t-lead); line-height: 1.5; font-weight: 600; max-width: 60ch; }
+
+.name-story { display: grid; gap: var(--s-2); border-top: 1px solid var(--plaster-300); padding-top: var(--s-4); }
+.name-story h3 { font-size: var(--t-lead); line-height: 1.3; }
+.name-story-signature { display: flex; gap: var(--s-2); align-items: flex-end; font-size: var(--t-small); color: var(--ink-700); }
+.name-story-signature svg { flex: none; fill: var(--plaster-100); stroke: var(--ink-500); stroke-width: 1.5; }
+/* A2's still: the arch is the edge of this device, and the thread is the one
+   note's way out through its top. Only the thread and the note are verdigris. */
+.a2 { margin: 0; }
+.a2 svg { display: block; width: 100%; max-width: 360px; height: auto; margin-inline: auto; }
+.a2 text { font-family: var(--font-plain); font-size: 13px; fill: var(--ink-900); }
+.a2 .a2-place { fill: var(--ink-500); }
+.a2-arch { fill: var(--plaster-100); stroke: var(--ink-500); stroke-width: 1.5; }
+.a2-record { fill: none; stroke: var(--plaster-300); stroke-width: 3; stroke-linecap: round; }
+.a2-thread { fill: none; stroke: var(--verdigris-600); stroke-width: 2; stroke-linejoin: round; }
+.a2-note { fill: var(--verdigris-600); }
+.a2-server { fill: var(--ink-700); }
+.a2-berget { fill: var(--plaster-50); stroke: var(--ink-900); stroke-width: 1.5; }
+
+/* Save bar: control is always visible */
+.savebar { position: sticky; bottom: 0; background: var(--plaster-50); border-top: 1px solid var(--plaster-300); padding-bottom: env(safe-area-inset-bottom, 0px); z-index: 5; }
+.savebar .wrap { display: flex; align-items: center; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; min-height: 56px; font-size: var(--t-small); }
+.status { display: inline-flex; gap: var(--s-2); align-items: center; }
+.status svg { color: var(--verdigris-700); }
+.status[data-state="memory"] svg { color: var(--sinopia-600); }
+
+/* Footer */
+.footer { border-top: 1px solid var(--plaster-300); }
+.footer .wrap { padding-block: var(--s-6); display: flex; flex-wrap: wrap; gap: var(--s-4); justify-content: space-between; font-size: var(--t-small); color: var(--ink-500); }
+
+@media (max-width: 820px) {
+  .overview { grid-template-columns: minmax(0, 1fr); }
+  .timeline a { grid-template-columns: minmax(0, 1fr) auto; }
+  .timeline .date { grid-column: 1 / -1; }
+  .record { font-size: 1.12rem; }
+  main { padding-block: var(--s-6) var(--s-10); }
+  /* The bar says where a person's own record is. The made-up one is nowhere, so on
+     a small screen its bar waits at the end of the page. */
+  .savebar:has([data-state="demo"]) { position: static; }
+}
+
+@media (max-width: 560px) {
+  /* With a record the bar has no room for the language; Om has it. On the first
+     screen there is room, and that is where a newcomer chooses. */
+  nav[data-record] .language { display: none; }
+  .topbar .wrap { gap: var(--s-2); }
+  .topbar nav { gap: 0; }
+  .topbar nav a { padding: var(--s-2) 6px; }
+  .wordmark sup { display: none; }
+  /* With a record the bar also holds Kroppen; the footer still links to Om. */
+  nav[data-record] .nav-about { display: none; }
+  .dialog-body { padding: var(--s-4); }
+  pre.copy-text { max-height: 28vh; }
+  pre.consent-text { max-height: 26vh; font-size: 1rem; }
+  .ai-read .btn, .explain-review .btn, .explain-change input { min-height: 44px; }
+}
+
+/* The bar gives way to its own words and not to the window, so its room is
+   counted in rem: larger text needs more of it. First the wordmark's name goes.
+   The links that still have no room beside the mark stand on lines of their
+   own. The wide bar also holds Om and the language, so with a record it gives
+   way earlier; without one it has room to spare. */
+@container topbar (width <= 35rem) {
+  .topbar .wrap { flex-wrap: wrap; row-gap: 0; padding-block: var(--s-2); }
+  @media (width > 560px) {
+    .brand:has(+ nav[data-record]) .wordmark span { display: none; }
+  }
+}
+@media (max-width: 560px) {
+  @container topbar (width <= 23.125rem) {
+    .wordmark span { display: none; }
+  }
+}
+
+@media (max-height: 560px) {
+  .savebar { position: static; }
+}
+
+/* The explaining animations. Each plays once in the tab, on arrival or on a
+   press, each step 240-700 ms on --ease, with nothing that bounces, loops or
+   pulses. The normal style of every part is the still that ends it: an
+   animation only says where it starts, so with less motion the still is there
+   at once. Verdigris is the only accent that moves; ink and plaster are only
+   drawn or set in place. */
+
+/* B1, "Vad?": the dotted word lifts 4 px and stays lifted while it is open; the
+   sentence around it never moves. In the panel a copy of the word in the
+   record's type drops and crossfades into plain words, then the source arrives
+   with its own edge: solid for the glossary, double for a short form, dashed for AI. */
+.term[aria-expanded="true"] { translate: 0 -4px; }
+.b1-word { position: relative; }
+.b1-word::before { content: attr(data-word) / ""; position: absolute; left: 0; top: 0; font-family: var(--font-record); font-weight: 400; white-space: nowrap; color: var(--ink-900); opacity: 0; pointer-events: none; }
+.b1-source { padding-left: var(--s-2); border-left: 2px solid var(--verdigris-600); }
+.b1-source[data-source="short"] { border-left: 4px double var(--verdigris-600); }
+.b1-source[data-source="ai"] { border-left-style: dashed; }
+.term[data-b1="play"] { transition: translate 240ms var(--ease); }
+.explain[data-b1="play"] { transition: color 240ms var(--ease) 120ms; }
+@starting-style {
+  .explain[data-b1="play"] { color: transparent; }
+}
+[data-b1="play"] .b1-word::before { animation: b1-copy 240ms var(--ease) 120ms backwards; }
+.explain[data-b1="play"] > * + * { animation: b1-arrive 240ms var(--ease) 360ms backwards; }
+@keyframes b1-copy { from { opacity: 1; translate: 0 -4px; } to { opacity: 0; translate: 0 0; } }
+@keyframes b1-arrive { from { opacity: 0; } }
+
+/* A1, "Var?": on the demo's first arrival the chosen place's point appears, the
+   body turns to it by itself, the thread is drawn from the slot to the point
+   (400 ms, after 600 ms for the turn) and the ring settles once on the slot. */
+.atlas-draw { fill: none; stroke: #fff; stroke-width: 8; stroke-dasharray: 1 1; }
+[data-a1="play"] .atlas-thread[data-tone="chosen"] circle { animation: a1-point 240ms var(--ease) backwards; }
+[data-a1="play"] .atlas-draw { animation: a1-draw 400ms var(--ease) 840ms backwards; }
+[data-a1="play"] .atlas-slot[data-open="true"] { animation: a1-ring 300ms var(--ease) 1240ms backwards; }
+@keyframes a1-point { from { opacity: 0; } }
+@keyframes a1-draw { from { stroke-dashoffset: 1; } }
+@keyframes a1-ring {
+  from { box-shadow: 0 0 0 8px rgb(63 111 95 / 0), var(--line); }
+  to { box-shadow: 0 0 0 2px var(--verdigris-600), var(--line); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+  .atlas-slot[data-open="true"] { transform: none; }
+}
+
+/* Paper: only the chosen questions, the note titles and the dates. */
+@media print {
+  body { background: #fff; color: #000; font-size: 12pt; }
+  .topbar, .savebar, .footer, .demo-band, .no-print, .notice { display: none !important; }
+  /* Paper from the test build says so too; a sheet prints no background. */
+  .test-band { background: none; color: #000; border-bottom: 1px solid #999; }
+  main { padding: 0; }
+  .my-row { border-top: 1px solid #999; break-inside: avoid; }
+  .my-empty { display: none; }
+  .print-only { display: block !important; }
+  /* The note's date after its title, on the same line. */
+  .ask-about .print-only { display: inline !important; }
+  /* A place stays whole between sheets, or each of its notes does: a sentence on
+     a sheet of its own has lost its place and its date. A grid cannot do that,
+     and a shadow is drawn on the sheet before as well. */
+  .atlas-list { display: block; }
+  .atlas-slot[data-open] { margin-bottom: var(--s-4); border: 1px solid #999; box-shadow: none; transform: none; }
+  .atlas-slot[data-open="false"], .atlas-note { break-inside: avoid; }
+  .atlas-slot h2 { break-after: avoid; }
+}
+.print-only { display: none; }
+
+.invite-only-line { font-size: clamp(1.5rem, 4vw, 2.2rem); margin-top: var(--s-8, 4rem); max-width: 28ch; }
+
+/* Your own AI key (2026-12-07). One grid: sheets and pages pad 16 a side,
+   cards and panels 16 more, and route drawings are drawn at 1:1 inside it. */
+.route-box { width: 100%; }
+.route { display: block; overflow: visible; }
+.route text { font-family: var(--font-plain); font-size: 11px; fill: var(--ink-700); }
+.route .route-place { fill: var(--ink-500); }
+.route .route-destination { font-size: 12.5px; font-weight: 700; fill: var(--ink-900); }
+.route .route-encrypted { font-size: 10px; font-weight: 650; fill: var(--verdigris-700); }
+.route .a2-record { stroke-width: 2.5; }
+.route .a2-thread { stroke-linecap: round; }
+.route .a2-server { fill: var(--plaster-200); stroke: var(--ink-700); stroke-width: 1.5; }
+
+.ico { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.ico-lg { width: 24px; height: 24px; stroke-width: 1.5; }
+/* The hand is drawn on a 24-unit box, the other large icons on 16: the same
+   2.25 px line on screen, and thicker inside its 0.8 group to stay so. */
+.ico-hand { stroke-width: 2.25; }
+.ico-hand g { stroke-width: 2.8125; }
+
+/* Signal rows. The check and the info glyph both start 1.9 units into their
+   16-unit box, so -1.9 x 18/16 px puts the visible glyph on the text edge and
+   the text after every icon starts at the same x. */
+.signals { margin: 0; padding: 0; list-style: none; display: grid; gap: var(--s-2); }
+.signals li { display: flex; align-items: flex-start; gap: var(--s-2); font-size: 0.95rem; line-height: 1.4; }
+.signals .ico, .okline .ico { margin-left: -2.1375px; stroke-width: 2.2; }
+.signals .ico { margin-top: 2px; }
+.signals [data-tone="ours"] .ico { color: var(--verdigris-600); }
+.signals [data-tone="claim"] { color: var(--ink-700); }
+.signals [data-tone="claim"] .ico { color: var(--ink-500); }
+.signals [data-tone="info"] { color: var(--ink-700); }
+.signals [data-tone="info"] .ico { color: var(--ochre-600); stroke-width: 1.6; }
+.signals-group { display: grid; gap: var(--s-2); }
+.signals-group + .signals-group { padding-top: var(--s-3); border-top: 1px solid var(--plaster-200); }
+/* Sentence case and untracked. */
+.signals-head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-2); font-size: 0.88rem; font-weight: 700; color: var(--ink-700); }
+
+/* The three promises. Labels hang from the same top line, one line or two. */
+.promises { margin: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-2); padding: var(--s-3) var(--s-2); border-radius: var(--r-md); background: var(--verdigris-100); }
+.promises li { display: grid; justify-items: center; align-content: start; gap: 6px; text-align: center; font-size: 0.8rem; font-weight: 650; line-height: 1.25; color: var(--ink-900); text-wrap: balance; }
+.promises .ico { color: var(--verdigris-700); }
+
+.pick { display: grid; gap: var(--s-2); padding: var(--s-4); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: var(--line); text-align: left; color: inherit; font: inherit; border: 0; cursor: pointer; width: 100%; }
+.pick > * { min-width: 0; }
+.pick[data-first] { box-shadow: 0 0 0 2px var(--ink-900); }
+.pick:focus-visible { outline: 3px solid var(--verdigris-600); outline-offset: 2px; }
+.pick-head { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.pick-head h3 { font-size: 1.05rem; }
+.pick p { margin: 0; }
+.pick-meta { font-size: 0.85rem; color: var(--ink-500); }
+.pill[data-kind="ours"] { background: var(--verdigris-100); color: var(--verdigris-700); font-weight: 600; }
+.pill[data-kind="test"] { background: var(--ochre-100); color: var(--ink-900); font-weight: 600; }
+.choice-others { font-size: 0.95rem; color: var(--ink-700); margin: 0; }
+
+.chips { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+.chip { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 12px; border: 0; border-radius: var(--r-pill); background: var(--plaster-50); box-shadow: inset 0 0 0 1.5px var(--plaster-300); font: inherit; font-weight: 650; font-size: 0.92rem; color: var(--ink-900); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink-900); color: var(--plaster-50); box-shadow: none; }
+.dot-eu, .dot-out { width: 9px; height: 9px; border-radius: 50%; flex: none; display: inline-block; }
+.dot-eu { background: var(--verdigris-600); }
+.dot-out { background: var(--sinopia-600); }
+.chip[aria-pressed="true"] .dot-eu { background: #9fc4b3; }
+.key-legend { display: flex; flex-wrap: wrap; gap: var(--s-4); font-size: 0.82rem; color: var(--ink-500); margin: 0; }
+.key-legend span { display: inline-flex; align-items: center; gap: 6px; }
+
+.panel { display: grid; gap: var(--s-3); padding: var(--s-4); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: var(--line); }
+.panel > * { min-width: 0; }
+
+.key-block { display: grid; gap: var(--s-2); }
+.key-block label { font-weight: 700; font-size: 0.95rem; }
+.key-input { display: flex; gap: var(--s-2); }
+/* Geist Mono is for dates and counts only, so the key field uses the plain face. */
+.key-input input { flex: 1; min-width: 0; height: 48px; border: 0; border-radius: var(--r-md); box-shadow: inset 0 0 0 1.5px var(--ink-500); background: var(--plaster-50); padding: 0 var(--s-3); font-family: var(--font-plain); font-size: 0.95rem; letter-spacing: 0.04em; color: var(--ink-900); }
+.key-input[data-state="works"] input { box-shadow: inset 0 0 0 2px var(--verdigris-600); }
+.okline { display: flex; align-items: center; gap: var(--s-2); color: var(--verdigris-700); font-weight: 650; font-size: 0.95rem; margin: 0; }
+.key-status { margin: 0; font-size: 0.95rem; color: var(--ink-700); }
+.key-stored { display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: var(--line); }
+.key-page { display: grid; gap: var(--s-4); max-width: 560px; }
+
+/* Exactly what leaves the device, with masked numbers shown as dark bars. */
+.sent { display: grid; gap: var(--s-2); }
+.sent-label { font-size: 0.85rem; font-weight: 700; color: var(--ink-700); margin: 0; }
+.redact { display: inline-flex; align-items: center; vertical-align: 1px; background: var(--ink-900); color: var(--plaster-50); font-family: var(--font-plain); font-weight: 650; font-size: 0.78rem; line-height: 1.4; padding: 1px 7px; border-radius: 4px; white-space: nowrap; }
+.consent-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-2); font-size: var(--t-small); color: var(--ink-500); margin: 0; }
+
+/* Where the record lives, in the top bar of every build. */
+.saved-here { display: inline-flex; align-items: center; gap: 6px; font-size: 0.8rem; font-weight: 650; color: var(--verdigris-700); background: var(--verdigris-100); padding: 4px 10px 4px 8px; border-radius: var(--r-pill); white-space: nowrap; }
+.saved-here .ico { width: 14px; height: 14px; }
+.link-button { background: none; border: 0; padding: 0; font: inherit; color: var(--verdigris-700); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.pick-title { font-family: var(--font-plain); font-size: 1.05rem; font-weight: 700; color: var(--ink-900); }
+.pick-text { font-size: 0.95rem; line-height: 1.45; }
+.key-cost { margin: 0; font-size: var(--t-small); color: var(--ink-500); }
+.choice-sheet h2 { font-size: var(--t-h3); line-height: 1.25; }

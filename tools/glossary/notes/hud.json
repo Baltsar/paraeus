@@ -1,0 +1,168 @@
+[
+  {
+    "id": "hud-01",
+    "area": "hud",
+    "text": "Kontaktorsak: Återbesök för atopiskt eksem. Aktuellt: Sedan två veckor tilltagande klåda och rodnad i armbågsveck och knäveck, sämre sömn. Smörjer med mjukgörande två gånger dagligen men har slutat med hydrokortisonkräm sedan förra besöket. Status: Torr hud med lichenifiering i armbågsveck, spridda excoriationer, ingen sekundärinfektion. Bedömning: Uppbloss i atopisk dermatit, måttlig svårighetsgrad. Åtgärd: Återinsätt hydrokortison 1 % kräm två gånger dagligen i tio dagar, därefter underhåll två gånger per vecka. Fortsatt mjukgörande morgon och kväll, bad utan tvål. Information om förloppet och om att undvika ull direkt mot huden.",
+    "hardWords": [
+      "atopiskt eksem",
+      "lichenifiering",
+      "excoriationer",
+      "sekundärinfektion",
+      "Uppbloss",
+      "hydrokortisonkräm",
+      "mjukgörande",
+      "hydrokortison 1 % kräm",
+      "underhåll",
+      "svårighetsgrad"
+    ]
+  },
+  {
+    "id": "hud-02",
+    "area": "hud",
+    "text": "Kontaktorsak: Nydebuterade hudförändringar på båda armbågarna. Aktuellt: Fjällande, välavgränsade plack sedan fyra månader, lindrig klåda som är besvärlig vid dusch och vid byte av kläder. Inga ledsymtom, ingen nagelpåverkan. Tidigare behandlad med mjukgörande utan effekt. Status: Två erytematösa plack med silverskval i båda olecranon, storlek cirka 4 x 6 cm, ingen pustulering. Bedömning: Psoriasis vulgaris, lindrig till måttlig. Åtgärd: Kalcipotriol/betametason-salva en gång dagligen i fyra veckor, sedan uppehåll två veckor. Information om kroniskt förlopp och om att sol kan förbättra. Ny kontakt vid utbredning eller om ledbesvär tillkommer.",
+    "hardWords": [
+      "Fjällande",
+      "välavgränsade",
+      "plack",
+      "nagelpåverkan",
+      "erytematösa",
+      "silverskval",
+      "olecranon",
+      "pustulering",
+      "Psoriasis vulgaris",
+      "Kalcipotriol/betametason-salva",
+      "utbredning"
+    ]
+  },
+  {
+    "id": "hud-03",
+    "area": "hud",
+    "text": "Kontaktorsak: Kontroll av hudförändring i ansiktet. Aktuellt: Sedan ett år en liten knottra vid vänster näsvinge som emellanåt blöder lätt och inte läker. Ingen smärta. Solat mycket som ung, ingen tidigare hudcancer. Status: Pärlemoraktig papele, cirka 6 mm, med teleangiektasier och central ulceration. Ingen palpabel lymfkörtel på halsen. Bedömning: Misstänkt basalcellscancer. Åtgärd: Remiss till hudklinik för dermatoskopi och excision. Information om att basalcellscancer sällan sprids men bör avlägsnas. Patienten uppmanas höra av sig vid tillväxt eller förnyad blödning.",
+    "hardWords": [
+      "näsvinge",
+      "Pärlemoraktig papele",
+      "teleangiektasier",
+      "ulceration",
+      "palpabel lymfkörtel",
+      "basalcellscancer",
+      "dermatoskopi",
+      "excision",
+      "tillväxt"
+    ]
+  },
+  {
+    "id": "hud-04",
+    "area": "hud",
+    "text": "Kontaktorsak: Smärta och utslag på höger bröstkorg sedan tre dagar. Aktuellt: Först brännande smärta, därefter grupperade blåsor i bandform mellan två revben. Uttalad sömnstörning på grund av värken. Status: Grupperade vesikler på erytematös botten i ett dermatom från ryggraden mot sternum, ingen överskridning av mittlinjen. Afebril. Bedömning: Herpes zoster i thorakalt dermatom, inom behandlingsfönstret. Åtgärd: Valaciklovir 1000 mg tre gånger dagligen i sju dagar, paracetamol vid behov. Information om smittsamhet till personer utan genomgången vattkoppsinfektion, och om att postherpetisk neuralgi kan kvarstå.",
+    "hardWords": [
+      "grupperade",
+      "vesikler",
+      "erytematös botten",
+      "dermatom",
+      "sternum",
+      "mittlinjen",
+      "Afebril",
+      "Herpes zoster",
+      "thorakalt dermatom",
+      "behandlingsfönstret",
+      "Valaciklovir",
+      "vattkoppsinfektion",
+      "postherpetisk neuralgi"
+    ]
+  },
+  {
+    "id": "hud-05",
+    "area": "hud",
+    "text": "Kontaktorsak: Akne som inte blir bättre. Aktuellt: Artonåring med påverkat självförtroende, undviker simhall och fotboll. Har prövat bensoylperoxid i tre månader utan tillräcklig effekt. Status: Papulopustulösa förändringar över panna, kinder och haka, ett fåtal noduli på ryggen, viss ärrbildning. Bedömning: Måttlig akne med risk för permanenta ärr. Åtgärd: Påbörja doxycyklin 100 mg dagligen i tre månader i kombination med adapalenkräm på kvällen. Torka inte ut huden, använd oljefri solskyddsfaktor. Uppföljning om åtta veckor för utvärdering, eventuellt remiss till hudläkare för isotretinoin.",
+    "hardWords": [
+      "Papulopustulösa",
+      "noduli",
+      "ärrbildning",
+      "bensoylperoxid",
+      "doxycyklin",
+      "adapalenkräm",
+      "oljefri solskyddsfaktor",
+      "isotretinoin",
+      "utvärdering"
+    ]
+  },
+  {
+    "id": "hud-06",
+    "area": "hud",
+    "text": "Kontaktorsak: Återkommande eksem på händer. Aktuellt: Undersköterska som tvättar händerna många gånger per arbetspass. Torr, sprucken hud mellan fingrarna och på handryggen, värst efter helger. Status: Hyperkeratotiska, fissurerade förändringar på båda handryggarna, enstaka rhagader, ingen vesikulering. Bedömning: Irritativt handeksem, möjligen med inslag av allergisk kontakteksem. Åtgärd: Mjukgörande efter varje handtvätt, kortisonkräm grupp II på kvällen i två veckor. Råd om handskar utan latex och om fuktcreme på jobbet. Epikutantest planeras vid utebliven förbättring.",
+    "hardWords": [
+      "Hyperkeratotiska",
+      "fissurerade",
+      "rhagader",
+      "vesikulering",
+      "Irritativt handeksem",
+      "allergisk kontakteksem",
+      "kortisonkräm grupp II",
+      "Epikutantest",
+      "fuktcreme"
+    ]
+  },
+  {
+    "id": "hud-07",
+    "area": "hud",
+    "text": "Kontaktorsak: Plötsliga nässelutslag. Aktuellt: Sedan två dygn återkommande rodnader och kraftig klåda över bålen, varar några timmar och flyttar sig. Ingen svullnad i mun eller svalg, inga andningsbesvär. Misstänkt utlösare är nytt preparat mot magkatarr. Status: Urticariella element över buken och ryggen, dermografism. Inga angioödem, ingen stridor. Bedömning: Akut urtikaria, sannolikt läkemedelsutlöst. Åtgärd: Sätt ut det misstänkta preparatet. Cetirizin 10 mg morgon och kväll i tio dagar, kort kur prednisolon om besvären tilltar. Sök akut vid svullnad i ansikte eller hals.",
+    "hardWords": [
+      "Urticariella element",
+      "dermografism",
+      "angioödem",
+      "stridor",
+      "urtikaria",
+      "läkemedelsutlöst",
+      "Cetirizin",
+      "prednisolon",
+      "magkatarr"
+    ]
+  },
+  {
+    "id": "hud-08",
+    "area": "hud",
+    "text": "Kontaktorsak: Klåda och fjällning mellan tårna. Aktuellt: Diabetiker som haft besvär sedan i somras, blir inte av med det trots egenvård. Status: Makeration och fjällning i fjärde interdigitalrummet på båda fötterna, naglarna på stortån något missfärgade och förtjockade. Ingen rodnad utbredd över foten, inga sår. Bedömning: Tinea pedis, möjligen med nagelengagemang. Åtgärd: Terbinafinhydroklorid 1 % kräm två gånger dagligen i fyra veckor, torka noga mellan tårna efter dusch. Svampodling från nagel om naglarna inte förbättras. God fotsock och skobyte dagligen rekommenderas.",
+    "hardWords": [
+      "fjällning",
+      "Makeration",
+      "interdigitalrummet",
+      "missfärgade",
+      "nagelengagemang",
+      "Tinea pedis",
+      "Terbinafinhydroklorid",
+      "Svampodling",
+      "fotsock"
+    ]
+  },
+  {
+    "id": "hud-09",
+    "area": "hud",
+    "text": "Kontaktorsak: Kontroll av leverfläck på vaden. Aktuellt: Patienten har noterat att fläcken blivit mörkare och oregelbunden sedan i vintras. Ingen klåda eller blödning. Tidigare ljus hud, flera solbrännor i ungdomen, inga melanom i släkten. Status: Asymmetrisk pigmentering cirka 9 mm med otydlig gräns och flera färgskiftningar, inte palpabel. Bedömning: Atypiskt nevus, melanom kan inte uteslutas. Åtgärd: Remiss till hudklinik med förtur för dermatoskopi och excision med marginal. Patienten informeras om att solskydd är viktigt framöver och om att återkomma vid förändring.",
+    "hardWords": [
+      "leverfläck",
+      "Asymmetrisk pigmentering",
+      "melanom",
+      "Atypiskt nevus",
+      "dermatoskopi",
+      "excision",
+      "färgskiftningar",
+      "solbrännor"
+    ]
+  },
+  {
+    "id": "hud-10",
+    "area": "hud",
+    "text": "Kontaktorsak: Sår på vänster underben som inte läker. Aktuellt: Fyra månader gammalt sår, rikligt med vätska, ödem i foten på kvällen. Kompression har inte använts trots tidigare råd. Status: Ytligt, orent sår cirka 3 cm ovan malleolen med fibrinbeläggning, omgivande hyperpigmentering och eksem. Fotpulsar kännbara, inga tecken på infektion. Bedömning: Venöst bensår. Åtgärd: Kompressionslindning, rengöring med koksalt, hydrokolloidförband. Sårvårdsmottagning kontaktas. Skicka ankel-arm-index för att utesluta arteriell komponent innan hård kompression. Viktkontroll och högläge rekommenderas.",
+    "hardWords": [
+      "malleolen",
+      "fibrinbeläggning",
+      "hyperpigmentering",
+      "Venöst bensår",
+      "Kompressionslindning",
+      "hydrokolloidförband",
+      "ankel-arm-index",
+      "arteriell komponent",
+      "högläge"
+    ]
+  }
+]

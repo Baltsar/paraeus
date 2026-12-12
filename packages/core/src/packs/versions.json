@@ -1,0 +1,17 @@
+{
+  "health-sv": {
+    "version": "0.5.0",
+    "drafts": "74ac24c3006d6273d511841bb25b2660e54b20289f51b4b95a53d9b05609983d",
+    "ledger": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "short-forms-sv": {
+    "version": "0.2.0",
+    "drafts": "f537c1f10b64e4364e98c747c940a7c45494cfc431771ae781df7abf0defbb3a",
+    "ledger": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "care-sv": {
+    "version": "0.1.1",
+    "drafts": "ba4210e59ead527eea46f6ced8392759f66884ec975f97cee62322414f011689",
+    "ledger": "ce03487da80313c19aa034972853a2209b50003843e662fb678d62f6b7293c55"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "name": "paraeus",
+  "version": "0.0.0",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "packageManager": "pnpm@10.32.1",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p packages/core && tsc --noEmit -p packages/cli && tsc --noEmit -p apps/web && tsc --noEmit -p apps/web/e2e && tsc --noEmit -p apps/web/eval && tsc --noEmit -p apps/web/api",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "eval": "vitest run --config vitest.eval.config.ts",
+    "e2e": "pnpm --filter @paraeus/web build && pnpm --filter @paraeus/web exec playwright test",
+    "online:build": "PARAEUS_BUILD=online pnpm --filter @paraeus/web exec vite build --outDir dist-online",
+    "mvp": "PARAEUS_BUILD=local pnpm --filter @paraeus/web exec vite build --outDir dist-local && pnpm --filter @paraeus/web exec vite preview --outDir dist-local --port 4174 --strictPort --bypass-lock"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "eslint": "^9.0.0",
+    "typescript": "^5.0.0",
+    "typescript-eslint": "^8.0.0",
+    "vitest": "^3.0.0"
+  }
+}

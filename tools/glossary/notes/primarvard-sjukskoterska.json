@@ -1,0 +1,62 @@
+[
+  {
+    "id": "primarvard-sjukskoterska-01",
+    "area": "primarvard-sjukskoterska",
+    "text": "Mottagning på BVC: fyramånaderskontroll. Allmänt: Sover bra, ammas helt, äter ungefär var tredje timme. Inga magproblem. Tillväxten följer sin kurva, vikt 6 480 gram, längd 62 cm, huvudomfång 41 cm. Undersökning: Hud och slemhinnor normala, fontanellen mjuk, höftlederna stabila, inga asymmetrier i hudveck. Vaccination mot difteri, stelkramp, kikhosta, polio, Hib och hepatit B given i vänster lår, tolererad utan reaktion. Föräldrarna informerade om smakportioner från sex månader och om att barnet ska ligga på mage när det är vaket. Ny kontakt vid feber över 38 grader, minskad urinmängd eller slöhet. Nästa besök vid fem månader.",
+    "hardWords": ["BVC", "fyramånaderskontroll", "Tillväxten", "kurva", "huvudomfång", "fontanellen", "höftlederna", "asymmetrier", "Hib", "hepatit B", "smakportioner", "slöhet"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-02",
+    "area": "primarvard-sjukskoterska",
+    "text": "Astmamottagning. Kontroll av inhalationsteknik och egenkontroll. Patienten använder Pulmicort via Turbuhaler morgon och kväll samt Ventoline vid behov. Vid genomgång: ingen anspänning före inandning, svag inandning, ingen kvarhållning av andan. PEF morgon 380, kväll 420, variation 10 procent. SpO2 97 procent, andningsfrekvens 14. Korrigerad teknik demonstreras med spacer och munstycke. Råd om att skölja munnen efter inhalationssteroider för att undvika svamp i munnen. Dagbok med morgon- och kvällsvärde fortsätter två veckor. Handlingplan skriven tillsammans med patienten. Återbesök om en månad.",
+    "hardWords": ["inhalationsteknik", "egenkontroll", "Pulmicort", "Turbuhaler", "Ventoline", "anspänning", "kvarhållning av andan", "PEF", "andningsfrekvens", "spacer", "inhalationssteroider", "Handlingplan"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-03",
+    "area": "primarvard-sjukskoterska",
+    "text": "Hemsjukvård: omläggning av bensår. Såret på vänster underben har funnits i fem månader, mäter 3x4 cm, rikligt med fibrinbeläggning, ingen purulent sekretion. Fotpulsarna känns svaga, ankel-arm-index 0,7, varför kompression inte läggs på utan kontakt tas med läkare. Rengöring med koksalt, hydrokolloidförband, byte två gånger i veckan. Huden runt såret är torr och fjällande, mjukgörande kräm ordineras. Rekommenderat att vila med benet i högläge. Matintaget kontrolleras och extra protein rekommenderas. Såret fotograferas för jämförelse. Ny bedömning om två veckor eller vid ökad rodnad och värme.",
+    "hardWords": ["Hemsjukvård", "omläggning", "bensår", "fibrinbeläggning", "purulent sekretion", "Fotpulsarna", "ankel-arm-index", "kompression", "koksalt", "hydrokolloidförband", "fjällande", "högläge"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-04",
+    "area": "primarvard-sjukskoterska",
+    "text": "Blodtrycksmottagning. Kom för kontroll av blodtrycket på grund av tidigare förhöjda värden. Vila tio minuter, lämplig manschettstorlek, tre mätningar med en minuts intervall. Medelvärde 152/94, puls 72. Ingen yrsel vid uppresning. Hemmamätning ordinerad, två morgnar och två kvällar i veckan under fyra veckor, protokoll medföljer. Råd om salt, alkohol och motion. Patienten röker och erbjuds stöd att sluta. Prov på kalium, kreatinin, HbA1c och lipider beställt inför läkarbesök. Informerad om att mätningen ska göras sittande med stödd rygg och armen i hjärthöjd. Återbesök hos sjuksköterska om tre veckor för genomgång av protokollet.",
+    "hardWords": ["manschettstorlek", "Medelvärde", "uppresning", "Hemmamätning", "protokoll", "kreatinin", "HbA1c", "lipider", "hjärthöjd"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-05",
+    "area": "primarvard-sjukskoterska",
+    "text": "Telefonrådgivning. Förälder beskriver barn, tre år, med feber 39,2 sedan två dagar, ont i höger öra, gråter på natten, äter sämre men dricker bra. Ingen stel nacke, inga utslag, inga andningsbesvär. Inga kända allergier. Råd: Alvedon suppositorium 250 mg, högst fyra gånger per dygn, rikligt med dryck och vila. Bedömning via telefon: misstänkt akut öroninflammation, behöver undersökas inom tjugofyra timmar. Tid bokad på mottagningen i morgon förmiddag. Ring direkt vid slöhet, nackstelhet, andningspåverkan eller om barnet slutar dricka. Information om att feber i sig inte är farlig och att febernedsättande läkemedel inte botar infektionen.",
+    "hardWords": ["Telefonrådgivning", "suppositorium", "Alvedon", "dygn", "öroninflammation", "slöhet", "nackstelhet", "andningspåverkan", "febernedsättande"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-06",
+    "area": "primarvard-sjukskoterska",
+    "text": "Fotkontroll vid diabetes. Inspektion av båda fötterna: torr hud, förhårdnader under stortån, inga sår, inga rodnader, naglarna klippta rakt. Känsel testad med monofilament på fem punkter, nedsatt på höger stortå. Vibrationssinne kontrollerat med stämgaffel, nedsatt distalt. Fotpulsar svaga på båda sidor. Riktlinje: patienten ska inte gå barfota, kontrollera fötterna dagligen med spegel och smörja med fuktighetskräm, men inte mellan tårna. Remiss till fotterapeut för borttagning av förhårdnader och för inlägg. Information om att söka direkt vid sår som inte läker. Årskontroll hos läkare bokad.",
+    "hardWords": ["förhårdnader", "monofilament", "Vibrationssinne", "stämgaffel", "distalt", "Fotpulsar", "fotterapeut", "inlägg", "fuktighetskräm"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-07",
+    "area": "primarvard-sjukskoterska",
+    "text": "Preventivmedelsrådgivning. Kvinna 24 år, önskar långtidsverkande preventivmedel. Ingen graviditet, inga tromboser i släkten, migrän utan aura, blodtryck 118/72, BMI 22. Informerad om p-stav och hormonspiral, för- och nackdelar, blödningsmönster och biverkningar som humörpåverkan och akne. Val: p-stav i vänster överarm, insatt efter negativt graviditetstest. Information om att skyddet gäller direkt, att staven tas bort efter tre år och att den inte skyddar mot könssjukdomar. Råd om kondom vid ny partner. Chlamydiaprov taget på patientens begäran. Återbesök vid besvär eller vid byte.",
+    "hardWords": ["Preventivmedelsrådgivning", "långtidsverkande", "tromboser", "aura", "p-stav", "hormonspiral", "blödningsmönster", "humörpåverkan", "akne", "könssjukdomar", "Chlamydiaprov"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-08",
+    "area": "primarvard-sjukskoterska",
+    "text": "Hembesök för läkemedelsgenomgång. Patienten bor ensam och har hemtjänst morgon och kväll. Aptiten är nedsatt, viktnedgång fyra kilo på ett halvår. Tar nio läkemedel, bland annat Waran, Metoprolol, Furosemid, Oxascand och Alvedon. Blodtryck 108/64 sittande och 96/60 stående, vilket talar för ortostatism och fallrisk. Blodsocker 5,4. Patienten har ramlat två gånger i badrummet. Åtgärd: läkemedelslistan uppdaterad och skickad till vårdcentralen för läkaröversyn, särskilt sömnmedlet och blodtrycksmedicinen. Halkskydd i badrummet och nattlampa sätts in. Information till hemtjänsten om att påminna om vätska. Uppföljning om två veckor.",
+    "hardWords": ["läkemedelsgenomgång", "hemtjänst", "viktnedgång", "Waran", "Oxascand", "ortostatism", "fallrisk", "läkaröversyn", "Halkskydd", "sömnmedlet", "blodtrycksmedicinen"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-09",
+    "area": "primarvard-sjukskoterska",
+    "text": "Öronspolning. Besvär med lockkänsla och nedsatt hörsel i höger öra sedan tre veckor, använder bomullspinne dagligen. Otoskopi: vaxpropp som täcker trumhinnan, ingen rodnad, ingen sekretion. Spolning med kroppstempererat vatten, proppen avlägsnas i bitar. Efterkontroll: trumhinnan hel och rörlig, hörseln upplevs klart bättre. Råd att inte använda bomullspinne i hörselgången och att använda vaxlösande droppar vid återkommande besvär. Ingen smärta och ingen yrsel efter ingreppet. Ny kontakt vid lockkänsla som kvarstår eller vid smärta.",
+    "hardWords": ["Öronspolning", "lockkänsla", "bomullspinne", "Otoskopi", "vaxpropp", "trumhinnan", "sekretion", "Efterkontroll", "hörselgången", "vaxlösande"]
+  },
+  {
+    "id": "primarvard-sjukskoterska-10",
+    "area": "primarvard-sjukskoterska",
+    "text": "Rökavvänjningsmottagning. Man 54 år, rökt sedan tonåren, tjugo cigaretter dagligen. Motiverad att sluta, har försökt två gånger tidigare med nikotinplåster. Spirometri: FEV1 68 procent av förväntat värde, FEV1/kvot 0,62, vilket talar för lindrig luftvägsobstruktion. Inget reversibilitetstest gjort ännu. Kolmonoxid i utandningsluft 18 ppm. Samtal om abstinens, triggers och om nikotinsubstitution eller Champix. Läkemedlet kräver provsvar och uppföljning. Slutdatum satt om tre veckor. Veckovis telefonkontakt i sex veckor, därefter uppföljning på mottagningen. Information om att risken för återfall är störst under första månaden.",
+    "hardWords": ["Rökavvänjningsmottagning", "nikotinplåster", "Spirometri", "FEV1", "luftvägsobstruktion", "reversibilitetstest", "Kolmonoxid", "utandningsluft", "abstinens", "nikotinsubstitution", "Champix", "återfall"]
+  }
+]

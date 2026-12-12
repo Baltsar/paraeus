@@ -1,0 +1,23 @@
+Anamnes :: Samtalsbeskrivning av patientens sjukdomshistoria
+Tryckande smärta :: En känsla av tryck eller tyngd i bröstområdet
+Utstrålning :: Att en känsla eller smärta sprider sig till andra kroppsdelar
+Hypertoni :: Högt blodtryck
+Hereditet :: Att en sjukdom finns i familjen
+Status :: Undersökning av patientens nuvarande fysiska tillstånd
+AT opåverkad :: Att andningsförmågan är normal
+BT :: Blodtryck
+SpO2 :: Mätt syre i blodet
+Cor :: Hjärtats rytm
+Pulm :: Lungornas tillstånd
+Buk :: Magregionen
+EKG :: Ett prov som visar hjärtats elektriska aktivitet
+Sinusrytm :: En normal och regelbunden hjärtrytm
+ST-sänkning :: En förändring i ett EKG som kan tyda på hjärtpåverkan
+Trop T :: Ett blodprov som mäter hjärtmuskelns skada
+Misstänkt NSTEMI/instabil angina :: Misstanke om en typ av hjärtinfarkt eller bröstsmärta
+DD :: Differentialdiagnoser, det vill säga möjliga diagnoser
+Lungemboli :: En blodpropp i lungartärerna
+Aortadissektion :: Ett brott i hjärtats huvudartärs vägg
+ASA :: Ett läkemedel som används för att minska blodproppar
+Nitroglycerin sublingualt :: Ett läkemedel som tas under tungan för att lindra bröstsmärta
+Telemetri :: Kontinuerlig övervakning av kroppens funktion

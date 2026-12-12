@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Paraeus share image</title>
+    <!-- The share image for the door, rendered by og.mjs to apps/web/public/door/og.png.
+         Paths are relative to this file, so it renders from a checkout without a server. -->
+    <style>
+      @font-face {
+        font-family: "Atkinson Hyperlegible Next";
+        src: url("../../apps/web/public/fonts/atkinson-hyperlegible-next.woff2") format("woff2");
+        font-weight: 200 800;
+      }
+      @font-face {
+        font-family: "Newsreader";
+        src: url("../../apps/web/public/fonts/newsreader.woff2") format("woff2");
+        font-weight: 200 800;
+      }
+      html, body { margin: 0; }
+      .card {
+        position: relative;
+        width: 1200px;
+        height: 630px;
+        overflow: hidden;
+        background: #9a4b33;
+        color: #f7f7f2;
+        font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
+      }
+      .fig { position: absolute; left: 50%; top: 24px; height: 1040px; transform: translateX(-50%); }
+      .tl { position: absolute; left: 56px; top: 48px; display: flex; flex-direction: column; gap: 40px; }
+      .mark { display: flex; align-items: center; gap: 12px; }
+      .name { font-family: "Newsreader", Georgia, serif; font-size: 28px; }
+      .big { margin: 0; font-weight: 400; font-size: 92px; line-height: .95; letter-spacing: -.045em; }
+      .br { position: absolute; right: 56px; bottom: 56px; }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <img class="fig" src="../../apps/web/public/door/stills/12.webp" alt="" />
+      <div class="tl">
+        <div class="mark"><img src="../../apps/web/public/brand/paraeus-mark.svg" alt="" width="28" height="36" /><span class="name">Paraeus</span></div>
+        <p class="big">Din kropp.</p>
+      </div>
+      <p class="big br">Din data.</p>
+    </div>
+  </body>
+</html>

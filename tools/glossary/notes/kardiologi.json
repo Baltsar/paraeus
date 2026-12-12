@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kardiologi-01",
+    "area": "kardiologi",
+    "text": "Bröstsmärta och svettningar sedan en timme, inkom med ambulans. EKG visar ST-höjning i II, III och aVF, motsvarande inferior vägg, med spegelvänd ST-sänkning i aVL. Blodtryck 92/58, puls 48, bradykardi. Bedömning: Akut inferior hjärtinfarkt med påverkan på cirkulationen. Åtgärd: PCI-larm, patienten går direkt till kranskärlslabb. Acetylsalicylsyra 300 mg, Tikagrelor 180 mg, Heparin enligt schema och syrgas vid behov. Smärtlindring. Kanyl satt, blodprov för troponin och elektrolyter. Ingen nitroglycerin på grund av lågt blodtryck. Övervakning med telemetri och pacemakerberedskap.",
+    "hardWords": ["ST-höjning", "inferior vägg", "spegelvänd ST-sänkning", "bradykardi", "hjärtinfarkt", "PCI-larm", "kranskärlslabb", "Tikagrelor", "telemetri", "pacemakerberedskap", "troponin"]
+  },
+  {
+    "id": "kardiologi-02",
+    "area": "kardiologi",
+    "text": "Försämring av hjärtsvikt. Ökad andfåddhet, ortopné och sömn med tre kuddar, viktuppgång fyra kilo på tio dagar. Status: AF 24, SpO2 91, BT 104/66, puls 102 och oregelbunden, kalla extremiteter, basala rassel upp till skulderbladen. NT-proBNP 6800. EKG visar förmaksflimmer med snabb frekvens. Ekokardiografi: EF 25 procent och dilaterad vänsterkammare. Bedömning: Akut hjärtsvikt med låg ejektionsfraktion och samtidigt förmaksflimmer. Åtgärd: Intravenös Furosemid, syrgas, vätskerestriktion och försiktig återinsättning av betablockad efter stabilisering. Daglig vikt och vätskebalans. Remiss till hjärtsviktsmottagning.",
+    "hardWords": ["ortopné", "extremiteter", "basala rassel", "NT-proBNP", "förmaksflimmer", "Ekokardiografi", "ejektionsfraktion", "betablockad", "vätskebalans", "hjärtsviktsmottagning"]
+  },
+  {
+    "id": "kardiologi-03",
+    "area": "kardiologi",
+    "text": "Kontroll av förmaksflimmer. Har känt hjärtklappning och trötthet, ingen bröstsmärta och ingen svimning. Status: Puls 96 oregelbunden, BT 132/78, inga tecken till hjärtsvikt och inga ödem. EKG: förmaksflimmer med frekvens 96 och normal QRS-bredd. Ekokardiografi visar normal vänsterkammarfunktion och lätt dilaterad vänster förmak. CHA2DS2-VASc 2 poäng. Bedömning: Förmaksflimmer utan betydande symptom, indikation för antikoagulation. Åtgärd: Eliquis 5 mg två gånger dagligen. Frekvensreglering med Metoprolol 50 mg morgon och kväll. Information om blödningsrisk och om att inte avbryta behandlingen utan kontakt. Återbesök om tre månader.",
+    "hardWords": ["hjärtklappning", "QRS-bredd", "vänsterkammarfunktion", "vänster förmak", "CHA2DS2-VASc", "antikoagulation", "Eliquis", "Frekvensreglering", "blödningsrisk"]
+  },
+  {
+    "id": "kardiologi-04",
+    "area": "kardiologi",
+    "text": "Utredning av blåsljud. Patienten har känt andfåddhet vid ansträngning och yrsel vid snabb uppresning, ingen synkope. Status: Systoliskt blåsljud över aortaklaffen med utstrålning mot halsen, puls 76, BT 128/74. Ekokardiografi: aortaklaffen förkalkad med reducerad rörlighet, medelgradient 42 mmHg, klaffarea 0,9 cm2 och EF 55 procent. Bedömning: Medelsvår till svår aortastenos. Åtgärd: Remiss till hjärtkirurgi för bedömning av klaffbyte, TAVI övervägs beroende på riskprofil. Information om att undvika kraftig ansträngning tills bedömningen är gjord. Kontroll av njurfunktion och blodvärde inför eventuellt ingrepp.",
+    "hardWords": ["blåsljud", "synkope", "aortaklaffen", "förkalkad", "medelgradient", "klaffarea", "aortastenos", "klaffbyte", "TAVI", "riskprofil"]
+  },
+  {
+    "id": "kardiologi-05",
+    "area": "kardiologi",
+    "text": "Bradykardiutredning. Patienten har haft två svimningar utan föregående varning, EKG visar sinusbradykardi 38 slag per minut och intermittenta pauser över tre sekunder. Holter bekräftar pauser nattetid. Inga tecken till ischemi och ingen familjär belastning. Bedömning: Symtomgivande sinusknutedysfunktion, indikation för pacemaker. Åtgärd: Planeras för implantation av tvåkammerpacemaker. Preoperativt tas blodprov, EKG och kontroll av antikoagulantia. Information om ingreppet, risk för pneumothorax och om att köra bil först efter en vecka. Kontroll på pacemakermottagning efter en månad, därefter årligen. Patienten får pacemakerkort.",
+    "hardWords": ["Bradykardiutredning", "sinusbradykardi", "intermittenta pauser", "Holter", "ischemi", "sinusknutedysfunktion", "tvåkammerpacemaker", "antikoagulantia", "pneumothorax", "pacemakermottagning"]
+  },
+  {
+    "id": "kardiologi-06",
+    "area": "kardiologi",
+    "text": "Feber i tre veckor, frossa, trötthet och viktnedgång. Genomgick aortaklaffoperation med mekanisk protes för fem år sedan. Status: Temp 38,9, förändrat blåsljud över aorta, petekier i munslemhinnan och palpabel splenomegali. Blododlingar tagna tre gånger visar tillväxt av streptokocker. CRP 140, LPK 13, Hb 98. Ekokardiografi visar vegetation på protesen och inga abscesser. Bedömning: Protesendokardit. Åtgärd: Intravenös penicillin kombinerat med aminoglykosid enligt infektionsläkares ordination, sex veckors behandling. Kontroll av njurfunktion och blodvärde. Kontakt med thoraxkirurgi angående möjlig revision. Patienten inlagd på infektionsklinik.",
+    "hardWords": ["frossa", "mekanisk protes", "petekier", "palpabel splenomegali", "Blododlingar", "streptokocker", "vegetation", "Protesendokardit", "aminoglykosid", "thoraxkirurgi", "revision"]
+  },
+  {
+    "id": "kardiologi-07",
+    "area": "kardiologi",
+    "text": "Blodtrycket ligger kvar på 168/100 trots tre läkemedel i full dos, inklusive ett diuretikum. Ingen yrsel och inga bröstsmärtor. Status: BT 172/98 i båda armarna, puls 84, inga ödem och normala pulsar i ljumskarna. Prov: kalium 3,1, natrium 139, kreatinin 88 och förhöjd aldosteron-renin-kvot. Njurultraljud utan stenos. Bedömning: Misstänkt primär hyperaldosteronism, sekundär hypertoni. Åtgärd: Justering av läkemedel, spironolakton tilläggs efter provsvar. Remiss till endokrinmottagning, saltrestriktion och information om att mäta hemma. Uppföljning av kalium efter två veckor på grund av risk för hyperkalemi.",
+    "hardWords": ["diuretikum", "aldosteron-renin-kvot", "Njurultraljud", "stenos", "hyperaldosteronism", "sekundär hypertoni", "spironolakton", "endokrinmottagning", "saltrestriktion", "hyperkalemi"]
+  },
+  {
+    "id": "kardiologi-08",
+    "area": "kardiologi",
+    "text": "Bröstsmärta sedan tre dagar, skarp, värre vid djupandning och när patienten ligger ner, lindras sittande och framåtlutad. Feber 37,9 och ingen hosta. Status: Perikardiellt skrapljud över vänster bröstkorgskant, BT 124/76, puls 96. EKG visar utbredda ST-höjningar med konkav form, ingen spegelbild och PR-sänkning. Troponin lätt förhöjt, CRP 78. Ekokardiografi utan vätska i perikardiet. Bedömning: Akut perikardit, sannolikt virusutlöst. Åtgärd: Ibuprofen i hög dos samt Kolkicin i tre månader, magskydd ordinerat. Råd om att undvika fysisk ansträngning i sex veckor. Återbesök vid feber över 38, andnöd eller kraftigare smärta.",
+    "hardWords": ["Perikardiellt skrapljud", "ST-höjningar", "konkav form", "spegelbild", "PR-sänkning", "perikardit", "Kolkicin", "magskydd", "perikardiet", "virusutlöst"]
+  },
+  {
+    "id": "kardiologi-09",
+    "area": "kardiologi",
+    "text": "Upplevde plötslig svimning under promenad och vaknade snabbt. EKG vid ankomst visar sinusrytm med QTc 520 ms och tidigare genomgången hjärtinfarkt med ärr i framväggen. Ekokardiografi: EF 30 procent. Telemetri under vårdtiden fångar tre kortvariga kammartakykardier. Ingen bröstsmärta i dag. Bedömning: Nedsatt vänsterkammarfunktion med icke-hållbar kammartakykardi och hög risk för plötslig död. Åtgärd: Planeras för ICD, information om att enheten kan avge stöt vid arytmi och om körförbud den första månaden. Läkemedel: betablockerare i hög dos. Remiss till arytmimottagning och psykosocialt stöd. Anhöriga informerade.",
+    "hardWords": ["QTc", "ärr i framväggen", "Telemetri", "kammartakykardier", "icke-hållbar", "ICD", "arytmi", "körförbud", "arytmimottagning", "psykosocialt stöd"]
+  },
+  {
+    "id": "kardiologi-10",
+    "area": "kardiologi",
+    "text": "Kontroll sex veckor efter hjärtinfarkt. Genomgick PCI med stent i vänster kranskärl. Mår bra, ingen angina och går tre kilometer dagligen. Status: BT 128/76, puls 64, inga rassel och inga ödem. EKG visar sinusrytm utan nya ischemiska förändringar. Ekokardiografi: EF 48 procent, lätt nedsatt. Blodprov: LDL 1,8, Hb 142, kreatinin 84. Bedömning: Stabil efter inferior infarkt med god funktion. Åtgärd: Fortsätter Tikagrelor i tolv månader, livslång Acetylsalicylsyra, betablockerare och statin i hög dos. Deltar i hjärtrehabilitering med konditionsträning två gånger i veckan. Rökstopp uppnått och hjälp med kosten. Kontroll om ett år med lipidstatus.",
+    "hardWords": ["PCI", "stent", "kranskärl", "angina", "ischemiska förändringar", "inferior infarkt", "Tikagrelor", "statin", "hjärtrehabilitering", "lipidstatus"]
+  }
+]

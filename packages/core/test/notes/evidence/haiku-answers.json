@@ -1,0 +1,2664 @@
+[
+ {
+  "id": "n01",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "årskontroll",
+    "explain": "En regelbunden kontroll som görs en gång om året."
+   },
+   {
+    "word": "yrsel",
+    "explain": "Känsla av att man är yr eller att allt snurrar."
+   },
+   {
+    "word": "bröstsmärtebesvär",
+    "explain": "Besvär i form av smärta i bröstet."
+   },
+   {
+    "word": "hypertoni",
+    "explain": "Högt blodtryck."
+   },
+   {
+    "word": "typ 2-diabetes",
+    "explain": "Den vanligaste formen av sockersjuka, där kroppen inte hanterar blodsockret på rätt sätt."
+   },
+   {
+    "word": "Enalapril",
+    "explain": "Ett läkemedel som sänker blodtrycket."
+   },
+   {
+    "word": "Metformin",
+    "explain": "Ett läkemedel som används mot sockersjuka."
+   },
+   {
+    "word": "mg",
+    "explain": "Förkortning för milligram, en mängd av ett läkemedel."
+   },
+   {
+    "word": "x",
+    "explain": "Betyder antal gånger per dag, till exempel två gånger."
+   },
+   {
+    "word": "BT",
+    "explain": "Förkortning för blodtryck."
+   },
+   {
+    "word": "Egenmätt",
+    "explain": "Mätt av personen själv, till exempel hemma."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "BMI",
+    "explain": "Kroppsmasseindex, ett mått som räknas fram från vikt och längd."
+   },
+   {
+    "word": "reg",
+    "explain": "Förkortning för regelbunden, alltså en jämn rytm."
+   },
+   {
+    "word": "Cor",
+    "explain": "Latin för hjärta, används som förkortning för hjärtundersökningen."
+   },
+   {
+    "word": "toner",
+    "explain": "Hjärtljud som läkaren lyssnar efter med stetoskop."
+   },
+   {
+    "word": "bi-ljud",
+    "explain": "Extra ljud i hjärtat som kan tyda på fel i hjärtklaffarna."
+   },
+   {
+    "word": "Pulm",
+    "explain": "Förkortning för lungorna, används om lungundersökningen."
+   },
+   {
+    "word": "andningsljud",
+    "explain": "Ljud från lungorna när man andas, som läkaren lyssnar på."
+   },
+   {
+    "word": "bilat",
+    "explain": "Förkortning för bilateralt, det vill säga på båda sidor."
+   },
+   {
+    "word": "Fotstatus",
+    "explain": "Undersökning av fötterna."
+   },
+   {
+    "word": "monofilamenttest",
+    "explain": "Test där man känner med en tunn tråd om man kan känna beröring i foten."
+   },
+   {
+    "word": "palpabla",
+    "explain": "Sådant som går att känna med fingrarna."
+   },
+   {
+    "word": "Provsvar",
+    "explain": "Resultat från blodprover eller andra undersökningar."
+   },
+   {
+    "word": "HbA1c",
+    "explain": "Ett långtidsmått på blodsockret, som visar hur det varit under ungefär tre månader."
+   },
+   {
+    "word": "mmol/mol",
+    "explain": "Enhet som används för att ange HbA1c."
+   },
+   {
+    "word": "Kreatinin",
+    "explain": "Ett ämne i blodet som visar hur väl njurarna fungerar."
+   },
+   {
+    "word": "eGFR",
+    "explain": "Ett mått på hur väl njurarna filtrerar blodet."
+   },
+   {
+    "word": "LDL",
+    "explain": "Det så kallade dåliga kolesterolet."
+   },
+   {
+    "word": "U-albumin/kreatinin",
+    "explain": "Ett urinprov som visar om njurarna släpper igenom protein."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "långtidssocker",
+    "explain": "Blodsocker mätt över en längre tid, till exempel med HbA1c."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "Remiss",
+    "explain": "Ett skriftligt förslag från en vårdgivare till en annan om fortsatt vård."
+   },
+   {
+    "word": "diabetessjuksköterska",
+    "explain": "Sjuksköterska som specialiserat sig på att hjälpa personer med diabetes."
+   },
+   {
+    "word": "Livsstilsråd",
+    "explain": "Råd om kost, motion och andra vanor."
+   },
+   {
+    "word": "Atorvastatin",
+    "explain": "Ett läkemedel som sänker kolesterolet."
+   },
+   {
+    "word": "v",
+    "explain": "Förkortning för veckor."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "Inga yrsel- eller bröstsmärtebesvär",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Mår bra",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Något ökad törst senaste månaden",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Egenmätt BT hemma 135-145/85",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "BT 148/88",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "puls 72 reg",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Vikt 94 kg, BMI 29",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Cor: rena toner, inga bi-ljud",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Pulm: normalt andningsljud bilat",
+    "place": "lungor",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Fotstatus: normal känsel vid monofilamenttest, palpabla pulsar",
+    "place": "fötter",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "HbA1c 58 mmol/mol (tidigare 52)",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Kreatinin 84, eGFR 85",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "LDL 3,1",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "U-albumin/kreatinin normalt",
+    "place": "njurar",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Hypertoni ej helt välinställd",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Diabetes med måttligt förhöjt långtidssocker",
+    "place": null,
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n02",
+  "terms": [
+   {
+    "word": "Telefonrådgivning",
+    "explain": "Vård som ges per telefon, utan att patienten träffar någon på plats."
+   },
+   {
+    "word": "dygn",
+    "explain": "Ett dygn är 24 timmar."
+   },
+   {
+    "word": "djupandning",
+    "explain": "Att andas djupt in."
+   },
+   {
+    "word": "Saturation",
+    "explain": "Ett mått på hur mycket syre blodet bär, ofta mätt med en liten clips på fingret."
+   },
+   {
+    "word": "ej",
+    "explain": "Betyder inte, eller inte alls."
+   },
+   {
+    "word": "upphostning",
+    "explain": "Slem eller annat som man hostar upp från luftvägarna."
+   },
+   {
+    "word": "läkemedel",
+    "explain": "Medicin."
+   },
+   {
+    "word": "luftvägsinfektion",
+    "explain": "Infektion i andningsvägarna, till exempel i lungorna."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Vårdpersonalens bedömning av vad det kan vara."
+   },
+   {
+    "word": "läkarbedömning",
+    "explain": "Att en läkare undersöker och bedömer patienten."
+   },
+   {
+    "word": "SBAR",
+    "explain": "Ett sätt att strukturera information i vården: situation, bakgrund, bedömning och förslag."
+   },
+   {
+    "word": "triage",
+    "explain": "Bedömning av hur bråttom det är att få vård."
+   },
+   {
+    "word": "prioritet",
+    "explain": "Hur bråttom det är att ta hand om ärendet."
+   },
+   {
+    "word": "gul",
+    "explain": "Färgkod som används i triage för medelbrådskande ärenden."
+   },
+   {
+    "word": "pneumoni",
+    "explain": "Lunginflammation."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "Paracetamol",
+    "explain": "Ett vanligt smärtlindrande och febernedsättande läkemedel."
+   },
+   {
+    "word": "g/dygn",
+    "explain": "Mängd per dygn, angiven i gram."
+   },
+   {
+    "word": "1177",
+    "explain": "Sjukvårdsrådgivningens telefonnummer i Sverige."
+   },
+   {
+    "word": "tilltagande",
+    "explain": "Som blir mer och mer."
+   },
+   {
+    "word": "andnöd",
+    "explain": "Känslan av att det är svårt att få luft."
+   },
+   {
+    "word": "förvirring",
+    "explain": "Att man är omtöckad och inte tänker klart."
+   },
+   {
+    "word": "Instruerad",
+    "explain": "Har fått en anvisning om vad som ska göras."
+   },
+   {
+    "word": "Återkoppling",
+    "explain": "Att man hör av sig igen med besked."
+   },
+   {
+    "word": "kl",
+    "explain": "Förkortning för klockan."
+   },
+   {
+    "word": "h",
+    "explain": "Förkortning för timmar."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "hosta sedan 5 dygn",
+    "place": "luftvägarna",
+    "about": "patienten"
+   },
+   {
+    "quote": "nu även feber 38,6",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "ont vid djupandning på vänster sida",
+    "place": "vänster sida av bröstkorgen",
+    "about": "patienten"
+   },
+   {
+    "quote": "Ingen andnöd i vila",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Ingen blodig upphostning",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Saturation ej mätbar via telefon",
+    "place": null,
+    "about": "annat"
+   },
+   {
+    "quote": "Tidigare frisk",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "ej rökare",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Använder inga läkemedel",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Misstänkt nedre luftvägsinfektion",
+    "place": "nedre luftvägarna",
+    "about": "patienten"
+   },
+   {
+    "quote": "Patienten har ej tidigare haft pneumoni",
+    "place": null,
+    "about": "nekat"
+   }
+  ]
+ },
+ {
+  "id": "n03",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "pga",
+    "explain": "Förkortning för på grund av."
+   },
+   {
+    "word": "tryckande",
+    "explain": "Känns som ett tryck eller en tyngd."
+   },
+   {
+    "word": "utstrålning",
+    "explain": "Att smärtan sprider sig till andra delar av kroppen."
+   },
+   {
+    "word": "Illamående",
+    "explain": "Känslan av att man ska kräkas."
+   },
+   {
+    "word": "kallsvettning",
+    "explain": "Att man svettas kallt, ofta ett tecken på att kroppen är under stark påfrestning."
+   },
+   {
+    "word": "Debut",
+    "explain": "Starten av besvären."
+   },
+   {
+    "word": "Hypertoni",
+    "explain": "Högt blodtryck."
+   },
+   {
+    "word": "kranskärlssjukdom",
+    "explain": "Sjukdom i de blodkärl som försörjer hjärtat med blod."
+   },
+   {
+    "word": "Hereditet",
+    "explain": "Om en sjukdom förekommer i släkten."
+   },
+   {
+    "word": "hjärtinfarkt",
+    "explain": "Hjärtattack, när en del av hjärtat inte får tillräckligt med blod."
+   },
+   {
+    "word": "AT",
+    "explain": "Förkortning för allmäntillstånd, hur patienten allmänt ser ut och mår."
+   },
+   {
+    "word": "opåverkad",
+    "explain": "Ser inte sjuk eller påverkad ut."
+   },
+   {
+    "word": "BT",
+    "explain": "Förkortning för blodtryck."
+   },
+   {
+    "word": "SpO2",
+    "explain": "Mått på hur mycket syre blodet bär, i procent."
+   },
+   {
+    "word": "syrgas",
+    "explain": "Syre som ges genom slang eller mask."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "Cor",
+    "explain": "Latin för hjärta, används om hjärtundersökningen."
+   },
+   {
+    "word": "blåsljud",
+    "explain": "Extra ljud i hjärtat som kan tyda på ett fel i hjärtklaffarna."
+   },
+   {
+    "word": "Pulm",
+    "explain": "Förkortning för lungorna, används om lungundersökningen."
+   },
+   {
+    "word": "ua",
+    "explain": "Förkortning för utan anmärkning, alltså normalt."
+   },
+   {
+    "word": "Buk",
+    "explain": "Buken, magen."
+   },
+   {
+    "word": "oöm",
+    "explain": "Inte öm eller ont vid tryck."
+   },
+   {
+    "word": "EKG",
+    "explain": "Elektrokardiogram, en registrering av hjärtats elektriska aktivitet."
+   },
+   {
+    "word": "sinusrytm",
+    "explain": "Normal hjärtrytm som styrs av hjärtats naturliga startpunkt."
+   },
+   {
+    "word": "ST-sänkning",
+    "explain": "Förändring i EKG-kurvan som kan tyda på att hjärtmuskeln får för lite syre."
+   },
+   {
+    "word": "V4-V6",
+    "explain": "Namn på de elektroder som sitter på bröstet vid ett EKG."
+   },
+   {
+    "word": "ST-höjningar",
+    "explain": "Tydliga förändringar uppåt i EKG-kurvan som är en allvarlig varningssignal."
+   },
+   {
+    "word": "Trop T",
+    "explain": "Ett protein som läcker ut i blodet när hjärtmuskeln skadas, och som mäts i blodprov."
+   },
+   {
+    "word": "ng/L",
+    "explain": "Enhet för koncentration, nanogram per liter."
+   },
+   {
+    "word": "upprepas",
+    "explain": "Görs igen."
+   },
+   {
+    "word": "NSTEMI",
+    "explain": "En typ av hjärtinfarkt som inte syns tydligt på EKG."
+   },
+   {
+    "word": "instabil angina",
+    "explain": "Kärlkramp som är oförutsägbar och kan leda till hjärtinfarkt."
+   },
+   {
+    "word": "DD",
+    "explain": "Förkortning för differentialdiagnos, andra möjliga orsaker till besvären."
+   },
+   {
+    "word": "lungemboli",
+    "explain": "En blodpropp i lungornas blodkärl."
+   },
+   {
+    "word": "aortadissektion",
+    "explain": "En spricka i kroppens största blodkärl, aorta."
+   },
+   {
+    "word": "ASA",
+    "explain": "Acetylsalicylsyra, ett läkemedel som gör blodet mindre benäget att levra sig."
+   },
+   {
+    "word": "mg",
+    "explain": "Förkortning för milligram, en mängd av ett läkemedel."
+   },
+   {
+    "word": "po",
+    "explain": "Förkortning för att ta medicinen genom munnen."
+   },
+   {
+    "word": "Nitroglycerin",
+    "explain": "Ett läkemedel som vidgar blodkärlen och ges vid bröstsmärta."
+   },
+   {
+    "word": "sublingualt",
+    "explain": "Under tungan."
+   },
+   {
+    "word": "Inläggs",
+    "explain": "Läggs in på sjukhus."
+   },
+   {
+    "word": "hjärtavdelning",
+    "explain": "Avdelning på sjukhus för patienter med hjärtproblem."
+   },
+   {
+    "word": "telemetri",
+    "explain": "Kontinuerlig övervakning av hjärtrytmen."
+   },
+   {
+    "word": "Kardiologkonsult",
+    "explain": "Samtal med en hjärtspecialist för att få råd."
+   },
+   {
+    "word": "beställd",
+    "explain": "Begärd eller bokad."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "tryckande smärta centralt i bröstet sedan 2 h",
+    "place": "bröstet",
+    "about": "patienten"
+   },
+   {
+    "quote": "utstrålning mot vänster arm och käke",
+    "place": "vänster arm och käke",
+    "about": "patienten"
+   },
+   {
+    "quote": "Illamående, kallsvettning",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Hypertoni",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "ingen känd kranskärlssjukdom",
+    "place": "kranskärl",
+    "about": "nekat"
+   },
+   {
+    "quote": "Hereditet för hjärtinfarkt (far, 61 år)",
+    "place": null,
+    "about": "släkting"
+   },
+   {
+    "quote": "BT 162/94",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "puls 88",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "SpO2 97 % utan syrgas",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Cor: regelbunden rytm, inga blåsljud",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Pulm: ua",
+    "place": "lungor",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Buk: mjuk, oöm",
+    "place": "buken",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "EKG: sinusrytm",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "ST-sänkning 1 mm V4-V6",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "inga ST-höjningar",
+    "place": "hjärta",
+    "about": "nekat"
+   },
+   {
+    "quote": "Trop T 18 ng/L",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "Misstänkt NSTEMI/instabil angina",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "DD lungemboli",
+    "place": "lungor",
+    "about": "annat"
+   },
+   {
+    "quote": "aortadissektion mindre sannolikt",
+    "place": "aorta",
+    "about": "annat"
+   }
+  ]
+ },
+ {
+  "id": "n04",
+  "terms": [
+   {
+    "word": "Undersökning",
+    "explain": "En medicinsk bildundersökning av kroppen."
+   },
+   {
+    "word": "DT",
+    "explain": "Förkortning för datortomografi, en röntgenbaserad bildundersökning gjord med dator."
+   },
+   {
+    "word": "buk",
+    "explain": "Buken, magen."
+   },
+   {
+    "word": "intravenös",
+    "explain": "Att något ges via en ven, direkt i blodet."
+   },
+   {
+    "word": "kontrast",
+    "explain": "Ett ämne som ges för att blodkärl och organ ska synas tydligare på bilden."
+   },
+   {
+    "word": "portavenös fas",
+    "explain": "Ett skede i undersökningen när kontrastämnet har nått blodkärlen från tarmarna till levern."
+   },
+   {
+    "word": "Remisshänvisning",
+    "explain": "Skriftlig förfrågan från en vårdgivare till en annan."
+   },
+   {
+    "word": "fossa",
+    "explain": "Ett grunt område eller en grop, här i den nedre högra delen av buken."
+   },
+   {
+    "word": "CRP",
+    "explain": "Ett blodprov som visar hur mycket inflammation det finns i kroppen."
+   },
+   {
+    "word": "appendicit",
+    "explain": "Blindtarmsinflammation."
+   },
+   {
+    "word": "Jämförelse",
+    "explain": "Om det finns tidigare undersökningar att jämföra med."
+   },
+   {
+    "word": "Fynd",
+    "explain": "Det som syns på bilderna."
+   },
+   {
+    "word": "Appendix",
+    "explain": "Blindtarmen."
+   },
+   {
+    "word": "uppsvälld",
+    "explain": "Blivit större än normalt."
+   },
+   {
+    "word": "fettinfiltration",
+    "explain": "Att fett har trängt in i vävnaden runt ett organ, ofta vid inflammation."
+   },
+   {
+    "word": "lymfkörtlar",
+    "explain": "Små körtlar i kroppen som är en del av immunförsvaret."
+   },
+   {
+    "word": "ileocekalt",
+    "explain": "Vid övergången mellan tunntarm och tjocktarm, där blindtarmen börjar."
+   },
+   {
+    "word": "reaktiva",
+    "explain": "Förstorade för att kroppen reagerar på något, ofta en infektion."
+   },
+   {
+    "word": "fri luft",
+    "explain": "Luft utanför tarmen i buken, ett tecken på att tarmen har ett hål."
+   },
+   {
+    "word": "abscess",
+    "explain": "En infektion med en samling pus eller vätska."
+   },
+   {
+    "word": "appendikolit",
+    "explain": "En hård klump i blindtarmen."
+   },
+   {
+    "word": "Lever",
+    "explain": "Kroppens största körtel, som bland annat renar blodet."
+   },
+   {
+    "word": "gallvägar",
+    "explain": "Gångarna som för galla från levern och gallblåsan till tarmen."
+   },
+   {
+    "word": "pankreas",
+    "explain": "Bukspottkörteln."
+   },
+   {
+    "word": "mjälte",
+    "explain": "Organ på vänster sida i buken som hör till immunförsvaret."
+   },
+   {
+    "word": "njurar",
+    "explain": "Organ som renar blodet och bildar urin."
+   },
+   {
+    "word": "anmärkning",
+    "explain": "Något onormalt som behöver påpekas."
+   },
+   {
+    "word": "cystisk förändring",
+    "explain": "En förändring där en vätskefylld säck har bildats i organet."
+   },
+   {
+    "word": "förenlig med",
+    "explain": "Stämmer överens med."
+   },
+   {
+    "word": "cysta",
+    "explain": "En vätskefylld säck i kroppen."
+   },
+   {
+    "word": "Bosniak I",
+    "explain": "En klassificering av njurcystor, där klass I är helt ofarlig."
+   },
+   {
+    "word": "Uterus",
+    "explain": "Livmodern."
+   },
+   {
+    "word": "adnexa",
+    "explain": "Äggstockarna och äggledarna."
+   },
+   {
+    "word": "påtaglig patologi",
+    "explain": "Något tydligt sjukligt."
+   },
+   {
+    "word": "vätskansamlingar",
+    "explain": "Vätska som har samlats på ett ställe i kroppen."
+   },
+   {
+    "word": "lilla bäckenet",
+    "explain": "Den nedre delen av buken, nära underlivet."
+   },
+   {
+    "word": "Slutsats",
+    "explain": "Sammanfattning av det viktigaste i undersökningen."
+   },
+   {
+    "word": "perforation",
+    "explain": "Ett hål i tarmväggen."
+   },
+   {
+    "word": "Bifynd",
+    "explain": "Något annat som hittas men som inte var skälet till undersökningen."
+   },
+   {
+    "word": "Njurcysta",
+    "explain": "En vätskefylld säck i njuren."
+   },
+   {
+    "word": "uppföljning",
+    "explain": "Fortsatt kontroll över tid."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "Appendix är uppsvälld, 11 mm i diameter, med förtjockad vägg och omgivande fettinfiltration",
+    "place": "blindtarmen",
+    "about": "patienten"
+   },
+   {
+    "quote": "Enstaka lymfkörtlar ileocekalt, upp till 9 mm, bedöms reaktiva",
+    "place": "buken",
+    "about": "patienten"
+   },
+   {
+    "quote": "Ingen fri luft",
+    "place": "buken",
+    "about": "nekat"
+   },
+   {
+    "quote": "Ingen abscess",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "En appendikolit ses i basen",
+    "place": "blindtarmen",
+    "about": "patienten"
+   },
+   {
+    "quote": "cystisk förändring 12 mm i vänster njure",
+    "place": "vänster njure",
+    "about": "patienten"
+   },
+   {
+    "quote": "Lever, gallvägar, pankreas, mjälte och njurar utan anmärkning",
+    "place": "lever, gallvägar, bukspottkörtel, mjälte och njurar",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Uterus och adnexa utan påtaglig patologi",
+    "place": "livmoder och äggstockar",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Inga fria vätskansamlingar i lilla bäckenet",
+    "place": "lilla bäckenet",
+    "about": "nekat"
+   },
+   {
+    "quote": "Akut appendicit utan perforation",
+    "place": "blindtarmen",
+    "about": "patienten"
+   },
+   {
+    "quote": "Njurcysta",
+    "place": "njure",
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n05",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "vridtrauma",
+    "explain": "En skada som uppstår när leden vrids snabbt eller för långt."
+   },
+   {
+    "word": "låsning",
+    "explain": "Känslan att leden fastnar och inte går att röra fritt."
+   },
+   {
+    "word": "instabilitet",
+    "explain": "Känslan att knät viker sig eller inte håller."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "Hydrops",
+    "explain": "Vätska i ett ledutrymme, ofta märkbar som svullnad."
+   },
+   {
+    "word": "ROM",
+    "explain": "Rörelseomfång, hur långt leden kan böjas och sträckas."
+   },
+   {
+    "word": "extension",
+    "explain": "Att räta ut leden."
+   },
+   {
+    "word": "Lachman",
+    "explain": "Ett test för att se om korsbandet i knät fungerar."
+   },
+   {
+    "word": "främre lådfenomen",
+    "explain": "Ett test där man kontrollerar om underbenet går att dra framåt i förhållande till lårbenet."
+   },
+   {
+    "word": "neg",
+    "explain": "Förkortning för negativ, alltså inget fynd vid testet."
+   },
+   {
+    "word": "McMurray",
+    "explain": "Ett test för att kontrollera menisken, en broskskiva i knät."
+   },
+   {
+    "word": "positiv",
+    "explain": "Att testet gav ett fynd som kan tyda på skada."
+   },
+   {
+    "word": "medialt",
+    "explain": "På insidan av kroppen, här insidan av knät."
+   },
+   {
+    "word": "ledspringan",
+    "explain": "Utrymmet mellan benändarna i leden."
+   },
+   {
+    "word": "kollateralligamentskada",
+    "explain": "Skada på ett av de band som sitter på sidorna av knät."
+   },
+   {
+    "word": "Neurovaskulärt intakt",
+    "explain": "Nerver och blodkärl i benet fungerar som de ska."
+   },
+   {
+    "word": "Rtg",
+    "explain": "Förkortning för röntgen."
+   },
+   {
+    "word": "ua",
+    "explain": "Förkortning för utan anmärkning, alltså normalt."
+   },
+   {
+    "word": "fraktur",
+    "explain": "Ett benbrott."
+   },
+   {
+    "word": "meniskskada",
+    "explain": "Skada på menisken, en broskskiva i knät."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "MR",
+    "explain": "Förkortning för magnetresonanstomografi, en bildundersökning med magnetisk teknik."
+   },
+   {
+    "word": "Remiss",
+    "explain": "Ett skriftligt förslag från en vårdgivare till en annan om fortsatt vård."
+   },
+   {
+    "word": "fysioterapi",
+    "explain": "Sjukgymnastik, träning och behandling för rörelseproblem."
+   },
+   {
+    "word": "avlastande",
+    "explain": "Som minskar belastningen på något."
+   },
+   {
+    "word": "kryckor",
+    "explain": "Hjälpmedel som man använder för att gå med mindre belastning på benet."
+   },
+   {
+    "word": "Återbesök",
+    "explain": "Ett nytt besök hos vården för uppföljning."
+   },
+   {
+    "word": "ställningstagande",
+    "explain": "Ett beslut om vad som ska göras."
+   },
+   {
+    "word": "artroskopi",
+    "explain": "Titthålskirurgi där man undersöker och behandlar en led med en liten kamera."
+   },
+   {
+    "word": "meniskresektion",
+    "explain": "Att ta bort en skadad del av menisken."
+   },
+   {
+    "word": "sutur",
+    "explain": "Att sy ihop en skada."
+   },
+   {
+    "word": "Sjukskrivning",
+    "explain": "Intyg om att man inte kan arbeta under en tid."
+   },
+   {
+    "word": "v",
+    "explain": "Förkortning för veckor."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "vridtrauma höger knä vid fotboll för 3 v sedan",
+    "place": "höger knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "Omedelbar svullnad",
+    "place": "höger knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "upplevt låsning vid sträckning",
+    "place": "höger knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "Kan belasta men känner instabilitet i trappor",
+    "place": "knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "Hydrops +",
+    "place": "knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "ROM 10-110 grader",
+    "place": "knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "smärtsam extension",
+    "place": "knä",
+    "about": "patienten"
+   },
+   {
+    "quote": "Lachman negativ, främre lådfenomen neg",
+    "place": "knä",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "McMurray positiv medialt",
+    "place": "knä, insidan",
+    "about": "patienten"
+   },
+   {
+    "quote": "ömhet över mediala ledspringan",
+    "place": "knä, insidan",
+    "about": "patienten"
+   },
+   {
+    "quote": "Inga tecken på kollateralligamentskada",
+    "place": "knä",
+    "about": "nekat"
+   },
+   {
+    "quote": "Neurovaskulärt intakt",
+    "place": "höger ben",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Rtg: ua, ingen fraktur",
+    "place": "knä",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Misstänkt medial meniskskada",
+    "place": "knä",
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n06",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "förmaksflimmer",
+    "explain": "En oregelbunden och ofta snabb hjärtrytm som startar i hjärtats övre kammare, förmaken."
+   },
+   {
+    "word": "paroxysmalt",
+    "explain": "Att sjukdomen kommer och går i episoder, inte finns hela tiden."
+   },
+   {
+    "word": "Återbesök",
+    "explain": "Ett nytt besök hos vården för uppföljning."
+   },
+   {
+    "word": "Apixaban",
+    "explain": "Ett blodförtunnande läkemedel som minskar risken för blodproppar."
+   },
+   {
+    "word": "episoder",
+    "explain": "Enstaka tillfällen då besvären uppstår."
+   },
+   {
+    "word": "hjärtklappning",
+    "explain": "Känslan att hjärtat slår hårt, snabbt eller oregelbundet."
+   },
+   {
+    "word": "varaktighet",
+    "explain": "Hur länge något varar."
+   },
+   {
+    "word": "självterminerande",
+    "explain": "Att det går över av sig själv."
+   },
+   {
+    "word": "synkope",
+    "explain": "Att man svimmar."
+   },
+   {
+    "word": "NYHA",
+    "explain": "En skala som beskriver hur mycket hjärtsjukdomen begränsar vardagen, från I (lindrigast) till IV."
+   },
+   {
+    "word": "ansträngning",
+    "explain": "Fysisk aktivitet som gör att man blir trött eller andfådd."
+   },
+   {
+    "word": "blödningsbenägenhet",
+    "explain": "Att man lätt blöder eller får blåmärken."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "Puls",
+    "explain": "Antal hjärtslag per minut."
+   },
+   {
+    "word": "BT",
+    "explain": "Förkortning för blodtryck."
+   },
+   {
+    "word": "Cor",
+    "explain": "Latin för hjärta, används om hjärtundersökningen."
+   },
+   {
+    "word": "rytmisk",
+    "explain": "Att hjärtslagen följer ett jämnt mönster."
+   },
+   {
+    "word": "blåsljud",
+    "explain": "Extra ljud i hjärtat som kan tyda på ett fel i hjärtklaffarna."
+   },
+   {
+    "word": "perifera",
+    "explain": "Längre ut i kroppen, till exempel i händer och fötter."
+   },
+   {
+    "word": "ödem",
+    "explain": "Svullnad orsakad av att vätska samlats i vävnaden."
+   },
+   {
+    "word": "EKG",
+    "explain": "Elektrokardiogram, en registrering av hjärtats elektriska aktivitet."
+   },
+   {
+    "word": "sinusrytm",
+    "explain": "Normal hjärtrytm som styrs av hjärtats naturliga startpunkt."
+   },
+   {
+    "word": "PQ",
+    "explain": "Tiden det tar för hjärtslagets signal att gå från förmaken till kamrarna, mätt i EKG."
+   },
+   {
+    "word": "ms",
+    "explain": "Förkortning för millisekunder, tusendelar av en sekund."
+   },
+   {
+    "word": "QRS",
+    "explain": "Den del av EKG-kurvan som visar att hjärtkamrarna drar ihop sig."
+   },
+   {
+    "word": "Ekokardiografi",
+    "explain": "Ultraljud av hjärtat för att se hur det fungerar och ser ut."
+   },
+   {
+    "word": "LVEF",
+    "explain": "Hur stor andel av blodet i vänster hjärtkammare som pumpas ut vid varje slag, i procent."
+   },
+   {
+    "word": "LA-volym",
+    "explain": "Storleken på vänster förmak, mätt i volym."
+   },
+   {
+    "word": "ml/m2",
+    "explain": "Enhet för volym i förhållande till kroppsyta, milliliter per kvadratmeter."
+   },
+   {
+    "word": "förstorad",
+    "explain": "Större än normalt."
+   },
+   {
+    "word": "signifikant",
+    "explain": "Tillräckligt stor eller tydlig för att ha betydelse."
+   },
+   {
+    "word": "klaffsjukdom",
+    "explain": "Sjukdom i hjärtats klaffar, som styr blodflödet."
+   },
+   {
+    "word": "Långtids-EKG",
+    "explain": "Ett EKG som registreras under en längre tid, här i sju dygn."
+   },
+   {
+    "word": "FF",
+    "explain": "Förkortning för förmaksflimmer."
+   },
+   {
+    "word": "börda",
+    "explain": "Hur stor andel av tiden man har flimmer."
+   },
+   {
+    "word": "episod",
+    "explain": "Ett enskilt tillfälle då besvären uppstår."
+   },
+   {
+    "word": "paus",
+    "explain": "Ett uppehåll i hjärtslagen."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "CHA2DS2-VASc",
+    "explain": "Ett poängsystem som visar hur stor risken för stroke är vid förmaksflimmer."
+   },
+   {
+    "word": "Symtomgivande",
+    "explain": "Att det ger besvär."
+   },
+   {
+    "word": "frekvenskontroll",
+    "explain": "Att hålla hjärtats slagtakt under kontroll."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "Metoprolol",
+    "explain": "Ett läkemedel som saktar ner hjärtrytmen."
+   },
+   {
+    "word": "ablation",
+    "explain": "Behandling där små delar av hjärtat bränns eller fryses för att stoppa felaktiga signaler."
+   },
+   {
+    "word": "avvakta",
+    "explain": "Att vänta och se hur det utvecklar sig."
+   },
+   {
+    "word": "Kontroll",
+    "explain": "Ett nytt besök för att följa upp."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "känd paroxysmalt förmaksflimmer sedan 2023",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "Upplever 1-2 episoder per månad av hjärtklappning, varaktighet 20-60 min, självterminerande",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "Ingen synkope",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Lätt trötthet vid ansträngning",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Ingen blödningsbenägenhet",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Puls 64 reg, BT 128/76",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Cor: rytmisk, inga blåsljud",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Inga perifera ödem",
+    "place": "ben och fötter",
+    "about": "nekat"
+   },
+   {
+    "quote": "EKG: sinusrytm, PQ 190 ms, QRS 96 ms",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "LVEF 55 %",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "LA-volym 38 ml/m2, lätt förstorad",
+    "place": "vänster förmak",
+    "about": "patienten"
+   },
+   {
+    "quote": "ingen signifikant klaffsjukdom",
+    "place": "hjärtklaffarna",
+    "about": "nekat"
+   },
+   {
+    "quote": "FF-börda 4 %",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "längsta episod 52 min",
+    "place": "hjärta",
+    "about": "patienten"
+   },
+   {
+    "quote": "ingen paus",
+    "place": "hjärta",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Symtomgivande",
+    "place": "hjärta",
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n07",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "remitterad",
+    "explain": "Hänvisad från en annan vårdgivare för vidare undersökning."
+   },
+   {
+    "word": "pga",
+    "explain": "Förkortning för på grund av."
+   },
+   {
+    "word": "pigmenterad",
+    "explain": "Mörkare färgad än omgivande hud, på grund av pigment."
+   },
+   {
+    "word": "underben",
+    "explain": "Den nedre delen av benet, mellan knä och fot."
+   },
+   {
+    "word": "klåda",
+    "explain": "Kliande känsla i huden."
+   },
+   {
+    "word": "Hereditet",
+    "explain": "Om en sjukdom förekommer i släkten."
+   },
+   {
+    "word": "malignt melanom",
+    "explain": "Elakartad hudcancer."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "Dermatoskopi",
+    "explain": "Undersökning av en hudförändring med ett förstoringsinstrument som gör det lättare att se detaljer."
+   },
+   {
+    "word": "macula",
+    "explain": "En platt fläck i huden."
+   },
+   {
+    "word": "asymmetrisk",
+    "explain": "Inte lika på båda sidor."
+   },
+   {
+    "word": "pigmentnätverk",
+    "explain": "Ett mönster av mörka färgämnen i en hudförändring."
+   },
+   {
+    "word": "blågrå",
+    "explain": "Blågrå färg, som kan vara ett varningstecken."
+   },
+   {
+    "word": "atypiska kärl",
+    "explain": "Blodkärl som ser ovanliga ut."
+   },
+   {
+    "word": "ABCDE",
+    "explain": "Regler för att bedöma hudförändringar: asymmetri, kantform, färg, diameter och förändring över tid."
+   },
+   {
+    "word": "Övrig hudinspektion",
+    "explain": "Granskning av resten av huden."
+   },
+   {
+    "word": "benigna",
+    "explain": "Godartade, inte elakartade."
+   },
+   {
+    "word": "naevi",
+    "explain": "Vanliga födelsemärken."
+   },
+   {
+    "word": "solskadad",
+    "explain": "Skadad av solen."
+   },
+   {
+    "word": "dekolletage",
+    "explain": "Övre delen av bröstet, under halsen."
+   },
+   {
+    "word": "aktiniska keratoser",
+    "explain": "Små solskadade hudförändringar som ibland kan utvecklas till hudcancer."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "DD",
+    "explain": "Förkortning för differentialdiagnos, andra möjliga orsaker till förändringen."
+   },
+   {
+    "word": "dysplastiskt naevus",
+    "explain": "Ett födelsemärke med avvikande celler som kan behöva följas upp."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "Excision",
+    "explain": "Att skära bort en förändring."
+   },
+   {
+    "word": "lokalanestesi",
+    "explain": "Bedövning av ett begränsat område."
+   },
+   {
+    "word": "marginal",
+    "explain": "Ett säkerhetsavstånd runt förändringen som tas med för att vara säker på att allt tas bort."
+   },
+   {
+    "word": "specimen",
+    "explain": "Det borttagna provet."
+   },
+   {
+    "word": "PAD",
+    "explain": "Patologisk-anatomisk avdelning, där vävnadsprov undersöks i mikroskop."
+   },
+   {
+    "word": "Suturer",
+    "explain": "Stygn efter ett ingrepp."
+   },
+   {
+    "word": "kryoterapi",
+    "explain": "Behandling där man fryser bort en förändring."
+   },
+   {
+    "word": "Återbesök",
+    "explain": "Ett nytt besök hos vården för uppföljning."
+   },
+   {
+    "word": "PAD-svar",
+    "explain": "Svaret från mikroskopundersökningen av provet."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "pigmenterad förändring på vänster underben",
+    "place": "vänster underben",
+    "about": "patienten"
+   },
+   {
+    "quote": "upplevd tillväxt och klåda senaste 6 mån",
+    "place": "vänster underben",
+    "about": "patienten"
+   },
+   {
+    "quote": "Tidigare solbränna i ungdomen",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Hereditet för malignt melanom hos syster",
+    "place": null,
+    "about": "släkting"
+   },
+   {
+    "quote": "8 mm asymmetrisk pigmenterad macula, oregelbundet pigmentnätverk, blågrå områden centralt och atypiska kärl",
+    "place": "vänster underben",
+    "about": "patienten"
+   },
+   {
+    "quote": "ABCDE positiv",
+    "place": "vänster underben",
+    "about": "patienten"
+   },
+   {
+    "quote": "multipla benigna naevi",
+    "place": "hud",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "solskadad hud på dekolletage",
+    "place": "dekolletage",
+    "about": "patienten"
+   },
+   {
+    "quote": "några aktiniska keratoser",
+    "place": "hud",
+    "about": "patienten"
+   },
+   {
+    "quote": "Misstänkt malignt melanom",
+    "place": "vänster underben",
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n08",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "para 2",
+    "explain": "Antal tidigare förlossningar, här två."
+   },
+   {
+    "word": "menstruationer",
+    "explain": "Den regelbundna mensblödningen."
+   },
+   {
+    "word": "mellanblödningar",
+    "explain": "Blödningar som kommer mellan den vanliga mensen."
+   },
+   {
+    "word": "Cykel",
+    "explain": "Tiden från en mens till nästa."
+   },
+   {
+    "word": "Cellprov",
+    "explain": "Ett prov från livmoderhalsen för att upptäcka förstadier till cancer."
+   },
+   {
+    "word": "hormonell",
+    "explain": "Som innehåller eller påverkar kroppens hormoner."
+   },
+   {
+    "word": "graviditetsönskemål",
+    "explain": "Önskan om att bli gravid."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "Spekulum",
+    "explain": "Ett instrument som håller isär slidan vid undersökning."
+   },
+   {
+    "word": "portio",
+    "explain": "Den yttre delen av livmoderhalsen."
+   },
+   {
+    "word": "cervikalkanalen",
+    "explain": "Kanalen inne i livmoderhalsen."
+   },
+   {
+    "word": "Palpation",
+    "explain": "Undersökning med händerna."
+   },
+   {
+    "word": "uterus",
+    "explain": "Livmodern."
+   },
+   {
+    "word": "mobil",
+    "explain": "Går att röra lätt."
+   },
+   {
+    "word": "öm",
+    "explain": "Ont eller känslig vid tryck."
+   },
+   {
+    "word": "Adnexa",
+    "explain": "Äggstockarna och äggledarna."
+   },
+   {
+    "word": "palpatoriskt",
+    "explain": "Undersökt med händerna."
+   },
+   {
+    "word": "UL",
+    "explain": "Förkortning för ultraljud."
+   },
+   {
+    "word": "vaginalt",
+    "explain": "Genom slidan."
+   },
+   {
+    "word": "endometrium",
+    "explain": "Livmoderns inre slemhinna."
+   },
+   {
+    "word": "intramurala",
+    "explain": "Inne i livmoderns vägg."
+   },
+   {
+    "word": "myom",
+    "explain": "Godartade knutor i livmodern."
+   },
+   {
+    "word": "Ovarier",
+    "explain": "Äggstockarna."
+   },
+   {
+    "word": "Lab",
+    "explain": "Förkortning för laboratorieprov, blodprov och liknande."
+   },
+   {
+    "word": "Hb",
+    "explain": "Hemoglobin, det ämne i de röda blodkropparna som transporterar syre."
+   },
+   {
+    "word": "g/L",
+    "explain": "Enhet för koncentration, gram per liter."
+   },
+   {
+    "word": "ferritin",
+    "explain": "Ett mått på hur stora järnförråden i kroppen är."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "Menorragi",
+    "explain": "Kraftiga menstruationer."
+   },
+   {
+    "word": "metrorragi",
+    "explain": "Blödningar mellan menstruationerna."
+   },
+   {
+    "word": "anemi",
+    "explain": "Brist på hemoglobin eller röda blodkroppar, som ofta ger trötthet."
+   },
+   {
+    "word": "sekundär",
+    "explain": "Orsakad av något annat, inte ett problem i sig självt."
+   },
+   {
+    "word": "DD",
+    "explain": "Förkortning för differentialdiagnos, andra möjliga orsaker."
+   },
+   {
+    "word": "endometriepolyp",
+    "explain": "En liten utväxt på livmoderns inre slemhinna."
+   },
+   {
+    "word": "hyperplasi",
+    "explain": "En förtjockning av livmoderns inre slemhinna."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "Endometriebiopsi",
+    "explain": "Ett litet vävnadsprov från livmoderns inre slemhinna."
+   },
+   {
+    "word": "Ordination",
+    "explain": "Läkemedel eller behandling som läkaren skriver ut."
+   },
+   {
+    "word": "Järn",
+    "explain": "Järntillskott för att höja blodets järnnivå."
+   },
+   {
+    "word": "po",
+    "explain": "Förkortning för att ta läkemedlet genom munnen."
+   },
+   {
+    "word": "hysteroskopi",
+    "explain": "Undersökning av livmodern med ett tunt kikarinstrument genom slidan."
+   },
+   {
+    "word": "hormonspiral",
+    "explain": "En liten hormonspiral som sätts in i livmodern som preventivmedel."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "tilltagande rikliga menstruationer och mellanblödningar senaste 6 mån",
+    "place": "underlivet",
+    "about": "patienten"
+   },
+   {
+    "quote": "Cykel 24-26 dagar",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Trötthet",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Ingen smärta",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Cellprov normalt för 2 år sedan",
+    "place": "livmoderhalsen",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Ingen hormonell behandling",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "lätt blödning från cervikalkanalen",
+    "place": "livmoderhalskanalen",
+    "about": "patienten"
+   },
+   {
+    "quote": "portio slät, inga synliga förändringar",
+    "place": "livmoderhalsen",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "uterus normalstor, mobil, ej öm",
+    "place": "livmodern",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Adnexa palpatoriskt fria",
+    "place": "äggstockar och äggledare",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "endometrium 14 mm",
+    "place": "livmoderns slemhinna",
+    "about": "patienten"
+   },
+   {
+    "quote": "flera intramurala myom, största 28 mm",
+    "place": "livmodern",
+    "about": "patienten"
+   },
+   {
+    "quote": "Ovarier normala",
+    "place": "äggstockar",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Hb 98 g/L, ferritin 9",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Menorragi och metrorragi, anemi sannolikt sekundär",
+    "place": null,
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n09",
+  "terms": [
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "Sertralin",
+    "explain": "Ett antidepressivt läkemedel."
+   },
+   {
+    "word": "depressiv episod",
+    "explain": "En period med långvarig nedstämdhet och minskad lust eller energi."
+   },
+   {
+    "word": "Rapporterar",
+    "explain": "Berättar om hur det känns."
+   },
+   {
+    "word": "sömnmönster",
+    "explain": "Hur sömnen ser ut över tid, till exempel när man sover och hur länge."
+   },
+   {
+    "word": "nedstämdhet",
+    "explain": "Att vara ledsen eller tungsint under långa perioder."
+   },
+   {
+    "word": "anhedoni",
+    "explain": "Att man inte längre känner glädje eller lust i sådant som tidigare gav glädje."
+   },
+   {
+    "word": "ork",
+    "explain": "Energi och kraft att göra saker."
+   },
+   {
+    "word": "ångestattacker",
+    "explain": "Plötsliga starka känslor av oro, ofta med kroppsliga symtom som hjärtklappning."
+   },
+   {
+    "word": "Illamående",
+    "explain": "Känslan av att man ska kräkas."
+   },
+   {
+    "word": "avtagit",
+    "explain": "Har blivit mindre eller försvunnit."
+   },
+   {
+    "word": "suicidtankar",
+    "explain": "Tankar på att ta sitt eget liv."
+   },
+   {
+    "word": "självskadehistorik",
+    "explain": "Tidigare erfarenhet av att medvetet skada sig själv."
+   },
+   {
+    "word": "Skyddsfaktorer",
+    "explain": "Saker i livet som skyddar mot att må sämre."
+   },
+   {
+    "word": "sambo",
+    "explain": "En person man bor tillsammans med utan att vara gift."
+   },
+   {
+    "word": "Status",
+    "explain": "Den del där läkaren undersöker patienten och noterar vad som syns och känns."
+   },
+   {
+    "word": "Vaken",
+    "explain": "Pigg och närvarande."
+   },
+   {
+    "word": "orienterad",
+    "explain": "Vet var man är, vilken dag det är och vem man är."
+   },
+   {
+    "word": "Kontaktbar",
+    "explain": "Går att kommunicera med."
+   },
+   {
+    "word": "affekt",
+    "explain": "Det känslomässiga uttryck som syns utåt."
+   },
+   {
+    "word": "Tankegång",
+    "explain": "Hur tankarna följer på varandra."
+   },
+   {
+    "word": "koherent",
+    "explain": "Sammanhängande och lätt att följa."
+   },
+   {
+    "word": "psykotiska symtom",
+    "explain": "Symtom som att höra röster eller ha övertygelser som inte stämmer med verkligheten."
+   },
+   {
+    "word": "suicidalitet",
+    "explain": "Självmordstankar eller avsikter."
+   },
+   {
+    "word": "Skattning",
+    "explain": "Bedömning med hjälp av ett frågeformulär."
+   },
+   {
+    "word": "MADRS-S",
+    "explain": "Ett frågeformulär som mäter hur allvarlig en depression är."
+   },
+   {
+    "word": "PHQ-9",
+    "explain": "Ett frågeformulär med nio frågor som mäter depressionssymtom."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "Medelsvår",
+    "explain": "Varken lindrig eller svår, mitt emellan."
+   },
+   {
+    "word": "partiell respons",
+    "explain": "Att behandlingen har gett en delvis förbättring."
+   },
+   {
+    "word": "SSRI",
+    "explain": "En grupp antidepressiva läkemedel, där Sertralin ingår."
+   },
+   {
+    "word": "Åtgärd",
+    "explain": "Det som bestäms att göras härnäst."
+   },
+   {
+    "word": "höjs",
+    "explain": "Ökas."
+   },
+   {
+    "word": "KBT",
+    "explain": "Kognitiv beteendeterapi, en samtalsbehandling som arbetar med tankar och beteenden."
+   },
+   {
+    "word": "psykolog",
+    "explain": "Yrkesperson med utbildning i psykologi som ger samtalsbehandling."
+   },
+   {
+    "word": "sessioner",
+    "explain": "Enskilda behandlingstillfällen."
+   },
+   {
+    "word": "Sjukskrivning",
+    "explain": "Intyg om att man inte kan arbeta under en tid."
+   },
+   {
+    "word": "förlängs",
+    "explain": "Görs längre."
+   },
+   {
+    "word": "Telefonkontroll",
+    "explain": "Uppföljning som görs per telefon."
+   },
+   {
+    "word": "återbesök",
+    "explain": "Ett nytt besök hos vården för uppföljning."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "fortsatt nedstämdhet och anhedoni, ork låg",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "något förbättrat sömnmönster",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Ibland ångestattacker på morgonen",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Illamående första veckorna, avtagit",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Inga suicidtankar",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Ingen självskadehistorik",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "Vaken, orienterad",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "affekt något nedstämd och begränsad",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Tankegång koherent, inga psykotiska symtom",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Ingen suicidalitet vid direkt fråga",
+    "place": null,
+    "about": "nekat"
+   },
+   {
+    "quote": "MADRS-S 24 (tidigare 31)",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "PHQ-9 14",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Medelsvår depressiv episod",
+    "place": null,
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n10",
+  "terms": [
+   {
+    "word": "Besök",
+    "explain": "Ett vårdtillfälle, här det tredje av sex planerade."
+   },
+   {
+    "word": "3/6",
+    "explain": "Besöksnummer, tredje av sex planerade besök."
+   },
+   {
+    "word": "Subakromiellt smärtsyndrom",
+    "explain": "Smärta i axelns övre del, under det benutskott som ligger ovanför axeln."
+   },
+   {
+    "word": "VAS",
+    "explain": "Visuell analog skala, där patienten själv skattar sin smärta från 0 till 10."
+   },
+   {
+    "word": "Aktiv abduktion",
+    "explain": "Att själv lyfta armen ut åt sidan."
+   },
+   {
+    "word": "smärtbåge",
+    "explain": "Det intervall i en rörelse där det gör ont."
+   },
+   {
+    "word": "Passiv rörlighet",
+    "explain": "Hur mycket leden kan röras när någon annan hjälper till."
+   },
+   {
+    "word": "Hawkins-Kennedy",
+    "explain": "Ett test som undersöker smärta och trängsel i axeln."
+   },
+   {
+    "word": "Jobe",
+    "explain": "Ett test som undersöker en av axelns muskler."
+   },
+   {
+    "word": "Styrka",
+    "explain": "Hur mycket kraft en muskel kan ge."
+   },
+   {
+    "word": "supraspinatus",
+    "explain": "En av de fyra muskler som ingår i rotatorkuffen i axeln."
+   },
+   {
+    "word": "Scapulär dyskinesi",
+    "explain": "Att skulderbladet rör sig på ett ovanligt sätt."
+   },
+   {
+    "word": "Palpation",
+    "explain": "Undersökning med händerna."
+   },
+   {
+    "word": "m.",
+    "explain": "Förkortning för muskel."
+   },
+   {
+    "word": "insertionen",
+    "explain": "Den plats där senan fäster i benet."
+   },
+   {
+    "word": "Rotatorkuffen",
+    "explain": "En grupp av fyra muskler och senor som stabiliserar axeln."
+   },
+   {
+    "word": "belastningsbar",
+    "explain": "Tål att användas."
+   },
+   {
+    "word": "ruptur",
+    "explain": "Att en sena eller muskel har gått av helt eller delvis."
+   },
+   {
+    "word": "excentrisk träning",
+    "explain": "Träning där muskeln bromsar rörelsen när den förlängs."
+   },
+   {
+    "word": "Scapulastabilitet",
+    "explain": "Hur väl skulderbladet håller sig stabilt på plats."
+   },
+   {
+    "word": "Ergonomiska råd",
+    "explain": "Råd om hur man kan arrangera arbetet så att kroppen belastas mindre."
+   },
+   {
+    "word": "Utvärdera",
+    "explain": "Att se om behandlingen ger effekt."
+   },
+   {
+    "word": "utebliven effekt",
+    "explain": "Att behandlingen inte ger någon förbättring."
+   },
+   {
+    "word": "ortoped",
+    "explain": "Läkare som specialiserat sig på rörelseorganen, som ben, leder och muskler."
+   },
+   {
+    "word": "ultraljud",
+    "explain": "Bildundersökning med ljudvågor."
+   },
+   {
+    "word": "subakromiell injektion",
+    "explain": "En sprutbehandling i området under axelns tak."
+   },
+   {
+    "word": "S",
+    "explain": "Rubrik för vad patienten berättar."
+   },
+   {
+    "word": "O",
+    "explain": "Rubrik för vad som observeras och mäts vid undersökningen."
+   },
+   {
+    "word": "A",
+    "explain": "Rubrik för bedömningen."
+   },
+   {
+    "word": "P",
+    "explain": "Rubrik för planen framåt."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "Subakromiellt smärtsyndrom höger axel",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Smärta vid armlyft och nattetid minskat från VAS 7 till 4",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Kan nu sova på rygg",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Fortsatt smärta vid att nå bakom ryggen och lyfta saker över axelhöjd",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Aktiv abduktion 130 grader (tidigare 100)",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "smärtbåge 80-110",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Passiv rörlighet fri",
+    "place": "höger axel",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Hawkins-Kennedy positiv, Jobe svagt positiv",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Styrka i supraspinatus 4/5",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Scapulär dyskinesi vid sänkning av arm",
+    "place": "skulderblad",
+    "about": "patienten"
+   },
+   {
+    "quote": "ömhet över m. supraspinatus-insertionen",
+    "place": "höger axel",
+    "about": "patienten"
+   },
+   {
+    "quote": "Rotatorkuffen belastningsbar",
+    "place": "höger axel",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "inga tecken på total ruptur",
+    "place": "höger axel",
+    "about": "nekat"
+   },
+   {
+    "quote": "Gradvis förbättring",
+    "place": null,
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n11",
+  "terms": [
+   {
+    "word": "Kommentar",
+    "explain": "Läkarens förklaring till provsvaren."
+   },
+   {
+    "word": "provsvar",
+    "explain": "Resultat från blodprover eller andra undersökningar."
+   },
+   {
+    "word": "TSH",
+    "explain": "Ett hormon från hjärnans hypofys som styr hur mycket sköldkörteln arbetar."
+   },
+   {
+    "word": "mIE/L",
+    "explain": "Enhet för hur mycket av ett hormon som finns i blodet."
+   },
+   {
+    "word": "referens",
+    "explain": "Det normala intervallet för provet."
+   },
+   {
+    "word": "fritt T4",
+    "explain": "Det aktiva sköldkörtelhormonet i blodet."
+   },
+   {
+    "word": "pmol/L",
+    "explain": "Enhet för hur mycket av ett ämne som finns i blodet."
+   },
+   {
+    "word": "Subklinisk hypotyreos",
+    "explain": "En lätt underaktiv sköldkörtel som ofta inte ger några tydliga besvär."
+   },
+   {
+    "word": "tyreoideaperoxidasantikroppar",
+    "explain": "Antikroppar mot ett enzym i sköldkörteln, som visar att kroppens försvar reagerar mot den."
+   },
+   {
+    "word": "TPO",
+    "explain": "Förkortning för tyreoideaperoxidas, ett enzym i sköldkörteln."
+   },
+   {
+    "word": "autoimmun tyreoidit",
+    "explain": "Inflammation i sköldkörteln där kroppens eget försvar angriper den."
+   },
+   {
+    "word": "Hashimoto",
+    "explain": "Namnet på en vanlig form av autoimmun sköldkörtelinflammation."
+   },
+   {
+    "word": "Hb",
+    "explain": "Hemoglobin, det ämne i de röda blodkropparna som transporterar syre."
+   },
+   {
+    "word": "ferritin",
+    "explain": "Ett mått på hur stora järnförråden i kroppen är."
+   },
+   {
+    "word": "Kolesterol",
+    "explain": "Ett fettämne i blodet."
+   },
+   {
+    "word": "totalt",
+    "explain": "Sammanlagt för alla typer."
+   },
+   {
+    "word": "LDL",
+    "explain": "Det så kallade dåliga kolesterolet."
+   },
+   {
+    "word": "Natrium",
+    "explain": "Ett mineral i blodet, som mest är känt från salt."
+   },
+   {
+    "word": "kalium",
+    "explain": "Ett mineral i blodet som är viktigt för hjärta och muskler."
+   },
+   {
+    "word": "kreatinin",
+    "explain": "Ett ämne i blodet som visar hur väl njurarna fungerar."
+   },
+   {
+    "word": "Glukos",
+    "explain": "Blodsocker."
+   },
+   {
+    "word": "fasteprov",
+    "explain": "Blodprov som tas efter en natts fasta."
+   },
+   {
+    "word": "Bedömning",
+    "explain": "Läkarens sammanfattning av vad som ses och vad det kan betyda."
+   },
+   {
+    "word": "upprepas",
+    "explain": "Görs igen."
+   },
+   {
+    "word": "Levotyroxin",
+    "explain": "Ett läkemedel som ersätter sköldkörtelhormon."
+   },
+   {
+    "word": "frusenhet",
+    "explain": "Att man fryser lättare än andra."
+   },
+   {
+    "word": "viktuppgång",
+    "explain": "Att man går upp i vikt."
+   },
+   {
+    "word": "förvärras",
+    "explain": "Blir värre."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "TSH är förhöjt, 6,8 mIE/L",
+    "place": "sköldkörteln",
+    "about": "patienten"
+   },
+   {
+    "quote": "fritt T4 är normalt, 14 pmol/L",
+    "place": "sköldkörteln",
+    "about": "normalfynd"
+   },
+   {
+    "quote": "tyreoideaperoxidasantikroppar (TPO) är förhöjda",
+    "place": "sköldkörteln",
+    "about": "patienten"
+   },
+   {
+    "quote": "Hb 131 är normalt och ferritin 48 är normalt",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Kolesterol totalt 6,1",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "LDL 3,9, något förhöjt",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Natrium, kalium och kreatinin är normala",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Glukos fasteprov 5,4",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Subklinisk hypotyreos med positiva TPO-antikroppar",
+    "place": "sköldkörteln",
+    "about": "patienten"
+   }
+  ]
+ },
+ {
+  "id": "n12",
+  "terms": [
+   {
+    "word": "Epikris",
+    "explain": "Sammanfattning av en vårdtid på sjukhus, skickad till nästa vårdgivare."
+   },
+   {
+    "word": "Vårdtid",
+    "explain": "Tiden man är inlagd på sjukhus."
+   },
+   {
+    "word": "medicinavdelning",
+    "explain": "Sjukhusavdelning för patienter med sjukdomar i kroppens inre organ."
+   },
+   {
+    "word": "Pneumoni",
+    "explain": "Lunginflammation."
+   },
+   {
+    "word": "nedre lob",
+    "explain": "Den nedre delen av en lunga."
+   },
+   {
+    "word": "J18.9",
+    "explain": "En diagnoskod enligt internationell sjukdomsklassificering."
+   },
+   {
+    "word": "Sekundär",
+    "explain": "En ytterligare diagnos utöver huvuddiagnosen."
+   },
+   {
+    "word": "Hypertoni",
+    "explain": "Högt blodtryck."
+   },
+   {
+    "word": "Anamnes",
+    "explain": "Sjukhistorien, det vårdpersonalen frågar om för att förstå patientens hälsa och besvär."
+   },
+   {
+    "word": "dygns",
+    "explain": "Tid mätt i dygn, där ett dygn är 24 timmar."
+   },
+   {
+    "word": "akutmottagning",
+    "explain": "Avdelning på sjukhus dit man kommer när något behöver snabb vård."
+   },
+   {
+    "word": "dyspné",
+    "explain": "Andnöd, att det känns svårt att få luft."
+   },
+   {
+    "word": "CRP",
+    "explain": "Ett blodprov som visar hur mycket inflammation det finns i kroppen."
+   },
+   {
+    "word": "LPK",
+    "explain": "Förkortning för leukocyter, de vita blodkropparna som försvarar kroppen."
+   },
+   {
+    "word": "saturation",
+    "explain": "Ett mått på hur mycket syre blodet bär, i procent."
+   },
+   {
+    "word": "Rtg",
+    "explain": "Förkortning för röntgen."
+   },
+   {
+    "word": "thorax",
+    "explain": "Bröstkorgen, där lungorna och hjärtat finns."
+   },
+   {
+    "word": "infiltrat",
+    "explain": "Förtätning i lungvävnaden som oftast beror på infektion."
+   },
+   {
+    "word": "underlob",
+    "explain": "Den nedre delen av lungan."
+   },
+   {
+    "word": "Blododling",
+    "explain": "Odling av blod för att se om det finns bakterier i det."
+   },
+   {
+    "word": "Urinantigen",
+    "explain": "Ett urintest som visar om en viss bakterie finns i kroppen."
+   },
+   {
+    "word": "pneumokocker",
+    "explain": "En vanlig bakterie som kan ge lunginflammation."
+   },
+   {
+    "word": "Förlopp",
+    "explain": "Hur sjukdomen och vården har utvecklats under tiden."
+   },
+   {
+    "word": "Bensylpenicillin",
+    "explain": "Ett antibiotikum som ges genom en ven."
+   },
+   {
+    "word": "iv",
+    "explain": "Förkortning för intravenöst, alltså genom en ven."
+   },
+   {
+    "word": "Fenoximetylpenicillin",
+    "explain": "Ett antibiotikum som tas i tablettform."
+   },
+   {
+    "word": "po",
+    "explain": "Förkortning för att ta läkemedlet genom munnen."
+   },
+   {
+    "word": "klinisk respons",
+    "explain": "Hur patienten svarar på behandlingen när man undersöker och ser till symtomen."
+   },
+   {
+    "word": "Syrgas",
+    "explain": "Syre som ges genom slang eller mask."
+   },
+   {
+    "word": "L/min",
+    "explain": "Liter per minut, används för flöde av syrgas."
+   },
+   {
+    "word": "Feberfri",
+    "explain": "Utan feber."
+   },
+   {
+    "word": "utskrivning",
+    "explain": "Att man skrivs ut från sjukhuset."
+   },
+   {
+    "word": "Rtg-kontroll",
+    "explain": "En ny röntgenbild för att kontrollera läkningen."
+   },
+   {
+    "word": "upplösning",
+    "explain": "Att infiltratet i lungan försvinner."
+   },
+   {
+    "word": "Läkemedel",
+    "explain": "Medicin."
+   },
+   {
+    "word": "Ordinarie medicinering",
+    "explain": "De läkemedel man redan tog före vårdtiden."
+   },
+   {
+    "word": "Uppföljning",
+    "explain": "Fortsatt kontroll efter vårdtiden."
+   }
+  ],
+  "findings": [
+   {
+    "quote": "Pneumoni, nedre lob höger lunga",
+    "place": "höger lunga",
+    "about": "patienten"
+   },
+   {
+    "quote": "Sekundär: Hypertoni",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "4 dygns anamnes på hosta, feber och tilltagande dyspné",
+    "place": "luftvägarna",
+    "about": "patienten"
+   },
+   {
+    "quote": "CRP 218, LPK 17",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "saturation 89 % på luft",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Rtg thorax visade infiltrat höger underlob",
+    "place": "höger lunga, underlob",
+    "about": "patienten"
+   },
+   {
+    "quote": "Blododling 2/2 negativ",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "Urinantigen pneumokocker positivt",
+    "place": null,
+    "about": "patienten"
+   },
+   {
+    "quote": "Feberfri sedan dag 3",
+    "place": null,
+    "about": "normalfynd"
+   },
+   {
+    "quote": "CRP 42 vid utskrivning",
+    "place": null,
+    "about": "patienten"
+   }
+  ]
+ }
+]

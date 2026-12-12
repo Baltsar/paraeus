@@ -1,0 +1,157 @@
+[
+  {
+    "id": "barn-01",
+    "area": "barn",
+    "text": "Anamnes: Sex månader gammalt barn med snuva i tre dagar, hosta och tilltagande andfåddhet sedan i går. Äter sämre men har kissat normalt och har ingen feber. Status: Andningsfrekvens 58, SpO2 93 procent, indragningar under revbenen och väsande andning. Allmäntillståndet påverkat men barnet är kontaktbart. Auskultation visar utbredda ronki och fina rassel. Bedömning: Akut bronkiolit, sannolikt orsakad av RS-virus. Åtgärd: Inhalation med koksalt, syrgas vid behov och sondmatning om amningen inte räcker. Ingen antibiotika. Information om att söka akut vid andningsbesvär, slöhet eller minskad urinmängd. Föräldrarna instrueras i tecken på försämring.",
+    "hardWords": [
+      "andfåddhet",
+      "indragningar",
+      "ronki",
+      "rassel",
+      "bronkiolit",
+      "RS-virus",
+      "Auskultation",
+      "sondmatning",
+      "SpO2"
+    ]
+  },
+  {
+    "id": "barn-02",
+    "area": "barn",
+    "text": "Anamnes: Tvååring med feber 39 grader och öronvärk sedan två dagar, sover dåligt och äter sämre. Förkylning veckan innan. Status: Temp 38,9, påverkat allmäntillstånd men barnet är glad emellanåt. Otoskopi visar höger trumhinna som är röd, buktande och utan reflex. Vänster öra ua. Bedömning: Akut mediaotit på höger öra, sannolikt bakteriell. Åtgärd: Amoxicillin 40 mg per kilo och dygn uppdelat på två doser i fem dagar. Smärtlindring med paracetamol regelbundet. Information om att öronvärk kan kvarstå några dagar, och att svullnad bakom örat kan tyda på mastoidit som kräver ny läkarbedömning.",
+    "hardWords": [
+      "mediaotit",
+      "Otoskopi",
+      "trumhinna",
+      "buktande",
+      "Amoxicillin",
+      "allmäntillstånd",
+      "läkarbedömning",
+      "mastoidit"
+    ]
+  },
+  {
+    "id": "barn-03",
+    "area": "barn",
+    "text": "Anamnes: Ettåring med diarréer i tre dagar, kräkningar sedan i går och minskad urinmängd. Vill inte dricka och har varit hängig sedan i morse. Status: Vaken men trött, insjunkna ögon, torra slemhinnor och nedsatt hudturgor. Viktnedgång tre procent. Puls 148 och kapillär återfyllnad två sekunder. Bedömning: Måttlig dehydrering vid akut gastroenterit, sannolikt virusutlöst. Åtgärd: Vätskebehandling med utspädd vätskeersättning via sond och täta små mängder. Kontroll av elektrolyter och blodsocker. Ingen antibiotika. Information om tecken på uttorkning och om att söka vid blod i avföringen eller utebliven urin i tolv timmar.",
+    "hardWords": [
+      "hudturgor",
+      "kapillär återfyllnad",
+      "dehydrering",
+      "gastroenterit",
+      "vätskeersättning",
+      "elektrolyter",
+      "uttorkning",
+      "sond"
+    ]
+  },
+  {
+    "id": "barn-04",
+    "area": "barn",
+    "text": "Anamnes: Nioårig pojke med känd astma sedan förskoleåldern, förkylning i fyra dagar och tilltagande hosta och väsande andning. Har använt salbutamol sex gånger i dag utan full effekt. Kan prata hela meningar men blir andfådd av att gå. Status: Andningsfrekvens 32, SpO2 94 procent, förlängd utandningsfas och pipande andning över båda lungfälten. Ingen indragning. Bedömning: Måttligt svår astmaförsättning, sannolikt virusutlöst. Åtgärd: Inhalationer med salbutamol och ipratropium via spacer var tjugonde minut initialt, därefter glesare. Kortisonkur med prednisolon i fem dagar. Uppföljning med andningsfrekvens och SpO2. Information om tecken på försämring och om att kontakta vid utebliven effekt.",
+    "hardWords": [
+      "salbutamol",
+      "ipratropium",
+      "spacer",
+      "astmaförsättning",
+      "prednisolon",
+      "utandningsfas",
+      "lungfälten",
+      "Kortisonkur",
+      "pipande andning"
+    ]
+  },
+  {
+    "id": "barn-05",
+    "area": "barn",
+    "text": "Anamnes: Arton månader gammalt barn med feber sedan i morse. Föräldrarna såg barnet rycka i armar och ben i cirka två minuter och vara postiktalt slött i tio minuter efteråt. Ingen tidigare episod. Status: Vaket och kontaktbart vid ankomst, temp 39,4, nacken mjuk och inga hudfläckar. Neurologstatus utan bortfall. Bedömning: Enkelt feberkrampanfall, ingen misstanke om infektion i centrala nervsystemet. Åtgärd: Febernedsättande med paracetamol och ibuprofen. Ingen antiepileptisk behandling. Information om att kramper vid feber är vanligt och ofarligt i de flesta fall, att barnet inte ska hållas fast och att man ska söka vid anfall över fem minuter eller upprepade anfall.",
+    "hardWords": [
+      "feberkrampanfall",
+      "antiepileptisk",
+      "Febernedsättande",
+      "centrala nervsystemet",
+      "hudfläckar",
+      "bortfall",
+      "postiktalt",
+      "Neurologstatus"
+    ]
+  },
+  {
+    "id": "barn-06",
+    "area": "barn",
+    "text": "Anamnes: Tioårig flicka med migrerande buksmärta som började kring naveln i går och flyttat ner mot höger nedre kvadrant. Vill inte äta och har kräkts en gång. Status: Temp 38,2, öm vid palpation i höger fossa, släppömhet och positivt psoastecken. Inga tarmljud över höger fossa. Prov: CRP 84, LPK 14,6 och urin utan nitrit. Bedömning: Misstänkt appendicit, kirurgisk bedömning krävs. Åtgärd: Remiss till barnkirurgi, fasta och intravenös vätska. Ultraljud av buken planeras. Information till föräldrarna om att operation kan bli aktuell och att smärtstillande ges utan att dölja förloppet. Kontroll av puls och temp var fjärde timme.",
+    "hardWords": [
+      "palpation",
+      "fossa",
+      "släppömhet",
+      "psoastecken",
+      "tarmljud",
+      "appendicit",
+      "barnkirurgi",
+      "Ultraljud",
+      "LPK",
+      "migrerande"
+    ]
+  },
+  {
+    "id": "barn-07",
+    "area": "barn",
+    "text": "Anamnes: Fem dagar gammalt barn, fullgånget, söker för gul hud som tilltagit sedan i går. Ammar bra men är lite slött vid måltiderna. Ingen feber. Status: Icterus i ansikte och bål, avföringen normal och buken mjuk med levern palpabel en centimeter under revbenskanten. Bilirubin 280 mikromol per liter, blodgrupp och direkt antikroppstest tagna. Bedömning: Neonatal ikterus, sannolikt amningsbetingad, över behandlingsgräns. Åtgärd: Fototerapi med blått ljus, täta amningar och kontroll av bilirubin efter sex timmar. Information om att barnet kan bli trött och behöva stöd med matningen. Uppföljning nästa dag och prov för att utesluta hemolytisk orsak.",
+    "hardWords": [
+      "Icterus",
+      "palpabel",
+      "revbenskanten",
+      "Bilirubin",
+      "mikromol",
+      "direkt antikroppstest",
+      "Neonatal ikterus",
+      "Fototerapi",
+      "hemolytisk"
+    ]
+  },
+  {
+    "id": "barn-08",
+    "area": "barn",
+    "text": "Anamnes: Två och ett halvt år, föll från soffan och slog huvudet i golvet för cirka en timme sedan. Kräktes en gång direkt efter fallet och har varit trött men kontaktbar. Ingen svimning. Status: Vaket barn som gråter och tröstar sig snabbt. Ingen synlig skada och inget periorbitalt hämatom och inget blåmärke bakom örat. Pupillerna liksidiga och reagerar. Bedömning: Lindrigt skalltrauma utan tecken till skallfraktur eller hjärnskada. Åtgärd: Observation på akuten i fyra timmar med kontroll av medvetandegrad och pupiller varje timme. Ingen röntgen behövs enligt PECARN-kriterierna. Information om att söka direkt vid upprepade kräkningar, slöhet, kramper eller olikstora pupiller.",
+    "hardWords": [
+      "skalltrauma",
+      "skallfraktur",
+      "hjärnskada",
+      "periorbitalt hämatom",
+      "PECARN-kriterierna",
+      "pupiller",
+      "olikstora",
+      "medvetandegrad"
+    ]
+  },
+  {
+    "id": "barn-09",
+    "area": "barn",
+    "text": "Anamnes: Sjuårig flicka med polydipsi, polyuri och viktnedgång fyra kilo på en månad. Har varit trött och kissat i sängen på nätterna trots att hon slutat med blöja. Status: Puls 108, andningsfrekvens 24, torra slemhinnor och lindrig andedräkt med acetonlukt. Blodsocker 24 och kapillärt ketonvärde 3,4. Bedömning: Misstänkt debut av typ 1-diabetes med ketoacidos, ska behandlas skyndsamt. Åtgärd: Intravenös vätska och insulininfusion enligt schema, övervakning av kalium och blodsocker varje timme. Inläggning på barnklinik. Information till föräldrarna om att insulinbehandling startas och att diabetesutbildning börjar redan under vårdtiden.",
+    "hardWords": [
+      "polydipsi",
+      "polyuri",
+      "acetonlukt",
+      "ketonvärde",
+      "ketoacidos",
+      "insulininfusion",
+      "diabetesutbildning",
+      "barnklinik"
+    ]
+  },
+  {
+    "id": "barn-10",
+    "area": "barn",
+    "text": "Anamnes: Åttaårig pojke remitterad från skolan på grund av koncentrationssvårigheter, impulsivitet, rastlöshet och konflikter med kamrater sedan två år. Klarar inte att sitta stilla och tappar fokus snabbt. Hemma beskrivs han som snäll men lättretlig och sover dåligt. Status: Åldersadekvat utveckling i övrigt och inga tecken till neurologisk sjukdom. Bedömning: Misstanke om ADHD, behov av neuropsykiatrisk utredning. Åtgärd: Utredning med föräldraintervju, skattningsskalor från både hem och skola samt psykologbedömning. Information om att diagnosen ställs först efter samlad bedömning och att insatser i skolan kan sättas in utan diagnos. Återbesök efter kartläggningen.",
+    "hardWords": [
+      "koncentrationssvårigheter",
+      "impulsivitet",
+      "skattningsskalor",
+      "psykologbedömning",
+      "kartläggningen",
+      "ADHD",
+      "neuropsykiatrisk",
+      "föräldraintervju"
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "gemma-4-e4b": {
+    "file": "gemma-4-e4b/gemma-4-E4B_q4_0-it.gguf",
+    "sha256": "676c35070db6dbe52f93e9c864ee0fba4eddea94b9c875d9cb10daff453fbaee",
+    "args": ["--reasoning", "off"]
+  },
+  "ministral-3-8b": {
+    "file": "ministral-3-8b/Ministral-3-8B-Instruct-2512-Q4_K_M.gguf",
+    "sha256": "33e7a72cf5e6e2cfc2f2847075acc013d68bba023e35310cef86b5cf8fdca761",
+    "args": []
+  }
+}

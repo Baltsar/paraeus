@@ -1,0 +1,62 @@
+[
+  {
+    "id": "primarvard-lakare-01",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Återbesök på grund av hypertoni. Aktuellt: Blodtrycket hemma 165/95 trots behandling. Svullnad kring fotlederna på kvällen och andfåddhet i trappor sedan sex veckor. Ingen bröstsmärta, ingen ortostatism. Status: BT 168/92, puls 78 regelbunden. Vid auskultation basala rassel bilateralt, inga halsvenstas. Lätta pittingödem upp till malleolerna. Bedömning: Sannolikt hjärtsvikt med bevarad ejektionsfraktion (HFpEF) och samtidig okontrollerad hypertoni. Pro-BNP förhöjt. Åtgärd: Ramipril höjs till 10 mg dagligen. Furosemid 20 mg morgon sätts in, kontroll av kalium och kreatinin om en vecka. Viktprotokoll varje morgon. Återbesök om två veckor med svar inklusive NT-proBNP och njurfunktion. Råd om vätskerestriktion. Remiss till kardiologmottagning för ekokardiografi.",
+    "hardWords": ["hypertoni", "ortostatism", "auskultation", "rassel", "halsvenstas", "pittingödem", "malleolerna", "ejektionsfraktion", "HFpEF", "Pro-BNP", "Ramipril", "Furosemid", "kreatinin", "NT-proBNP", "njurfunktion", "vätskerestriktion", "ekokardiografi", "kardiologmottagning"]
+  },
+  {
+    "id": "primarvard-lakare-02",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Sveda vid miktion sedan tre dagar. Aktuellt: Täta trängningar, fyra till fem gånger per natt, lite blod i urinen i går. Ingen feber och ingen ryggvärk. Tidigare frisk, inga kända allergier. Sexuellt aktiv med fast partner, använder inte preventivmedel. Status: Temp 36,8. Buken mjuk, ingen ömhet över njurlogerna, ingen palpationsömhet suprapubiskt. Urinsticka positiv för nitrit och leukocyter, spår av blod. Bedömning: Okomplicerad nedre urinvägsinfektion. Åtgärd: Nitrofurantoin 50 mg tre gånger dagligen i fem dagar. Rikligt med dryck. Ny kontakt vid feber, flankömhet eller utebliven förbättring efter tre dagar. Information om att undvika blåstömningstvång och om smitta vid samlag. Ingen odling eftersom risken bedöms låg.",
+    "hardWords": ["miktion", "trängningar", "njurlogerna", "palpationsömhet", "suprapubiskt", "Urinsticka", "nitrit", "leukocyter", "urinvägsinfektion", "Nitrofurantoin", "flankömhet", "blåstömningstvång", "odling"]
+  },
+  {
+    "id": "primarvard-lakare-03",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Årskontroll diabetes typ 2. Aktuellt: Mår bra, ingen nattlig vattenkastning, vikten oförändrad. Tar Metformin 1000 mg morgon och kväll samt Atorvastatin 20 mg till natten. Har svårt att hålla kosten vid helger. Status: BT 142/86, BMI 31. Fötter: normala pulsar, ingen kallbrand, god känsel enligt 10 g-monofilament. HbA1c 62 mmol/mol, LDL 2,1, eGFR 71, albumin-kreatinin-kvot i urin 3,5. Bedömning: Acceptabel glukoskontroll men något över målvärdet. Njurskada stadium G2 A2, troligen diabetisk nefropati. Åtgärd: Fortsätter Metformin. Lägger till SGLT2-hämmare, Jardiance 10 mg dagligen, med information om genitala svampinfektioner och risk för uttorkning. Remiss till fotterapeut. Kallelse till diabetessköterska om tre månader.",
+    "hardWords": ["Metformin", "Atorvastatin", "kallbrand", "monofilament", "HbA1c", "LDL", "eGFR", "albumin-kreatinin-kvot", "glukoskontroll", "målvärdet", "nefropati", "SGLT2-hämmare", "Jardiance", "uttorkning", "fotterapeut", "diabetessköterska"]
+  },
+  {
+    "id": "primarvard-lakare-04",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Ryggsmärta med utstrålning sedan två veckor. Aktuellt: Smärtan började efter ett lyft. Strålar ner i vänster baksida lår och underben, domnar i stortån. Hostar och nyser gör ont. Ingen urinretention, ingen inkontinens, ingen sadelbedövning. Status: Ländryggen stel, paravertebral muskelspänning. Lasègue positiv vänster vid 40 grader. Fotledsreflexer svaga vänster, kraft i dorsalflexionen något nedsatt. Sensibilitet nedsatt lateralt på underbenet. Bedömning: Lumbalt diskbråck med påverkan på nervrot L5. Inga tecken till cauda equina. Åtgärd: Naproxen 500 mg två gånger dagligen kort tid, magskyddad med Omeprazol. Fortsatt aktivitet efter förmåga, ingen sängvila. Fysioterapi med riktade övningar. Magnetkamera om inte förbättring inom sex veckor eller vid progress.",
+    "hardWords": ["utstrålning", "domnar", "urinretention", "inkontinens", "sadelbedövning", "paravertebral", "Lasègue", "dorsalflexionen", "Sensibilitet", "diskbråck", "nervrot", "cauda equina", "Naproxen", "Omeprazol", "Fysioterapi", "Magnetkamera"]
+  },
+  {
+    "id": "primarvard-lakare-05",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Nedstämdhet och sömnsvårigheter sedan i vintras. Aktuellt: Sover fyra till fem timmar, vaknar tidigt, orkar inte med arbetet. Grubbel över ekonomin, ingen suicidal tanke eller plan. Dricker alkohol någon gång i månaden, röker inte. Tidigare episod för tre år sedan som gick över utan behandling. Status: Psykiskt: tryckt stämning, ingen psykos, ingen mani. MADRS-S 27 poäng. Somatiskt u.a. Prov: TSH, Hb, ferritin och B12 tagna. Bedömning: Medelsvår depressiv episod. Åtgärd: Sertralin 50 mg morgon, trappas upp till 100 mg efter två veckor. Information om initial ångestökning och om utsättningssymtom. Samtalsstöd via vårdcentralens kurator, återbesök om tre veckor. Sjukskrivning 50 procent i fyra veckor. Råd om sömnhygien och fysisk aktivitet.",
+    "hardWords": ["Nedstämdhet", "Grubbel", "suicidal", "psykos", "mani", "MADRS-S", "u.a.", "TSH", "ferritin", "B12", "depressiv episod", "Sertralin", "utsättningssymtom", "kurator", "sömnhygien", "Sjukskrivning"]
+  },
+  {
+    "id": "primarvard-lakare-06",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Tilltagande andfåddhet och hosta med grönt slem sedan fyra dagar. Aktuellt: Känner igen sig från tidigare skov men värre nu, orkar inte gå till brevlådan. Röker tio cigaretter dagligen och har gjort i fyrtio år. Status: AF 26, SpO2 89 procent på luft, temp 37,9. Pipande andning över båda lungfälten, förlängt expirium. CRP 48, LPK 11,2. Bedömning: Akut exacerbation av KOL, sannolikt infektiöst utlöst. Ingen misstanke om pneumoni på lungröntgen. Åtgärd: Prednisolon 30 mg i fem dagar. Doxycyklin 200 mg dag ett, därefter 100 mg dagligen i sex dagar. Salbutamol och ipratropium på spacer fyra gånger dagligen. Ökad dostäthet av den vanliga långtidsverkande bronkdilateraren. Telefonkontakt om två dagar, återbesök om en vecka. Remiss till tobaksavvänjning.",
+    "hardWords": ["skov", "SpO2", "expirium", "Pipande andning", "LPK", "exacerbation", "KOL", "pneumoni", "Prednisolon", "Doxycyklin", "Salbutamol", "ipratropium", "spacer", "bronkdilateraren", "dostäthet", "tobaksavvänjning"]
+  },
+  {
+    "id": "primarvard-lakare-07",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Halsont, feber och trötthet i tio dagar. Aktuellt: Feber upp till 39,5, svårt att svälja, ont i halsen på båda sidor. Trött och sover mycket. Ingen hosta och inga magbesvär. Status: Temp 38,6. Rodnade, svullna tonsiller med beläggningar. Ömma lymfknutor på halsens båda sidor och mindre ömma i armhålorna. Mjälten försiktigt palpabel, mjuk buk, milt öm i vänster övre kvadrant. Prov: CRP 22, LPK 14 med lymfocytos, ASAT något förhöjt. Monospot positiv. Bedömning: Infektiös mononukleos. Åtgärd: Vila efter ork, rikligt med dryck, Paracetamol vid behov. Ingen Amoxicillin eftersom utslag kan uppstå. Undvik kontaktsporter i fyra veckor på grund av mjältrupturrisk. Återbesök vid kvarstående feber över två veckor eller buksmärta.",
+    "hardWords": ["tonsiller", "beläggningar", "lymfknutor", "palpabel", "kvadrant", "lymfocytos", "ASAT", "Monospot", "mononukleos", "Amoxicillin", "mjältrupturrisk", "kontaktsporter"]
+  },
+  {
+    "id": "primarvard-lakare-08",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Anhörig ringer, patienten har varit förvirrad sedan i går kväll. Aktuellt: Kommer inte ihåg var hon bor, har kissat på sig, äter inte. Känd demens sedan två år, bor ensam med hemtjänst två gånger dagligen. Ingen feber hemma. Status: Temp 38,1, BT 138/74, puls 96. Vaken men desorienterad, nackstelhet kan inte bedömas säkert. Buken mjuk, öm över symfysen. Urinsticka positiv för nitrit. Prov: CRP 92, LPK 14, kreatinin 118, urinodling skickad. Bedömning: Delirium vid misstänkt urinvägsinfektion hos patient med demens. Åtgärd: Pivmecillinam 200 mg tre gånger dagligen. Vätska per os, tätare hemtjänstinsatser. Kontakt med anhörig. Orienteringsbedömning med klocka och kalender. Nytt besök om tolv timmar eller tidigare vid försämring.",
+    "hardWords": ["Anhörig", "demens", "hemtjänst", "desorienterad", "nackstelhet", "symfysen", "urinodling", "Delirium", "Pivmecillinam", "hemtjänstinsatser", "Orienteringsbedömning"]
+  },
+  {
+    "id": "primarvard-lakare-09",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Kontroll av hypotyreos. Aktuellt: Fryser lätt, har gått upp tre kilo, huden är torr. Ingen hjärtklappning. Tar Levaxin 100 mikrogram morgon på fastande mage, glömmer ibland på helgerna. Status: Puls 58, torr hud, långsamma reflexer, ingen struma. Prov: TSH 6,8, fritt T4 11. Bedömning: Behandlad hypotyreos med lindrig underbehandling, troligen bristande följsamhet. Åtgärd: Ökar Levaxin till 125 mikrogram dagligen. Tydlig instruktion att ta tabletten en halvtimme före frukost och inte samtidigt med järn eller kalcium. Nytt prov med TSH och fritt T4 om sex till åtta veckor. Information om tecken på överdosering, som hjärtklappning och oro.",
+    "hardWords": ["hypotyreos", "struma", "Levaxin", "mikrogram", "följsamhet", "överdosering", "fritt T4", "TSH", "hjärtklappning", "reflexer"]
+  },
+  {
+    "id": "primarvard-lakare-10",
+    "area": "primarvard-lakare",
+    "text": "Kontaktorsak: Återkommande huvudvärk med ljus- och ljudkänslighet. Aktuellt: Tio attacker senaste månaden, oftast på morgonen, varar upp till ett dygn. Illamående och synstörning som flimmer före attacken. Blir sängliggande, fungerar inte på jobbet. Tar Ipren och Alvedon utan effekt. Status: Neurologiskt u.a., ingen nackstelhet, normala pupiller. Blodtryck 122/78. Bedömning: Migrän med aura, frekvent. Åtgärd: Sumatriptan 50 mg vid attack, får tas igen efter två timmar. Förebyggande behandling med Metoprolol 50 mg dagligen trappas upp. Huvudvärksdagbok, undvika kända utlösare som sömnbrist och rött vin. Återbesök efter åtta veckor för utvärdering. Remiss till neurolog om ingen förbättring.",
+    "hardWords": ["ljus- och ljudkänslighet", "aura", "Migrän", "Sumatriptan", "Metoprolol", "Huvudvärksdagbok", "utlösare", "utvärdering", "pupiller", "Neurologiskt u.a."]
+  }
+]

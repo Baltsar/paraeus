@@ -1,0 +1,166 @@
+[
+  {
+    "id": "neurologi-01",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Plötslig svaghet i höger arm och svårighet att tala sedan en timme, anhörig larmade ambulans. Anamnes: Känd hypertoni och förmaksflimmer, tar Eliquis oregelbundet. Status: NIHSS 9, högersidig hemipares och expressiv afasi, ingen facialispares och ögonrörelserna fria. Blodtryck 178/94 och blodsocker 7,8. DT hjärna utan blödning. Bedömning: Akut ischemisk stroke i vänster hemisfär, inom tidsfönstret. Åtgärd: Trombolys med alteplas påbörjad och direkt till strokeenhet för övervakning. Blodtrycket sänks försiktigt under behandlingen. Ingen trombektomi bedöms aktuell efter angiografi. Kontroll-DT efter 24 timmar.",
+    "hardWords": [
+      "hemipares",
+      "expressiv afasi",
+      "facialispares",
+      "NIHSS",
+      "ischemisk stroke",
+      "hemisfär",
+      "Trombolys",
+      "alteplas",
+      "strokeenhet",
+      "trombektomi",
+      "angiografi"
+    ]
+  },
+  {
+    "id": "neurologi-02",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Förlorade medvetandet i tio minuter enligt maken, med ryckningar i armar och ben och efterföljande förvirring. Anamnes: Ingen tidigare episod, inget trauma mot huvudet och ingen alkohol. Status: Somnolent men orienterad, tungbett på vänster sida och inga fokala bortfall efteråt. Blodtryck 136/82 och temp 37,6. Prov: natrium 138, kalcium 2,3, blodsocker 5,4 och CRP 6. DT hjärna ua. Bedömning: Misstänkt epileptiskt anfall, oklart om generaliserat. Åtgärd: EEG planeras och körförbud gäller tills vidare, vilket patienten informerats om. MR hjärna bokas. Ingen antiepileptisk behandling startas förrän utredningen är klar. Information om att söka vid nytt anfall.",
+    "hardWords": [
+      "ryckningar",
+      "tungbett",
+      "fokala bortfall",
+      "epileptiskt anfall",
+      "generaliserat",
+      "EEG",
+      "körförbud",
+      "antiepileptisk",
+      "Somnolent"
+    ]
+  },
+  {
+    "id": "neurologi-03",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Återkommande pulserande huvudvärk på höger sida, illamående och ljuskänslighet, varar upp till ett dygn. Anamnes: Fyra attacker i månaden som utlöses av stress och sömnbrist. Ingen aura och inga neurologiska bortfall. Status: Neurologstatus ua, inga meningismtecken och normala pupiller. Blodtryck 122/76. Bedömning: Migrän utan aura, episodisk och med måttlig funktionsnedsättning. Åtgärd: Behandling i attack med sumatriptan 50 mg och metoklopramid vid illamående, tas tidigt. Förebyggande behandling med propranolol övervägs vid fortsatt hög attackfrekvens. Huvudvärksdagbok och identifiering av triggers. Information om läkemedelsöveranvändning.",
+    "hardWords": [
+      "pulserande",
+      "aura",
+      "meningismtecken",
+      "Migrän",
+      "sumatriptan",
+      "metoklopramid",
+      "propranolol",
+      "attackfrekvens",
+      "triggers",
+      "läkemedelsöveranvändning"
+    ]
+  },
+  {
+    "id": "neurologi-04",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Domningar i vänster ben och känselnedsättning upp till midjan sedan en vecka, tilltagande trötthet. Anamnes: Känd relapserande MS sedan sex år, senast skov för två år sedan. Behandlas med natalizumab var fjärde vecka. Status: Nedsatt känsel för beröring och vibration i vänster ben, positivt Lhermitte-tecken och påverkad gångförmåga men gång möjlig utan stöd. Kraft i armar och ben bevarad. Bedömning: Skov i MS med sensoriska symtom, EDSS 3,5. Åtgärd: Intravenös metylprednisolon 1 g dagligen i tre dagar. Remiss till neurologmottagning, MR hjärna och ryggmärg planeras. Information om biverkningar och om att skovet inte entydigt påverkar långtidsprognosen.",
+    "hardWords": [
+      "relapserande MS",
+      "skov",
+      "natalizumab",
+      "Lhermitte-tecken",
+      "EDSS",
+      "metylprednisolon",
+      "sensoriska symtom",
+      "långtidsprognosen",
+      "ryggmärg"
+    ]
+  },
+  {
+    "id": "neurologi-05",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Plötslig slapphet i höger ansiktshalva sedan i går, kan inte blunda på höger öga och munnen drar snett. Anamnes: Ingen öronsmärta, inga blåsor i öronen och ingen svaghet i arm eller ben. Status: Perifer facialispares på höger sida med nedsatt pannrynkning, ögat står öppet och tårarna rinner. Kraften i extremiteterna normal och talet något otydligt av paresen. Bedömning: Bell's palsy, idiopatisk perifer facialispares. Åtgärd: Prednisolon 50 mg i tio dagar med nedtrappning samt valaciklovir i sju dagar. Ögonsalva och tejpning över ögat nattetid för att skydda kornea. Information om att förloppet oftast förbättras inom några veckor.",
+    "hardWords": [
+      "slapphet",
+      "facialispares",
+      "pannrynkning",
+      "paresen",
+      "Bell's palsy",
+      "idiopatisk",
+      "valaciklovir",
+      "kornea",
+      "nedtrappning"
+    ]
+  },
+  {
+    "id": "neurologi-06",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Tilltagande stelhet i vänster arm, långsammare rörelser och kortare steg sedan ett år. Anamnes: Mikrografi och minskad armsvängning vid gång enligt anhörig. Inga fall. Status: Rigiditet i vänster arm med kugghjulstecken, vilotremor i handen, bradykinesi och reducerad mimik. Gång med små steg och stel hållning, balansen något försämrad. Bedömning: Parkinsons sjukdom, sannolikt i tidigt skede. Åtgärd: Startar levodopa med karbidopa i låg dos som trappas upp. Remiss till fysioterapi och arbetsterapi. Information om att effekten kan fluktuera och att dyskinesier kan uppstå vid högre dos. Återbesök om sex veckor med utvärdering av effekten.",
+    "hardWords": [
+      "Mikrografi",
+      "Rigiditet",
+      "kugghjulstecken",
+      "vilotremor",
+      "bradykinesi",
+      "mimik",
+      "Parkinsons sjukdom",
+      "levodopa",
+      "karbidopa",
+      "dyskinesier"
+    ]
+  },
+  {
+    "id": "neurologi-07",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Brännande känsla och domning i båda fötterna som stiger till vristen, sämre balans i mörker. Anamnes: Diabetes sedan femton år med varierande kontroll, alkohol två till tre glas dagligen. Status: Nedsatt vibrationssinne upp till knäna, nedsatt ytkänsel och reflexerna vid fotleden saknas. Romberg positiv. Inga sår men torr hud. Bedömning: Distal symmetrisk polyneuropati, sannolikt diabetesbetingad. Åtgärd: Optimering av blodsockret, alkoholrådgivning och kontroll av B-vitamin. Remiss till neurofysiologi för neurografi. Fotvård och daglig inspektion av fötterna. Information om att undvika barfota gång och om risk för fotsår.",
+    "hardWords": [
+      "vibrationssinne",
+      "ytkänsel",
+      "Romberg",
+      "polyneuropati",
+      "neurofysiologi",
+      "neurografi",
+      "Distal symmetrisk",
+      "fotsår",
+      "B-vitamin"
+    ]
+  },
+  {
+    "id": "neurologi-08",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Plötslig extrem huvudvärk som en explosion i nacken för tre timmar sedan, sedan ihållande och mycket svår. Anamnes: Inget trauma och ingen liknande episod. Har kräkts två gånger. Status: Vaken men kraftigt påverkad, nackstelhet och ljusskygghet. Blodtryck 168/96. DT hjärna visar blod i basala cisterner och misstänkt aneurysm på främre kommunicerande artär. Bedömning: Subaraknoidalblödning, ett livshotande tillstånd. Åtgärd: Larm till neurokirurgi och överflyttning för DT-angiografi, nimodipin sätts in. Strikt sängläge, smärtlindring och blodtryckskontroll. Information till anhörig om allvarligt läge. Kontroll av vakenhet varje timme.",
+    "hardWords": [
+      "nackstelhet",
+      "cisterner",
+      "aneurysm",
+      "Subaraknoidalblödning",
+      "neurokirurgi",
+      "DT-angiografi",
+      "nimodipin",
+      "sängläge",
+      "ljusskygghet"
+    ]
+  },
+  {
+    "id": "neurologi-09",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Tilltagande minnesproblem sedan ett par år, glömmer avtal och upprepar frågor enligt hustrun. Anamnes: Svårt att hitta i bekanta miljöer och behöver hjälp med ekonomin. Inga strokeinslag. Status: MMSE 22 av 30 med nedsatt minne och tidsorientering. Neurologstatus utan fokala bortfall och utan tremor. Bedömning: Misstänkt lindrig demenssjukdom med kognitiv svikt, behov av utredning. Åtgärd: Blodprov med B12, tyreoidea och kalcium, DT hjärna samt remiss till minnesmottagning. Information om att körkortsfrågan måste prövas. Anhörig erbjuds stöd och information om fullmakt och framtidsplanering.",
+    "hardWords": [
+      "MMSE",
+      "tidsorientering",
+      "fokala bortfall",
+      "demenssjukdom",
+      "tyreoidea",
+      "minnesmottagning",
+      "kognitiv svikt",
+      "fullmakt",
+      "tremor"
+    ]
+  },
+  {
+    "id": "neurologi-10",
+    "area": "neurologi",
+    "text": "Kontaktorsak: Domningar i tummen, pekfingret och långfingret på höger hand, värst på natten och skakar handen för lindring. Anamnes: Arbetar mycket med datormus och har inga besvär i andra handen. Status: Positivt Tinel-tecken över handleden, nedsatt känsel i medianusområdet och svag abduktion i tummen. Bedömning: Karpaltunnelsyndrom av måttlig till svår grad. Åtgärd: Nattlig handledsskena provas först. Remiss till neurofysiologi för nervledningsundersökning och till handkirurgi för eventuell klyvning av karpaltunneln. Information om att besvären ofta förbättras efter operation men att full känsel kan dröja. Återbesök om tre månader.",
+    "hardWords": [
+      "Tinel-tecken",
+      "medianusområdet",
+      "abduktion",
+      "Karpaltunnelsyndrom",
+      "handledsskena",
+      "nervledningsundersökning",
+      "handkirurgi",
+      "klyvning",
+      "karpaltunneln"
+    ]
+  }
+]

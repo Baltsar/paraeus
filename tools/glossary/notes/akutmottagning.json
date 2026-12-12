@@ -1,0 +1,62 @@
+[
+  {
+    "id": "akutmottagning-01",
+    "area": "akutmottagning",
+    "text": "Ankomst med ambulans. Bröstsmärta sedan fyrtio minuter, tryckande, utstrålande mot vänster arm, åtföljd av illamående och svettning. Tidigare hypertoni och rökning. Status: Blekt, kallsvettig, AF 22, SpO2 96 procent, BT 158/92, puls 98. EKG visar ST-sänkning i V4-V6, inga ST-höjningar. Troponin T 78 vid ankomst, stiger till 210 efter tre timmar. Bedömning: NSTEMI. Åtgärd: Acetylsalicylsyra 300 mg tuggad, Ticagrelor 180 mg, Nitroglycerin spray vid behov, syrgas endast vid saturation under 90 procent. Smärtlindring med Morfin. Kanyl i armvecket, prov för blodgas och elektrolyter. Remiss till hjärtintensivvård, kranskärlsröntgen planeras inom ett dygn.",
+    "hardWords": ["utstrålande", "ST-sänkning", "ST-höjningar", "Troponin T", "NSTEMI", "Acetylsalicylsyra", "Ticagrelor", "Nitroglycerin", "saturation", "blodgas", "elektrolyter", "hjärtintensivvård", "kranskärlsröntgen"]
+  },
+  {
+    "id": "akutmottagning-02",
+    "area": "akutmottagning",
+    "text": "Fall på utsträckt hand i trappan. Smärta och svullnad över handleden, kan inte röra handen, ingen känselnedsättning i fingrarna, god kapillär återfyllnad. Status: Diffus svullnad, ömhet över distala radius, inga sår, ingen deformation. Röntgen visar tvärgående fraktur i distala radius utan dislokation och utan engagemang i ledytan. Bedömning: Distal radiusfraktur, odislocerad. Åtgärd: Underarmsgips med handleden i lätt extension. Smärtlindring med Paracetamol och Ibuprofen. Röntgenkontroll efter tio dagar, gips i fyra till fem veckor. Information om att hålla armen högt, röra fingrarna och söka vid tilltagande domning eller kraftig smärta.",
+    "hardWords": ["kapillär återfyllnad", "distala radius", "dislokation", "ledytan", "radiusfraktur", "odislocerad", "Underarmsgips", "extension", "Röntgenkontroll", "domning"]
+  },
+  {
+    "id": "akutmottagning-03",
+    "area": "akutmottagning",
+    "text": "Buksmärta som flyttat från naveln till höger nedre kvadrant sedan tolv timmar, illamående, en kräkning, ingen diarré. Feber 38,2. Status: Allmänpåverkad men vaken. Buken spänd, uttalad ömhet i höger fossa, positiv släppömhet. Misstanke om peritonit. Prov: CRP 88, LPK 15,4, levervärden u.a., urinsticka utan nitrit. Bedömning: Sannolikt akut appendicit. Åtgärd: Fastande, dropp med Ringer-Acetat, smärtlindring med Morfin, illamåendebehandling med Ondansetron. Kirurg konsulterad och DT buk beställd. Patienten observeras på kirurgakuten. Blodprov för blodgruppering och bastest. Anhörig underrättad.",
+    "hardWords": ["kvadrant", "fossa", "släppömhet", "peritonit", "levervärden", "urinsticka", "nitrit", "appendicit", "Ringer-Acetat", "Ondansetron", "blodgruppering", "bastest"]
+  },
+  {
+    "id": "akutmottagning-04",
+    "area": "akutmottagning",
+    "text": "Andningsnöd sedan morgonen, känner inte igen sig i sin vanliga astma, har tagit Ventoline sex gånger utan effekt. Känd astma, sällan sjukhusvårdad. Status: Orkar inte tala hela meningar, AF 30, SpO2 91 procent, puls 118, uttalad hjälpandning, pipande andning och förlängt expirium. PEF 200 av bästa 480. Bedömning: Medelsvår till svår astmaattack. Åtgärd: Salbutamol på nebulisator upprepat, Ipratropium tillagt, Prednisolon 40 mg per os, syrgas via grimma med mål 94 till 98 procent. Blodgas visar lätt förhöjt pCO2, vilket är oroande. Klinisk kontroll var tjugonde minut. Inläggning på medicinavdelning för observation. Vid utebliven effekt tillkallas narkosläkare.",
+    "hardWords": ["hjälpandning", "expirium", "nebulisator", "Salbutamol", "Ipratropium", "Prednisolon", "grimma", "Blodgas", "pCO2", "narkosläkare"]
+  },
+  {
+    "id": "akutmottagning-05",
+    "area": "akutmottagning",
+    "text": "Inkom med förvirring och feber. Patienten hittades sittande på golvet hemma och hade inte kissat på ett dygn enligt hemtjänsten. Status: Temp 39,4, BT 88/52, puls 112, AF 26, SpO2 94, varm och torr hud, förvirrad, kan inte uppge ålder. Buken mjuk och öm över symfysen, inga resistenser. Kapillär återfyllnad förlängd. Prov: LPK 19, CRP 210, kreatinin 186, laktat 4,1, blodsocker 9,8. Blododlingar och urinodling tagna före antibiotika. Bedömning: Sepsis med misstänkt urinvägsfokus och akut njurskada. Åtgärd: Vätska 30 ml/kg kroppsvikt, Cefotaxim intravenöst efter odlingar, syrgas, blåskateter satt. Övervakning på akutvårdsavdelning.",
+    "hardWords": ["hemtjänsten", "symfysen", "Kapillär återfyllnad", "laktat", "Blododlingar", "urinodling", "Sepsis", "urinvägsfokus", "njurskada", "Cefotaxim", "blåskateter", "akutvårdsavdelning"]
+  },
+  {
+    "id": "akutmottagning-06",
+    "area": "akutmottagning",
+    "text": "Fall i hemmet, slog huvudet i en dörrkant. Var medvetslös kort enligt maken och har minneslucka för händelsen. Tar Eliquis mot förmaksflimmer. Status: Vaken, RLS 15, GCS 15, pupiller lika och reagerar, ingen nackstelhet, inga neurologiska bortfall. Blödning i hårbotten över vänster hjässa, ingen palpabel fraktur. Prov: PK 1,4, LPK 7,2, kreatinin 92. Bedömning: Lätt skallskada hos patient på antikoagulation, förhöjd risk för intrakraniell blödning. Åtgärd: DT skalle akut visar ingen blödning och ingen fraktur. Observation fyra timmar med kontroll av neurologisk status varje timme. Informerad om att återkomma direkt vid kräkning, tilltagande huvudvärk eller sänkt vakenhet.",
+    "hardWords": ["medvetslös", "minneslucka", "Eliquis", "förmaksflimmer", "RLS", "GCS", "bortfall", "hjässa", "antikoagulation", "intrakraniell blödning", "skallskada"]
+  },
+  {
+    "id": "akutmottagning-07",
+    "area": "akutmottagning",
+    "text": "Ambulans tillkallad av vänner. Patienten hade druckit stora mängder alkohol och tagit en okänd tablett. Status: Slö, reagerar på tilltal, GCS 12, AF 10, SpO2 94, puls 62, BT 104/68, smala pupiller och ytlig andning. Misstanke om opioider. Åtgärd: Naloxon 0,4 mg intravenöst, svar med bättre andning och vakenhet inom två minuter. Syrgas på mask. Kanyl satt, blodgas och etanolprov, paracetamol och salicylat i serum. EKG visar normal QT-tid. Förgiftningscentrum kontaktat. Observation på akuten i fyra timmar, risk för återfall i påverkan när Naloxon går ur. Patienten informerad och erbjuds samtal med beroendemottagning.",
+    "hardWords": ["Slö", "ytlig andning", "Naloxon", "intravenöst", "etanolprov", "salicylat", "QT-tid", "Förgiftningscentrum", "återfall", "beroendemottagning"]
+  },
+  {
+    "id": "akutmottagning-08",
+    "area": "akutmottagning",
+    "text": "Smärta i övre buken sedan i går kväll, kommer i attacker och strålar mot höger skulderblad. Illamående, kräkts två gånger. Ätit fet mat innan. Feber 37,8. Status: Buken mjuk, uttalad ömhet i epigastriet och höger hypokondrium, positivt Murphys tecken, ingen peritonit. Prov: CRP 45, LPK 11, ALP 210, bilirubin 22, amylas normalt. Ultraljud buk visar gallblåsa med stenar och förtjockad vägg, ingen dilatation av gallgångarna. Bedömning: Akut gallstensanfall, möjligen kolecystit. Åtgärd: Fastande, vätska intravenöst, smärtlindring, antibiotika efter bedömning, kirurgkonsult. Planerad kolecystektomi inom några veckor.",
+    "hardWords": ["skulderblad", "epigastriet", "hypokondrium", "Murphys tecken", "peritonit", "ALP", "bilirubin", "amylas", "Ultraljud", "dilatation", "gallstensanfall", "kolecystit", "kolecystektomi"]
+  },
+  {
+    "id": "akutmottagning-09",
+    "area": "akutmottagning",
+    "text": "Utslag och andnöd tio minuter efter att ha ätit jordnötter på restaurang. Känner igen reaktionen från tidigare och har Adrenalinpenna med sig men har inte använt den. Status: Rodnade kinder, urtikaria på bål och armar, svullnad i läppar och tunga, hes röst, stridor, AF 28, SpO2 92, BT 102/64, puls 124. Bedömning: Anafylaxi, grad III. Åtgärd: Adrenalin 0,5 mg intramuskulärt i lårets utsida, upprepas efter fem minuter. Syrgas, vätska intravenöst, Kortison och antihistamin som tillägg. Patienten ligger plant med höjda ben. Observeras minst sex timmar på akuten på grund av risk för sen reaktion. Remiss till allergimottagning, ny adrenalinpenna ordinerad, information om att alltid bära två pennor.",
+    "hardWords": ["urtikaria", "stridor", "Anafylaxi", "intramuskulärt", "Kortison", "antihistamin", "allergimottagning", "sen reaktion", "Adrenalinpenna"]
+  },
+  {
+    "id": "akutmottagning-10",
+    "area": "akutmottagning",
+    "text": "Svarta, illaluktande avföringar sedan två dagar och yrsel vid uppresning. Tar Alvedon och Ipren mot knäsmärta, Ipren dagligen i flera månader. Status: Blekt, kallsvettig, puls 104, BT 96/58, AF 20, SpO2 98. Buken mjuk, ingen ömhet, inga resistenser. Rektalpalpation: svart avföring, inga hemorrojder. Prov: Hb 84, LPK 9, trombocyter 240, kreatinin 98, PK 1,1. Bedömning: Övre gastrointestinal blödning, sannolikt ulkus utlöst av NSAID. Åtgärd: Två grova infarter, vätska, blodgruppering och bastest, transfusion vid Hb under 70 eller vid cirkulationspåverkan. Protonpumpshämmare intravenöst, gastroskopi akut. Ipren utsatt. Patienten fastande, övervakning.",
+    "hardWords": ["illaluktande", "uppresning", "resistenser", "Rektalpalpation", "hemorrojder", "trombocyter", "ulkus", "NSAID", "blodgruppering", "Protonpumpshämmare", "gastroskopi", "cirkulationspåverkan"]
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "onkologi-01",
+    "area": "onkologi",
+    "text": "Diagnos: Bröstcancer höger sida, invasiv duktal typ, hormonreceptorpositiv, HER2-negativ, T2N1M0. Behandling: Genomgått bröstbevarande kirurgi och strålbehandling. Pågående adjuvant cytostatika enligt EC-schema, fjärde cykeln av fyra. Status: Trötthet grad 2, håravfall och lindrigt illamående men ingen kräkning. Neutrofiler 1,8, Hb 112 och leverprover ua. Bedömning: God tolerans av behandlingen, inga tecken till neutropen feber. Åtgärd: Avslutar cytostatika och fortsätter med tamoxifen i fem år. Antiemetika enligt schema. Information om att kontakta vid feber över 38 och om att benmärg och slemhinnor återhämtar sig efter avslutad kur.",
+    "hardWords": [
+      "invasiv duktal",
+      "hormonreceptorpositiv",
+      "HER2-negativ",
+      "adjuvant",
+      "cytostatika",
+      "EC-schema",
+      "Neutrofiler",
+      "neutropen feber",
+      "tamoxifen",
+      "Antiemetika",
+      "benmärg"
+    ]
+  },
+  {
+    "id": "onkologi-02",
+    "area": "onkologi",
+    "text": "Diagnos: Icke-småcellig lungcancer, adenokarcinom, stadium IV med skelettmetastaser. Behandling: Palliativ cytostatika i första linjen, pågående andra cykeln, samt bisfosfonat var fjärde vecka. Status: Smärta i ryggen som kräver morfin, andfåddhet vid lätt ansträngning och viktnedgång tre kilo. ECOG 2. Bedömning: Progredierande sjukdom med påverkan på allmäntillståndet, palliativt skede. Åtgärd: Smärtan regleras med långverkande morfin och genombrottsdos. Syrgas vid behov, kontakt med palliativa teamet och kurator. Information om att syftet är symtomlindring och inte bot. Anhörigsamtal planeras.",
+    "hardWords": [
+      "Icke-småcellig",
+      "adenokarcinom",
+      "stadium IV",
+      "skelettmetastaser",
+      "Palliativ cytostatika",
+      "bisfosfonat",
+      "ECOG",
+      "genombrottsdos",
+      "palliativa teamet",
+      "Progredierande"
+    ]
+  },
+  {
+    "id": "onkologi-03",
+    "area": "onkologi",
+    "text": "Diagnos: Koloncancer i vänster kolon, stadium III med två positiva lymfkörtlar, opererad med hemikolektomi. Behandling: Adjuvant oxaliplatin och fluorouracil enligt FOLFOX, planerat tolv cykler. Status: Nu efter åttonde cykeln med kvarstående stickningar i fingrarna vid kyla, grad 1 neuropati. Inga diarréer, god aptit och stabil vikt. Bedömning: Godtagbar toxicitet, behandlingen fortsätter som planerat. Åtgärd: Dosreduktion av oxaliplatin övervägs om neuropatin tilltar. Information om att undvika kalla drycker och att höra av sig vid feber eller uttalad diarré. Kontroll av CEA och DT thorax buk om tre månader.",
+    "hardWords": [
+      "hemikolektomi",
+      "oxaliplatin",
+      "fluorouracil",
+      "FOLFOX",
+      "neuropati",
+      "toxicitet",
+      "Dosreduktion",
+      "CEA",
+      "DT thorax buk"
+    ]
+  },
+  {
+    "id": "onkologi-04",
+    "area": "onkologi",
+    "text": "Diagnos: Prostatacancer med skelettmetastaser, högt PSA och Gleason 9. Behandling: Hormonbehandling med LHRH-analog var tredje månad samt abirateron och prednisolon. Status: Ingen smärta i nuläget, lindriga vallningar och trötthet. Vikten stabil. PSA har sjunkit från 320 till 12 och testosteron ligger i kastrationsnivå. Bedömning: God behandlingsrespons, sjukdomen i remission. Åtgärd: Fortsätter behandlingen och kontrollerar PSA var tredje månad. Bentätheten följs med DXA och kalcium plus D-vitamin ges. Information om biverkningar som trötthet, värmevallningar och risk för benskörhet.",
+    "hardWords": [
+      "Gleason",
+      "LHRH-analog",
+      "abirateron",
+      "kastrationsnivå",
+      "remission",
+      "Bentätheten",
+      "DXA",
+      "benskörhet",
+      "Hormonbehandling"
+    ]
+  },
+  {
+    "id": "onkologi-05",
+    "area": "onkologi",
+    "text": "Diagnos: Hodgkins lymfom, nodulär skleros, stadium IIA med mediastinal körtel. Behandling: ABVD-schema, planerat sex cykler och nu halvvägs. Status: Lindrigt illamående dag två till tre efter kuren, trötthet men arbetar deltid. Feberfri och inga infektioner. Blodvärdena stabila med Hb 118 och LPK 4,2. Bedömning: Partiell remission enligt interim-PET med minskad uptake i mediastinum. Åtgärd: Fortsätter enligt schema med oförändrad dos. Kontroll av lungfunktion före nästa kur på grund av bleomycin. Information om att undvika graviditet under behandlingen och om seneffekter på hjärtat.",
+    "hardWords": [
+      "Hodgkins lymfom",
+      "nodulär skleros",
+      "mediastinal",
+      "ABVD-schema",
+      "interim-PET",
+      "uptake",
+      "bleomycin",
+      "seneffekter",
+      "remission"
+    ]
+  },
+  {
+    "id": "onkologi-06",
+    "area": "onkologi",
+    "text": "Diagnos: Malignt melanom på vänster underben, Breslow 2,4 mm, ulcererat, Clark IV, sentinel node positiv i ljumsken. Behandling: Genomgått excision med vida marginaler och lymfkörtelutrymning, nu adjuvant immunterapi med pembrolizumab var tredje vecka. Status: Trötthet och lindrig klåda, inga tecken till kolit eller tyreoideapåverkan. Leverprover och TSH kontrolleras före varje kur. Bedömning: Adjuvant behandling pågår, inga recidiv vid klinisk undersökning. Åtgärd: Fortsätter ett år totalt. Information om att rapportera diarréer, hudutslag eller andfåddhet eftersom immunrelaterade biverkningar kan uppstå sent. DT och hudkontroll var sjätte månad.",
+    "hardWords": [
+      "Malignt melanom",
+      "Breslow",
+      "ulcererat",
+      "Clark IV",
+      "sentinel node",
+      "vida marginaler",
+      "lymfkörtelutrymning",
+      "pembrolizumab",
+      "immunterapi",
+      "tyreoideapåverkan",
+      "immunrelaterade"
+    ]
+  },
+  {
+    "id": "onkologi-07",
+    "area": "onkologi",
+    "text": "Diagnos: Bröstcancer med pågående adjuvant cytostatika. Status: Inkommer med feber 38,9 och frossa dagen efter kur, ingen fokal infektion. Temp 38,8, blodtryck 104/62 och puls 112. LPK 0,6 med neutrofiler 0,2 och CRP 68. Blododlingar tagna perifert och via port. Bedömning: Febril neutropeni, ett allvarligt tillstånd som kräver omedelbar behandling. Åtgärd: Empirisk bredspektrumantibiotika med pip-tazobactam intravenöst inom en timme. Vätska och febermätning var fjärde timme. Isolering med omvänd barriär. Nästa kur skjuts upp och dosen reduceras, tillväxtfaktor övervägs. Information om att feber alltid ska leda till kontakt.",
+    "hardWords": [
+      "fokal infektion",
+      "neutrofiler",
+      "Febril neutropeni",
+      "bredspektrumantibiotika",
+      "pip-tazobactam",
+      "omvänd barriär",
+      "tillväxtfaktor",
+      "Blododlingar",
+      "port"
+    ]
+  },
+  {
+    "id": "onkologi-08",
+    "area": "onkologi",
+    "text": "Diagnos: Cervixcancer stadium IIB, skivepitelcancer, tumör cirka fyra centimeter. Behandling: Kombinerad strålbehandling med cisplatin veckovis, extern strålning mot lilla bäckenet och efterföljande brachyterapi. Status: Fem veckor in i behandlingen med diarréer grad 2 och brännande sveda vid miktion, ingen feber. Hb 104. Bedömning: Godtagbar akut toxicitet, tumören har minskat vid gynekologisk undersökning. Åtgärd: Loperamid vid diarré, rikligt drickande och slemhinnebeskydd. Dosreduktion av cisplatin övervägs. Information om att biverkningarna ofta avtar efter avslutad behandling och om långsiktig kontroll av tarm och blåsa.",
+    "hardWords": [
+      "skivepitelcancer",
+      "brachyterapi",
+      "lilla bäckenet",
+      "akut toxicitet",
+      "Loperamid",
+      "slemhinnebeskydd",
+      "miktion",
+      "Cervixcancer",
+      "Dosreduktion"
+    ]
+  },
+  {
+    "id": "onkologi-09",
+    "area": "onkologi",
+    "text": "Diagnos: Icke-småcellig lungcancer med EGFR-mutation, stadium IV med pleurautgjutning. Behandling: Målinriktad behandling med osimertinib dagligen sedan åtta månader. Status: Lindrigt hudutslag i ansiktet, inga diarréer och minskad andfåddhet. Kan gå i trappor utan paus. Bedömning: Partiell respons på DT med krympande primärtumör och minskad utgjutning. Åtgärd: Fortsätter osimertinib, hudvård med fuktande kräm och solskydd. Kontroll av EKG på grund av risk för QT-förlängning. Information om att behandlingen inte botar men bromsar sjukdomen och att nya resistensmekanismer kan uppstå.",
+    "hardWords": [
+      "EGFR-mutation",
+      "pleurautgjutning",
+      "Målinriktad",
+      "osimertinib",
+      "Partiell respons",
+      "primärtumör",
+      "QT-förlängning",
+      "resistensmekanismer",
+      "utgjutning"
+    ]
+  },
+  {
+    "id": "onkologi-10",
+    "area": "onkologi",
+    "text": "Diagnos: Seminom i vänster testikel, stadium I, opererad med inguinal orkiektomi. Behandling: Ingen cytostatika, planerad uppföljning enligt schema med tumörmarkörer och DT. Status: Mår bra, inga besvär och normal vikt. Tumörmarkörerna AFP, hCG och LDH ligger inom referens. DT buk och retroperitoneum utan tecken till recidiv. Bedömning: Komplett remission efter operation, låg risk för återfall. Åtgärd: Fortsätter kontroller med halvårsintervall i två år, därefter årligen. Information om att undersöka motsatt testikel och att söka vid knöl eller tyngdkänsla. Fertiliteten utredd före operationen och spermier frysta.",
+    "hardWords": [
+      "Seminom",
+      "inguinal orkiektomi",
+      "tumörmarkörer",
+      "AFP",
+      "hCG",
+      "LDH",
+      "Komplett remission",
+      "halvårsintervall",
+      "retroperitoneum"
+    ]
+  }
+]

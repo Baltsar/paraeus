@@ -1,0 +1,12 @@
+/* What the story and the one-pager share: the self-hosted fonts and the door's five
+   colours. The names start with --door- so they never meet the app's own tokens,
+   which load on the same page in app mode. */
+@import "../styles/fonts.css";
+
+:root {
+  --door-sinopia: #9a4b33;
+  --door-ink: #1e211b;
+  --door-plaster: #f7f7f2;
+  --door-plaster-dim: #edefe7;
+  --door-sage: #dbe7df;
+}

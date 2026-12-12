@@ -1,0 +1,183 @@
+[
+  {
+    "id": "lungmedicin-01",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Tilltagande andfåddhet, hosta med gulgrönt slem och pip i bröstet sedan tre dagar. Aktuellt: 69-årig kvinna, känd KOL i stadium III, hemsyrgas nattetid, två exacerbationer senaste året. Status: Andningsfrekvens 26, saturation 87 procent, använder hjälpmuskler, spridda ronki. Prov: CRP 46, LPK 12, blodgas visar pH 7,36 och pCO2 7,2. Bedömning: Akut KOL-exacerbation utan acidos. Åtgärd: Inhalationssteroider och kortverkande betaagonist via nebulisator, Prednisolon i fem dagar, Amoxicillin. Syrgas med målsaturation 88 till 92 procent. Kontroll av blodgas om två timmar, information om inhalatorteknik.",
+    "hardWords": [
+      "hemsyrgas",
+      "exacerbationer",
+      "hjälpmuskler",
+      "ronki",
+      "blodgas",
+      "pCO2",
+      "acidos",
+      "Inhalationssteroider",
+      "betaagonist",
+      "nebulisator",
+      "målsaturation",
+      "inhalatorteknik"
+    ]
+  },
+  {
+    "id": "lungmedicin-02",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Akut andnöd och väsande andning efter att ha varit förkyld, kan inte prata hela meningar. Aktuellt: 19-årig kvinna med känd astma, använt sin spray många gånger utan effekt. Status: Andningsfrekvens 30, puls 124, saturation 92 procent, uttalad obstruktivitet med tysta lungbaser. Prov: Peak expiratory flow 180 av förväntat 450. Bedömning: Svår astmaexacerbation. Åtgärd: Syrgas, Salbutamol och Ipratropium via nebulisator upprepade gånger, Prednisolon 40 mg peroralt. Magnesiumsulfat intravenöst övervägs. Övervakning på akutvårdsavdelning, information om förebyggande behandling och skriftlig astmaplan.",
+    "hardWords": [
+      "obstruktivitet",
+      "lungbaser",
+      "Peak expiratory flow",
+      "astmaexacerbation",
+      "Salbutamol",
+      "Ipratropium",
+      "nebulisator",
+      "peroralt",
+      "Magnesiumsulfat",
+      "akutvårdsavdelning",
+      "astmaplan"
+    ]
+  },
+  {
+    "id": "lungmedicin-03",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Feber, frossa och huggande smärta i höger sida vid andning sedan två dagar. Aktuellt: 67-årig man, rökare, ingen tidigare lunginflammation. Status: Temp 39,0, andningsfrekvens 24, saturation 92 procent, dämpat andningsljud och krepitationer basal höger. Prov: CRP 220, LPK 16,8, kreatinin 104, urinsticka negativ. Lungröntgen visar infiltrat i höger underlob. Bedömning: Samhällsförvärvad pneumoni, CRB-65 ett poäng. Åtgärd: Fenoximetylpenicillin och behandling i hemmet med täta kontroller. Information om att höra av sig vid försämrad andning eller kvarstående feber efter tre dagar.",
+    "hardWords": [
+      "frossa",
+      "dämpat",
+      "krepitationer",
+      "andningsljud",
+      "Lungröntgen",
+      "infiltrat",
+      "underlob",
+      "Samhällsförvärvad pneumoni",
+      "CRB-65",
+      "Fenoximetylpenicillin"
+    ]
+  },
+  {
+    "id": "lungmedicin-04",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Plötslig andnöd och stickande bröstsmärta sedan i morse, hosta med lite blod. Aktuellt: 54-årig kvinna, stillasittande arbete, nyligen lång flygresa, tar p-piller. Status: Andningsfrekvens 28, puls 112, saturation 91 procent, svullnad i vänster vad. Prov: D-dimer kraftigt förhöjt, troponin lätt förhöjt, blodgas visar hypoxi. DT lungartär visar emboli i höger lungartärs grenar. Bedömning: Lungemboli utan cirkulatorisk påverkan. Åtgärd: Dalteparin subkutant, sedan Apixaban i minst tre månader. Syrgas, information om antikonception och att söka vid andnöd eller blodig upphostning.",
+    "hardWords": [
+      "D-dimer",
+      "troponin",
+      "hypoxi",
+      "lungartär",
+      "Lungemboli",
+      "cirkulatorisk",
+      "Dalteparin",
+      "Apixaban",
+      "antikonception",
+      "upphostning"
+    ]
+  },
+  {
+    "id": "lungmedicin-05",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Plötslig stickande bröstsmärta och andnöd efter vila, hög och smal ung man. Aktuellt: 23-årig man, rökare, tidigare frisk. Status: Andningsfrekvens 22, saturation 95 procent, dämpat andningsljud och hyperresonans över höger lungsida. Prov: Lungröntgen visar pneumothorax med kollaps av höger lunga, cirka tre centimeter mellan lungkant och bröstkorgsvägg. Bedömning: Primär spontan pneumothorax utan cirkulatorisk påverkan. Åtgärd: Pleuradränage i femte interkostalrummet, syrgas. Röntgenkontroll efter dränage. Information om rökstopp och att undvika flygresa till dess att lungan är utvidgad.",
+    "hardWords": [
+      "hyperresonans",
+      "pneumothorax",
+      "kollaps",
+      "lungkant",
+      "bröstkorgsvägg",
+      "Primär spontan",
+      "Pleuradränage",
+      "interkostalrummet",
+      "dränage",
+      "utvidgad"
+    ]
+  },
+  {
+    "id": "lungmedicin-06",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Torrhosta, trötthet och lätt andfåddhet sedan tre månader. Aktuellt: 36-årig kvinna, inga kända sjukdomar, inga mediciner. Status: Inga ronki, saturation 96 procent, lätt förstorade lymfkörtlar på halsen. Prov: CRP 14, ACE förhöjt, kalcium lätt förhöjt. DT thorax visar bilaterala hiluslymfkörtlar och diskreta infiltrat. Bronkoskopi med transbronkiell biopsi visar icke-kaseösa granulom. Bedömning: Sarkoidos i stadium II. Åtgärd: Avvaktar behandling eftersom besvären är lindriga. Kontroll av lungfunktion och röntgen om sex månader. Information om att söka vid försämrad andning eller feber.",
+    "hardWords": [
+      "ronki",
+      "lymfkörtlar",
+      "ACE",
+      "hiluslymfkörtlar",
+      "infiltrat",
+      "Bronkoskopi",
+      "transbronkiell",
+      "icke-kaseösa granulom",
+      "Sarkoidos",
+      "lungfunktion"
+    ]
+  },
+  {
+    "id": "lungmedicin-07",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Progredierande andfåddhet vid ansträngning och torrhosta sedan ett år. Aktuellt: 72-årig man, tidigare byggnadsarbetare, rökstopp för tio år sedan. Status: Bilaterala basala krepitationer, trumpinnar, saturation 89 procent vid gång. Prov: Spirometri visar restriktivt mönster med sänkt diffusionskapacitet. HRCT visar honungskakemönster och traktionsbronkiektasier. Bedömning: Idiopatisk lungfibros utan tecken till aktiv infektion. Åtgärd: Pirfenidon startas efter leverprovskontroll. Remiss till lungtransplantationsutredning diskuteras. Information om vaccination mot influensa och pneumokocker. Kontroll av lungfunktion var tredje månad.",
+    "hardWords": [
+      "Progredierande",
+      "krepitationer",
+      "trumpinnar",
+      "Spirometri",
+      "restriktivt",
+      "diffusionskapacitet",
+      "honungskakemönster",
+      "traktionsbronkiektasier",
+      "Idiopatisk lungfibros",
+      "Pirfenidon",
+      "lungtransplantationsutredning"
+    ]
+  },
+  {
+    "id": "lungmedicin-08",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Hosta med blodigt slem, nattliga svettningar och viktnedgång sedan två månader. Aktuellt: 39-årig man, född i ett land med hög tuberkulosförekomst, inga tidigare lungbesvär. Status: Avmagrad, subfebril, krepitationer över vänster lungspets. Prov: CRP 62, LPK 10,4. Lungröntgen visar kaviteter i vänster övre lob. Sputum visar syrafasta stavar, PCR positiv för Mycobacterium tuberculosis. Bedömning: Öppen lungtuberkulos. Åtgärd: Isolering på infektionsklinik, behandling med Rifampicin, Isoniazid, Pyrazinamid och Etambutol. Smittspårning startas. Information om leverpåverkan och att behandlingen varar i sex månader.",
+    "hardWords": [
+      "tuberkulosförekomst",
+      "subfebril",
+      "krepitationer",
+      "lungspets",
+      "kaviteter",
+      "syrafasta stavar",
+      "Mycobacterium tuberculosis",
+      "lungtuberkulos",
+      "Rifampicin",
+      "Isoniazid",
+      "Pyrazinamid",
+      "Etambutol"
+    ]
+  },
+  {
+    "id": "lungmedicin-09",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Kronisk hosta med rikliga grönaktiga upphostningar sedan flera år, nu täta infektioner. Aktuellt: 61-årig kvinna, flera pneumonier senaste året, aldrig rökt. Status: Fingertopparna breda, utbredda rassel över båda lungfälten. Prov: Sputumodling visar Pseudomonas aeruginosa. Spirometri visar lätt obstruktivitet. HRCT visar bronkiektasier i nedre loberna. Bedömning: Bronkiektasier med kronisk kolonisation. Åtgärd: Daglig slemhosteteknik med PEP-flöjt och mukolytika vid behov. Intermittent antibiotika vid exacerbation. Information om vaccinationer och att undvika rök. Remiss till fysioterapi för andningsträning.",
+    "hardWords": [
+      "upphostningar",
+      "rassel",
+      "lungfälten",
+      "Sputumodling",
+      "Pseudomonas aeruginosa",
+      "Spirometri",
+      "obstruktivitet",
+      "bronkiektasier",
+      "kolonisation",
+      "slemhosteteknik",
+      "PEP-flöjt",
+      "mukolytika",
+      "andningsträning"
+    ]
+  },
+  {
+    "id": "lungmedicin-10",
+    "area": "lungmedicin",
+    "text": "Kontaktorsak: Kraftig snarkning, dagtrötthet och huvudvärk på morgonen, sambon har sett andningsuppehåll. Aktuellt: 52-årig man, BMI 36, blodtrycksbehandlad, ingen sömnmedicin. Status: Trångt svalg, stora tonsiller, uttalad dagtrötthet med Epworth-sömnighetsskala 16. Prov: Nattlig polygrafi visar apné-hypopnéindex 34 per timme och upprepade syrgasfall. Bedömning: Obstruktiv sömnapné av måttlig till svår grad. Åtgärd: CPAP-behandling med tryckjustering via titrering. Information om viktnedgång och att alkohol försämrar besvären. Uppföljning av följsamhet efter tre månader, remiss till öronklinik för bettskena övervägs.",
+    "hardWords": [
+      "andningsuppehåll",
+      "svalg",
+      "tonsiller",
+      "Epworth-sömnighetsskala",
+      "polygrafi",
+      "apné-hypopnéindex",
+      "syrgasfall",
+      "sömnapné",
+      "CPAP",
+      "titrering",
+      "följsamhet",
+      "bettskena"
+    ]
+  }
+]

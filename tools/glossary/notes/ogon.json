@@ -1,0 +1,165 @@
+[
+  {
+    "id": "ogon-01",
+    "area": "ogon",
+    "text": "Kontaktorsak: Kraftig värk i höger öga och huvudvärk sedan i morse, illamående och dimsyn. Aktuellt: Har sett ringar runt ljus. Status: Visus höger 0,1 och vänster 1,0. Ögat är rodnat, kornea grumlig och pupillen medelvid och ljusstel. Tensiometer visar tryck 48 mmHg. Undersökning: Gonioskopi visar sluten kammarvinkel. Bedömning: Akut slutenvinkelglaukom. Åtgärd: Omedelbar trycksänkning med acetazolamid intravenöst, pilokarpin droppar och betablockerare lokalt. Remiss till ögonklinik akut för laseriridotomi. Information om att behandlingen måste ske skyndsamt för att undvika bestående synförlust, och att det andra ögat också behöver profylaktisk behandling.",
+    "hardWords": [
+      "dimsyn",
+      "Visus",
+      "kornea",
+      "ljusstel",
+      "Tensiometer",
+      "Gonioskopi",
+      "kammarvinkel",
+      "slutenvinkelglaukom",
+      "acetazolamid",
+      "pilokarpin",
+      "laseriridotomi"
+    ]
+  },
+  {
+    "id": "ogon-02",
+    "area": "ogon",
+    "text": "Kontaktorsak: Plötsliga ljusblixtar och ett skymfält i vänster synfält sedan två dagar, känns som en ridå. Aktuellt: Närsynt med styrka minus sex. Ingen smärta och inget trauma. Status: Visus vänster 0,5. Undersökning: Ögonbottenundersökning efter dilatation visar en hästskoformad ruptur i övre temporal kvadrant med avlossad näthinna ner mot makula. Ingen synlig blödning i glaskroppen. Bedömning: Regmatogen näthinneavlossning som hotar synen. Åtgärd: Remiss till ögonklinik för operation med vitrektomi och gas eller buckle samma vecka. Information om att hålla huvudet i anvisat läge efter operationen och om att undvika flygresor med gas i ögat. Kontroll dagen efter ingreppet.",
+    "hardWords": [
+      "skymfält",
+      "Närsynt",
+      "dilatation",
+      "hästskoformad ruptur",
+      "kvadrant",
+      "näthinna",
+      "makula",
+      "glaskroppen",
+      "Regmatogen näthinneavlossning",
+      "vitrektomi",
+      "buckle"
+    ]
+  },
+  {
+    "id": "ogon-03",
+    "area": "ogon",
+    "text": "Kontaktorsak: Rött, rinnande öga med grönaktigt sekret sedan tre dagar, båda ögonen men värst höger. Aktuellt: Inga synstörningar, ingen smärta och ingen ljuskänslighet. Status: Konjunktival injektion och rikligt med purulent sekret i ögonvrån. Kornea klar och pupillen reagerar normalt. Visus 1,0 på båda ögonen. Bedömning: Akut bakteriell konjunktivit. Åtgärd: Fusidinsyraögondroppar två gånger dagligen i fem dagar, tvätta händerna och undvik att dela handduk. Ingen kontaktlinsanvändning under behandlingen. Information om att besvären kan smitta och att återbesök inte behövs om det blir bättre, men att man ska söka vid värk eller nedsatt syn.",
+    "hardWords": [
+      "Konjunktival injektion",
+      "purulent",
+      "konjunktivit",
+      "Fusidinsyraögondroppar",
+      "Kornea",
+      "ljuskänslighet",
+      "kontaktlinsanvändning",
+      "ögonvrån"
+    ]
+  },
+  {
+    "id": "ogon-04",
+    "area": "ogon",
+    "text": "Kontaktorsak: Kallelse till ögonbottenfotografering på grund av diabetes sedan tolv år. Aktuellt: HbA1c 68, blodtryck 142/84 och inga synbesvär. Status: Visus 0,9 bilateralt med egen korrektion. Undersökning: Färgfotografi av näthinnan visar flera mikroaneurysm och punktformiga blödningar i bakre polen samt hårda exsudat nära makula men inget ödem. Inga nybildade kärl. Bedömning: Icke-proliferativ diabetisk retinopati av måttlig grad utan makulaödem. Åtgärd: Ny fotografering om sex månader. Information om vikten av blodsockerkontroll och rökstopp. Remiss till diabetesmottagning för optimering av behandlingen. Ingen åtgärd i ögat nu.",
+    "hardWords": [
+      "ögonbottenfotografering",
+      "mikroaneurysm",
+      "exsudat",
+      "makula",
+      "proliferativ",
+      "retinopati",
+      "makulaödem",
+      "HbA1c",
+      "korrektion"
+    ]
+  },
+  {
+    "id": "ogon-05",
+    "area": "ogon",
+    "text": "Kontaktorsak: Långsamt försämrad syn på båda ögonen, svårt att läsa och att känna igen ansikten. Aktuellt: Inga blixtar och inga skymfält. Status: Visus höger 0,4 och vänster 0,3, förbättras inte nämnvärt vid hål. Undersökning: Ögonbotten visar drusen och pigmentförändringar i makula bilateralt, inga tecken till blödning eller vätska. Amslerkort visar metamorfopsi på höger öga. Bedömning: Torr åldersrelaterad makuladegeneration. Åtgärd: Ingen botande behandling finns, remiss till ögonklinik för bedömning av förstoringshjälpmedel. Information om att kontrollera synen med Amslerkort hemma och att söka snabbt vid plötslig försämring eller skevhet. Rökstopp rekommenderas.",
+    "hardWords": [
+      "drusen",
+      "pigmentförändringar",
+      "makula",
+      "Amslerkort",
+      "metamorfopsi",
+      "makuladegeneration",
+      "förstoringshjälpmedel",
+      "skevhet"
+    ]
+  },
+  {
+    "id": "ogon-06",
+    "area": "ogon",
+    "text": "Kontaktorsak: Kraftig smärta, ljuskänslighet och dimsyn i höger öga sedan två dagar. Använder månadslinser och har sovit med dem. Aktuellt: Inget trauma. Status: Visus höger 0,3. Uttalad injektion och ett gråvitt infiltrat centralt på kornea med omgivande ödem. Undersökning: Spaltlampa visar fluoresceinfärgning och en epiteldefekt över infiltratet. Skrapning skickad för odling. Bedömning: Misstänkt bakteriellt kornealt ulcus, ett allvarligt tillstånd. Åtgärd: Linsanvändning stoppas omedelbart. Intensiv behandling med droppar varje timme, initialt cefalosporin och aminoglykosid. Remiss till ögonklinik akut för behandling dygnet runt. Information om risk för bestående synnedsättning.",
+    "hardWords": [
+      "infiltrat",
+      "kornea",
+      "ödem",
+      "Spaltlampa",
+      "fluoresceinfärgning",
+      "epiteldefekt",
+      "kornealt ulcus",
+      "cefalosporin",
+      "aminoglykosid",
+      "Skrapning"
+    ]
+  },
+  {
+    "id": "ogon-07",
+    "area": "ogon",
+    "text": "Kontaktorsak: Gradvis dimsyn på båda ögonen, bländning vid motljus och svårt att köra bil i mörker. Aktuellt: Inga smärtor och inget dubbelseende. Status: Visus höger 0,5 och vänster 0,4, förbättras till 0,9 respektive 0,8 vid hål. Undersökning: Spaltlampa visar grumlig lins med kärnförändringar, övriga främre segment ua. Ögontryck 15 mmHg bilateralt. Bedömning: Senil katarakt bilateralt, operationsindikation föreligger. Åtgärd: Planeras för facoemulsifikation med konstgjord lins på höger öga först. Preoperativ mätning av ögat och information om komplikationer som efterstarr och näthinneavlossning. Droppbehandling efter operationen i fyra veckor.",
+    "hardWords": [
+      "bländning",
+      "katarakt",
+      "facoemulsifikation",
+      "konstgjord lins",
+      "efterstarr",
+      "näthinneavlossning",
+      "Ögontryck",
+      "Spaltlampa",
+      "Senil katarakt"
+    ]
+  },
+  {
+    "id": "ogon-08",
+    "area": "ogon",
+    "text": "Kontaktorsak: Rött öga med värk, ljuskänslighet och måttligt nedsatt syn sedan fyra dagar. Aktuellt: Känd ankyloserande spondylit sedan ung ålder och inget trauma. Status: Visus höger 0,6, rodnad kring limbuskanten och pupillen något oregelbunden. Undersökning: Spaltlampa visar celler och fibrin i främre kammaren samt precipitater på korneas baksida. Ögontryck 12 mmHg. Bedömning: Akut främre uveit, sannolikt associerad med spondylartrit. Åtgärd: Intensiv behandling med kortison- och cykloplegiska droppar, remiss till ögonklinik inom ett dygn. SR och CRP kontrolleras. Information om att uveit kan återkomma och att snabb behandling skyddar synen.",
+    "hardWords": [
+      "ankyloserande spondylit",
+      "limbuskanten",
+      "fibrin",
+      "främre kammaren",
+      "precipitater",
+      "uveit",
+      "cykloplegiska",
+      "spondylartrit",
+      "SR"
+    ]
+  },
+  {
+    "id": "ogon-09",
+    "area": "ogon",
+    "text": "Kontaktorsak: Kontroll av öppenvinkelglaukom, inga besvär. Aktuellt: Behandlad med latanoprost på kvällen i båda ögonen sedan fem år. Har ibland rodnad i ögonen. Status: Visus 0,9 bilateralt. Ögontryck 18 mmHg höger och 16 mmHg vänster. Undersökning: Synfältsundersökning visar ett begynnande bågbundet skotom på vänster öga, ögonbotten med utvidgad cup i papillen och CDR 0,7. Bedömning: Öppenvinkelglaukom med lätt progress, trycket i målområdet. Åtgärd: Fortsätter latanoprost och kontroll om sex månader med ny synfältsundersökning och OCT av papillen. Information om att dropparna ska tas varje kväll och inte avbrytas utan kontakt.",
+    "hardWords": [
+      "öppenvinkelglaukom",
+      "latanoprost",
+      "Synfältsundersökning",
+      "bågbundet skotom",
+      "cup",
+      "papillen",
+      "CDR",
+      "progress",
+      "OCT"
+    ]
+  },
+  {
+    "id": "ogon-10",
+    "area": "ogon",
+    "text": "Kontaktorsak: Plötsliga flugor och en ring i synfältet på höger öga sedan en vecka, inga blixtar. Aktuellt: Inget trauma och ingen tidigare ögonsjukdom. Status: Visus 1,0 på båda ögonen. Undersökning: Efter dilatation ses en Weiss-ring och synlig glaskroppsavlossning, näthinnan är anliggande utan ruptur eller blödning. Ingen synlig hålbildning i periferin. Bedömning: Bakre glaskroppsavlossning utan komplikation. Åtgärd: Ingen behandling behövs, flugorna avtar ofta med tiden. Information om att söka omedelbart vid nya blixtar, ökande skymfält eller plötslig synnedsättning eftersom det kan tyda på näthinneavlossning. Återbesök endast vid nya symtom.",
+    "hardWords": [
+      "flugor",
+      "Weiss-ring",
+      "glaskroppsavlossning",
+      "anliggande",
+      "ruptur",
+      "hålbildning",
+      "periferin",
+      "näthinneavlossning",
+      "dilatation"
+    ]
+  }
+]

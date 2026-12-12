@@ -1,0 +1,117 @@
+
+## Vårdcentral läkare, hypertoni/diabetes  docs=1 sentences=22
+hard 18 explained 0: 
+missed: Anamnes, hypertoni, Enalapril, Metformin, BT, reg, Cor, bi-ljud, Pulm, bilat, monofilamenttest, palpabla, HbA1c, Kreatinin, eGFR, LDL, U-albumin/kreatinin, Atorvastatin
+places wanted: blodkärl, njurar, fötter
+questions made:
+questions wanted: Hur högt ska mitt blodtryck vara och när är det bra nog? | Vad betyder att mitt långtidssocker har stigit, och behöver jag fler tabletter? | Vad gör den nya kolesterolmedicinen och vilka biverkningar ska jag se upp för?
+
+## Vårdcentral sjuksköterska, telefonrådgivning  docs=1 sentences=15
+hard 6 explained 0: 
+missed: Saturation, SBAR, triage, prioritet gul, pneumoni, Återkoppling
+places wanted: lungor, vänster sida av bröstkorgen
+questions made:
+  - Journalen skriver "Misstänkt nedre luftvägsinfektion". Är det bekräftat, uteslutet eller fortfarande osäkert?
+questions wanted: Är det en lunginflammation och behöver jag antibiotika? | Hur länge får jag ha feber innan jag ska söka akut? | Hur mycket Paracetamol får jag ta, och går det att kombinera med annan medicin?
+
+## Akutmottagning, bröstsmärta  docs=1 sentences=16
+hard 24 explained 1: DD
+missed: Anamnes, pga, kranskärlssjukdom, Hereditet, AT opåverkad, SpO2, Cor, Pulm, ua, Buk, ST-sänkning, V4-V6, Trop T, NSTEMI, instabil angina, lungemboli, aortadissektion, ASA, po, Nitroglycerin, sublingualt, telemetri, Kardiologkonsult
+places wanted: bröst, vänster arm, käke, hjärta
+  place chest <- hjärtinfarkt | Hereditet för hjärtinfarkt (far, 61 år).
+  place abdomen <- Buk | Buk: mjuk, oöm.
+  place chest <- lungemboli | Misstänkt NSTEMI/instabil angina, DD lungemboli, aortadissektion mindre sannolikt.
+  place chest <- hjärtavdelning | Inläggs på hjärtavdelning för observation och telemetri.
+questions made:
+  - Journalen skriver "Misstänkt NSTEMI/instabil angina". Är det bekräftat, uteslutet eller fortfarande osäkert?
+questions wanted: Har jag fått en hjärtinfarkt eller är det något annat? | Vilka fler prover och undersökningar behöver göras medan jag ligger inne? | Vad ska jag undvika eller göra om smärtan kommer tillbaka hemma?
+
+## Röntgensvar, DT buk  docs=1 sentences=13
+hard 18 explained 1: DT
+missed: portavenös fas, fossa, CRP, appendicit, fettinfiltration, ileocekalt, reaktiva, abscess, appendikolit, gallvägar, pankreas, Uterus, adnexa, patologi, Bosniak I, perforation, Bifynd
+places wanted: blindtarmen, nedre högra buken
+  place abdomen <- buk | DT buk med intravenös kontrast, portavenös fas.
+  place abdomen <- buksmärta | Remisshänvisning: buksmärta höger fossa, CRP 140, misstänkt appendicit.
+questions made:
+  - Journalen skriver "misstänkt appendicit". Är det bekräftat, uteslutet eller fortfarande osäkert?
+  - Journalen skriver "förenlig med enkel cysta Bosniak I". Är det bekräftat, uteslutet eller fortfarande osäkert?
+questions wanted: Betyder det här att jag behöver opereras direkt? | Har blindtarmen brustit, och vad innebär det att det inte finns någon perforation? | Är cystan i njuren farlig och behöver den kontrolleras?
+
+## Ortopedi, knä  docs=1 sentences=14
+hard 19 explained 2: Rtg, MR
+missed: Anamnes, vridtrauma, Hydrops, ROM, extension, Lachman, främre lådfenomen, McMurray, medialt, ledspringan, kollateralligamentskada, Neurovaskulärt, ua, meniskskada, artroskopi, meniskresektion, sutur
+places wanted: höger knä, menisk
+  place leg-right <- knä | 47-årig man, vridtrauma höger knä vid fotboll för 3 v sedan.
+  place leg-right <- knä | MR höger knä beställd.
+questions made:
+  - Journalen skriver "Misstänkt medial meniskskada". Är det bekräftat, uteslutet eller fortfarande osäkert?
+questions wanted: Är det en meniskskada, och behöver den opereras? | Hur mycket får jag belasta knät medan jag väntar på MR? | Hur lång tid tar det att komma tillbaka till fotboll och arbete?
+
+## Kardiologi, förmaksflimmer  docs=1 sentences=17
+hard 19 explained 0: 
+missed: Anamnes, paroxysmalt, Apixaban, självterminerande, synkope, NYHA I-II, reg, Cor, blåsljud, PQ 190 ms, QRS 96 ms, Ekokardiografi, LVEF, LA-volym, FF-börda, CHA2DS2-VASc, frekvenskontroll, Metoprolol, ablation
+places wanted: hjärta, förmak
+  place chest <- hjärtklappning | Upplever 1-2 episoder per månad av hjärtklappning, varaktighet 20-60 min, självterminerande.
+questions made:
+questions wanted: Varför behöver jag blodförtunnande medicin även om jag mår bra mellan attackerna? | Vad innebär en ablation och är den något för mig? | När ska jag söka akut vid hjärtklappning?
+
+## Hud, hudförändring  docs=1 sentences=11
+hard 18 explained 1: DD
+missed: Anamnes, pga, pigmenterad, Hereditet, malignt melanom, Dermatoskopi, macula, pigmentnätverk, atypiska kärl, ABCDE, benigna naevi, aktiniska keratoser, dysplastiskt naevus, Excision, specimen, PAD, kryoterapi
+places wanted: vänster underben, hud
+  place leg-left <- underben | 54-årig kvinna remitterad från vårdcentral pga pigmenterad förändring på vänster underben, upplevd tillväxt och klåda senaste 6 mån.
+questions made:
+  - Journalen skriver "Misstänkt malignt melanom". Är det bekräftat, uteslutet eller fortfarande osäkert?
+questions wanted: Är det hudcancer, och när får jag veta säkert? | Hur stor risk är det att det har spridit sig? | Hur ska jag kontrollera min övriga hud och skydda den mot sol framöver?
+
+## Gynekologi, blödningsrubbning  docs=1 sentences=19
+hard 22 explained 1: DD
+missed: Anamnes, para 2, Spekulum, portio, cervikalkanalen, uterus, Adnexa, palpatoriskt, UL vaginalt, endometrium, intramurala myom, Ovarier, Hb, ferritin, Menorragi, metrorragi, endometriepolyp, hyperplasi, Endometriebiopsi, po, hysteroskopi
+places wanted: livmodern, underlivet
+questions made:
+  - Journalen skriver "anemi sannolikt sekundär". Är det bekräftat, uteslutet eller fortfarande osäkert?
+  - Journalen skriver "DD endometriepolyp". Är det bekräftat, uteslutet eller fortfarande osäkert?
+questions wanted: Vad är det som orsakar mina kraftiga blödningar, och är det farligt? | Vad betyder myomen och behöver de tas bort? | Vad innebär hormonspiral eller hysteroskopi för mig, och när får jag provsvaren?
+
+## Psykiatri, uppföljning depression  docs=1 sentences=17
+hard 13 explained 0: 
+missed: Anamnes, Sertralin, depressiv episod, anhedoni, Skyddsfaktorer, affekt, koherent, suicidalitet, MADRS-S, PHQ-9, partiell respons, SSRI, KBT
+places wanted: 
+questions made:
+questions wanted: Hur lång tid tar det innan den högre dosen börjar verka? | Vilka biverkningar ska jag räkna med nu när dosen höjs? | Vad ska jag göra om mörka tankar kommer tillbaka?
+
+## Fysioterapi, axel  docs=1 sentences=18
+hard 14 explained 0: 
+missed: Subakromiellt smärtsyndrom, VAS, abduktion, smärtbåge, Hawkins-Kennedy, Jobe, supraspinatus, Scapulär dyskinesi, m. supraspinatus-insertionen, Rotatorkuffen, ruptur, excentrisk, Scapulastabilitet, subakromiell injektion
+places wanted: höger axel, axelns senor
+  place arm-right <- axel | Diagnos: Subakromiellt smärtsyndrom höger axel.
+questions made:
+questions wanted: Vilka övningar ska jag fortsätta med och hur ofta? | Kan jag skada axeln mer om jag lyfter över axelhöjd? | När är det dags för ultraljud eller injektion om jag inte blir bättre?
+
+## Provsvarskommentar från läkare  docs=1 sentences=13
+hard 14 explained 0: 
+missed: TSH, mIE/L, T4, subklinisk hypotyreos, tyreoideaperoxidasantikroppar, TPO, autoimmun tyreoidit, Hashimoto, Hb, ferritin, LDL, kreatinin, Levotyroxin, referens
+places wanted: sköldkörteln
+questions made:
+questions wanted: Behöver jag medicin för sköldkörteln nu eller räcker det att vänta? | Varför är kolesterolet högt, hänger det ihop med sköldkörteln? | Vilka symtom ska få mig att höra av mig före nästa blodprov?
+
+## Epikris efter vårdtid, lunginflammation  docs=1 sentences=17
+hard 21 explained 3: anamnes, Rtg thorax, Rtg-kontroll
+missed: Epikris, Pneumoni, nedre lob, J18.9, Sekundär, Hypertoni, dyspné, CRP, LPK, saturation, infiltrat, Blododling, Urinantigen, pneumokocker, Bensylpenicillin, iv, Fenoximetylpenicillin, po
+places wanted: höger lunga, lungor
+  place chest <- lunga | Pneumoni, nedre lob höger lunga (J18.9).
+  place chest <- thorax | Rtg thorax visade infiltrat höger underlob.
+questions made:
+  - Journalen skriver "Ordinarie medicinering oförändrad". Behöver det följas upp igen, och i så fall när?
+questions wanted: Varför behöver jag en ny lungröntgen om 6-8 veckor? | Hur länge ska jag vila och när kan jag börja motionera igen? | Vilka tecken betyder att jag ska söka vård igen, och bör jag vaccinera mig mot pneumokocker?
+
+TOTAL notes 12 hard 206 explained 9 listed-as-unknown 25 questions 9 notes-without-question 5 regionHits 13
+distinct 178 { full: 4, silent: 134, listed: 38, part: 2 } [
+  [ 'anamnes', 'full' ],
+  [ 'dt', 'full' ],
+  [ 'rtg', 'full' ],
+  [ 'mr', 'full' ],
+  [ 'rtg thorax', 'part' ],
+  [ 'rtg-kontroll', 'part' ]
+]
+notes with hedge 7 with any region 7 questions 9

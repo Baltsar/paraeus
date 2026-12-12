@@ -1,0 +1,173 @@
+[
+  {
+    "id": "reumatologi-01",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Symmetrisk värk och svullnad i händer och fötter sedan tre månader, morgonstellhet över en timme. Aktuellt: 36-årig kvinna, trötthet, ingen feber. Status: Synovit i handleder och MCP-leder bilateralt, lätt tryckömhet över PIP. Prov: SR 48, CRP 32, RF positivt, anti-CCP högt, Hb 108. Ledröntgen visar inga erosioner. Bedömning: Tidig reumatoid artrit, seropositiv. Åtgärd: Metotrexat 15 mg veckovis med folsyra, Prednisolon 10 mg som övergång. Information om att undvika alkohol och att kontrollera leverprover och blodstatus varannan månad. Remiss till reumatologisk mottagning för uppföljning.",
+    "hardWords": [
+      "morgonstellhet",
+      "Synovit",
+      "MCP-leder",
+      "tryckömhet",
+      "anti-CCP",
+      "erosioner",
+      "reumatoid artrit",
+      "seropositiv",
+      "Metotrexat",
+      "folsyra",
+      "leverprover"
+    ]
+  },
+  {
+    "id": "reumatologi-02",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Värk och stelhet i axlar och höfter sedan fem veckor, värst på morgonen. Aktuellt: 74-årig kvinna, svårt att resa sig från stolen och lyfta armarna. Ingen huvudvärk, ingen synpåverkan. Status: Kraftig ömhet över skuldergördeln och höftgördeln, inga svullna leder. Prov: SR 78, CRP 54, CK normalt, RF negativt. Bedömning: Polymyalgia rheumatica, temporalisarterit inte sannolik. Åtgärd: Prednisolon 15 mg dagligen med snabb förväntad effekt. Kontroll av SR och symtom efter en vecka. Nedtrappning enligt schema. Information om att söka akut vid synförlust eller ny huvudvärk.",
+    "hardWords": [
+      "skuldergördeln",
+      "höftgördeln",
+      "synpåverkan",
+      "CK",
+      "Polymyalgia rheumatica",
+      "temporalisarterit",
+      "Prednisolon",
+      "Nedtrappning",
+      "synförlust"
+    ]
+  },
+  {
+    "id": "reumatologi-03",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Plötslig intensiv smärta och svullnad i vänster stortå, kan inte gå. Aktuellt: 57-årig man, började i natt, tidigare liknande attack för två år sedan. Dricker mycket öl, står på vätskedrivande. Status: Rodnad, varm och kraftigt öm MTP-led, inga tecken till sårinfektion. Prov: CRP 62, urat 520, kreatinin 98. Ledpunktion visar uratkristaller. Bedömning: Akut giktartrit. Åtgärd: Naproxen och Kolkicin, vätskedrivande sätts ut tillfälligt. Information om att undvika alkohol och att gå ner i vikt. Allopurinol övervägs vid recidiv, kontroll av urat om tre månader.",
+    "hardWords": [
+      "MTP-led",
+      "sårinfektion",
+      "urat",
+      "Ledpunktion",
+      "uratkristaller",
+      "giktartrit",
+      "Naproxen",
+      "Kolkicin",
+      "vätskedrivande",
+      "Allopurinol",
+      "recidiv"
+    ]
+  },
+  {
+    "id": "reumatologi-04",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Ledvärk, utslag i ansiktet och trötthet sedan två månader. Aktuellt: 29-årig kvinna, tidigare njursten. Status: Fjärilsutslag över kinderna, diskret synovit i fingrar, inga munsår och inga hudblödningar. Inga blåsor. Prov: ANA positivt, anti-dsDNA högt, komplement C3 och C4 låga, LPK 3,1, trombocyter 180, kreatinin 78, urinprotein/kreatinin förhöjt. Bedömning: Systemisk lupus erythematosus med misstänkt njurengagemang. Åtgärd: Remiss till njurmedicin för njurbiopsi. Hydroxiklorokin startas, solskydd rekommenderas. Kontroll av njurfunktion och urinprotein var fjärde vecka.",
+    "hardWords": [
+      "Fjärilsutslag",
+      "synovit",
+      "ANA",
+      "anti-dsDNA",
+      "komplement",
+      "trombocyter",
+      "urinprotein",
+      "njurengagemang",
+      "njurbiopsi",
+      "Hydroxiklorokin"
+    ]
+  },
+  {
+    "id": "reumatologi-05",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Långvarig ryggsmärta sedan fem år, värst på natten och bättre av rörelse. Aktuellt: 34-årig man, psoriasis i hårbotten, inga ledbesvär i övrigt. Status: Måttligt begränsad rörlighet i ländryggen, positivt Schober-test, ömhet över sacroiliakalederna. Prov: SR 22, CRP 18, HLA-B27 positivt. MR av sacroiliakalederna visar benödem utan säker erosion. Bedömning: Axial spondylartrit, troligen tidig. Åtgärd: Naproxen som första linje, sjukgymnastik med rörlighetsövningar. Utvärdering efter tolv veckor, vid otillräcklig effekt prövas TNF-hämmare. Information om rökstopp.",
+    "hardWords": [
+      "Schober-test",
+      "sacroiliakalederna",
+      "HLA-B27",
+      "benödem",
+      "erosion",
+      "Axial",
+      "spondylartrit",
+      "sjukgymnastik",
+      "rörlighetsövningar",
+      "TNF-hämmare"
+    ]
+  },
+  {
+    "id": "reumatologi-06",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Svullna fingrar och ömmande fotsulor sedan ett halvår. Aktuellt: 49-årig man, känd psoriasis sedan tio år, nu även nagelförändringar. Status: Daktylit i tredje fingret, synovit i MTP-leder, ömhet vid hälinfästena. Prov: SR 34, CRP 26, RF negativt, anti-CCP negativt. Röntgen händer visar pencil-in-cup-deformitet. Bedömning: Psoriasisartrit med engagemang av både leder och enteser. Åtgärd: Metotrexat 20 mg veckovis, folsyra och NSAID vid behov. Information om hudvård och att kontrollera levervärden. Remiss till reumatolog för bedömning av biologisk behandling.",
+    "hardWords": [
+      "nagelförändringar",
+      "Daktylit",
+      "hälinfästena",
+      "pencil-in-cup-deformitet",
+      "Psoriasisartrit",
+      "enteser",
+      "NSAID",
+      "levervärden",
+      "biologisk behandling"
+    ]
+  },
+  {
+    "id": "reumatologi-07",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Svullna knän och fotleder sedan två veckor, har haft diarré tidigare. Aktuellt: 26-årig man, resa till Sydeuropa för en månad sedan. Status: Utgjutning i höger knä, ömhet i vänster fotled, inga hudutslag. Prov: SR 52, CRP 64, LPK 11, RF negativt, HLA-B27 positivt. Avföringsodling visar Campylobacter. Bedömning: Reaktiv artrit efter campylobacterinfektion. Åtgärd: NSAID och vila i akut skede. Information om att besvären oftast går över inom några månader men att ögoninflammation eller uretrit ska rapporteras. Kontroll om fyra veckor med nytt SR och CRP.",
+    "hardWords": [
+      "HLA-B27",
+      "Utgjutning",
+      "Avföringsodling",
+      "Campylobacter",
+      "Reaktiv artrit",
+      "campylobacterinfektion",
+      "NSAID",
+      "ögoninflammation",
+      "uretrit"
+    ]
+  },
+  {
+    "id": "reumatologi-08",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Torra ögon och torr mun sedan ett år, nu även trötthet och ledvärk. Aktuellt: 58-årig kvinna, svårt att svälja torr mat. Status: Torra slemhinnor, spruckna läppar, lätt förstorade spottkörtlar. Schirmer-test under fem millimeter. Prov: ANA positivt, anti-SSA positivt, SR 36, CRP 12. Läppbiopsi visar fokala lymfocytinfiltrat. Bedömning: Sjögrens syndrom, primärt. Åtgärd: Ögondroppar med karbomer, salivstimulerande tabletter. Information om att undvika torr luft och att kontrollera tänderna regelbundet på grund av ökad kariesrisk. Kontroll av SR och immunglobuliner årligen.",
+    "hardWords": [
+      "slemhinnor",
+      "spottkörtlar",
+      "Schirmer-test",
+      "anti-SSA",
+      "Läppbiopsi",
+      "lymfocytinfiltrat",
+      "Sjögrens syndrom",
+      "karbomer",
+      "salivstimulerande",
+      "kariesrisk",
+      "immunglobuliner"
+    ]
+  },
+  {
+    "id": "reumatologi-09",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Ny huvudvärk över tinningen och ömhet i hårbotten sedan fyra dagar, tilltagande. Aktuellt: 71-årig kvinna, tillfällig dimsyn på höger öga i går. Ingen käksmärta vid tuggning. Status: Öm, förstorad temporalartär, synskärpa 0,9 på höger och 1,0 på vänster. Prov: SR 92, CRP 76, LPK 12, trombocyter 420. Bedömning: Misstänkt jättecellsarterit, synhotande tillstånd. Åtgärd: Prednisolon 60 mg dagligen omgående utan att invänta biopsi. Temporalartärbiopsi bokas inom en vecka. Kontroll av syn och SR dagligen initialt, sedan varannan vecka.",
+    "hardWords": [
+      "tinningen",
+      "dimsyn",
+      "käksmärta",
+      "temporalartär",
+      "synskärpa",
+      "trombocyter",
+      "jättecellsarterit",
+      "synhotande",
+      "biopsi",
+      "Temporalartärbiopsi"
+    ]
+  },
+  {
+    "id": "reumatologi-10",
+    "area": "reumatologi",
+    "text": "Kontaktorsak: Fingrarna blir vita och kalla i kyla sedan två år, nu stel hud på händerna. Aktuellt: 47-årig kvinna, svårt att öppna burkar, halsbränna sedan ett år. Status: Sklerodaktyli, små digitala sår och telangiektasier i ansiktet. Prov: ANA positivt, anti-Scl-70 positivt, SR 28. Kapilloskopi visar avvikande kapillärloopar. Bedömning: Systemisk skleros, begränsad form med lungengagemang att utreda. Åtgärd: Kalciumantagonist mot Raynaud, protonpumpshämmare mot reflux. Remiss till lungmedicin för lungfunktionstest och HRCT. Information om att skydda händerna mot kyla.",
+    "hardWords": [
+      "Sklerodaktyli",
+      "telangiektasier",
+      "anti-Scl-70",
+      "Kapilloskopi",
+      "kapillärloopar",
+      "Systemisk skleros",
+      "lungengagemang",
+      "Kalciumantagonist",
+      "Raynaud",
+      "protonpumpshämmare",
+      "HRCT"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "remiss": {
+    "id": "15517138816668",
+    "term": "remiss",
+    "definition": "vårdbegäran från hälso- och sjukvårdspersonal som utgör beställning av tjänst eller begäran om övertagande av vårdansvar för en patient"
+  },
+  "egenremiss": null,
+  "epikris": null,
+  "återbesök": {
+    "id": "15517138816738",
+    "term": "återbesök",
+    "definition": "öppenvårdsbesök som har medicinskt samband med tidigare besök eller vårdtillfälle inom samma medicinska verksamhetsområde (klinik/basenhet/motsvarande), vårdcentral eller motsvarande"
+  },
+  "vårdcentral": {
+    "id": "15517138817054",
+    "term": "vårdcentral",
+    "definition": "vårdenhet med mottagningsverksamhet inom primärvård"
+  },
+  "sjukskrivning": null,
+  "läkarintyg": null,
+  "provsvar": null,
+  "vårdgaranti": null,
+  "högkostnadsskydd": {
+    "id": "15517138819385",
+    "term": "högkostnadsskydd",
+    "definition": "reducering av kostnaden för inköp av förmånsberättigade varor"
+  },
+  "frikort": {
+    "id": "15517138819323",
+    "term": "frikort",
+    "definition": "(för läkemedel och förbrukningsartiklar:) rätt att kostnadsfritt erhålla förskrivna läkemedelsprodukter och förbrukningsartiklar för stomi under resten av en tolvmånadersperiod räknat från första inköpstillfället"
+  },
+  "patientavgift": {
+    "id": "15517138819314",
+    "term": "egenavgift",
+    "definition": "(inom läkemedelsstatistiken:) den kostnad som patient själv betalar för sådant som ingår i läkemedelsförmånerna"
+  },
+  "slutenvård": {
+    "id": "15517138820610",
+    "term": "sluten vård",
+    "definition": "hälso- och sjukvård när den ges till patient vars tillstånd kräver resurser som inte kan tillgodoses inom öppen vård eller hemsjukvård"
+  },
+  "öppenvård": {
+    "id": "15517138820627",
+    "term": "öppen vård",
+    "definition": "hälso- och sjukvård när den ges till patient vars tillstånd medger att aktuell vårdinsats förväntas kunna avslutas inom ett begränsat antal timmar"
+  },
+  "utskrivning": null,
+  "Försäkringskassan": null,
+  "förnyad medicinsk bedömning": null,
+  "vårdplan": {
+    "id": "15517138818215",
+    "term": "vårdplan",
+    "definition": "vård- och omsorgsplan som beskriver hälso- och sjukvård för en enskild patient"
+  },
+  "journalanteckning": null,
+  "referensintervall": null
+}

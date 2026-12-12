@@ -1,0 +1,62 @@
+[
+  {
+    "id": "m01",
+    "type": "Läkaranteckning vårdcentral",
+    "text": "Söker för tilltagande trötthet och frusenhet sedan två månader, även inomhus. Orkar kortare promenader än tidigare. Förnekar bröstsmärta, andnöd och hjärtklappning. Avföringen är daglig. Ingen melena. Ingen nattlig urinering. Modern behandlades för hypotyreos i sköldkörteln.\n\nStatus: AT opåverkat. Cor regelbunden rytm utan biljud. Pulm auskulteras u.a. Tyreoidea utan struma och palpation u.a. BT 146/84, puls 68. Buk mjuk och oöm, inga resistenser. Underben utan ödem.\n\nLab: TSH 8,4, fritt T4 12, Hb 128, krea 81, P-glukos 5,9.\n\nBedömning: subklinisk hypotyreos. Levotyroxin 25 mikrog dagligen insättes. Nytt TSH och fritt T4 om åtta veckor. Sjukskrivning inte aktuell."
+  },
+  {
+    "id": "m02",
+    "type": "Sjuksköterskeanteckning vårdcentral",
+    "text": "Mottagningsbesök för stickningar i hö fot och vad i fyra dygn, värre vid gång. Ingen vilosmärta i hö fot. Patienten tar enalapril 10 mg och atorvastatin 20 mg, inga doser glömda.\nPå mottagningen BT 162/94, puls 78 regelbunden. Saturation 97 procent på luft. Hö vad är varmare och mer svullen, omfång 39 cm. Vä vad mäter 36 cm och är utan anmärkning. Huden är hel och utan rodnad på båda underbenen. Kapillär återfyllnad under två sekunder bilateralt. Puls i båda fötterna känns. Vikt 81 kg, oförändrad senaste månaden. Kapillärt glukos 7,4. Jag beställer D-dimer och CRP och bokar läkarbedömning samma dag pga skillnaden i värme och omfång. Råd om högläge i vila och att söka direkt vid försämring."
+  },
+  {
+    "id": "m03",
+    "type": "Anteckning akutmottagning",
+    "text": "Inkommer efter plötslig andfåddhet och stickande smärta i hö brösthalva sedan tre timmar. Ingen hosta. Står på warfarin pga mekanisk aortaklaff, senaste INR 2,1.\n\nVitalparametrar: saturation 91 procent på luft, 96 procent med 10 liter syrgas på mask. AF 24, puls 108, BT 102/68. AT medtaget.\n\nStatus: Cor takykard och regelbunden, systoliskt biljud grad III sedan tidigare. Pulm med sänkt andningsljud och dämpning basalt hö. Buk u.a. Hö vad är öm och spänd, omfånget tre cm större än vä vad, som är mjuk och oöm. A. dorsalis pedis hö saknas. A. dorsalis pedis vä är palpabel.\n\nLab: troponin T 14, CRP 18, Hb 118, D-dimer 1,9, pO2 7,8, pCO2 4,1.\n\nDT av lungartärerna visar lungemboli i hö underlob utan högerkammarpåverkan. Inlägges för behandling med lågmolekylärt heparin, och warfarindosen justeras efter nytt INR."
+  },
+  {
+    "id": "m04",
+    "type": "Röntgensvar",
+    "text": "Slätröntgen.\n\nIndikation: smärta i ländryggen sedan tre veckor efter lyft, misstänkt kotkompression. Smärtan sitter i medellinjen och strålar inte ut i benen. Känd osteoporos.\n\nFynd: jämfört med föregående undersökning från 2023-06 ses nu en höjdreducering av kota L1 med cirka 30 procent, nytillkommen. Övriga kotor utan nytillkommen kompression. Disksänkning L4-L5 och L5-S1 är oförändrad, med måttliga degenerativa förändringar och osteofyter. Sakroiliakalederna u.a. Ingen destruktion i skelettet. Mjukdelarna utan anmärkning.\n\nBedömning: nytillkommen kompressionsfraktur i L1 av osteoporostyp. Misstanken om kotkompression är därmed bekräftad. Ingen malignitetsmisstanke kvarstår och kontroll från röntgen behövs inte. Remittenten får svaret."
+  },
+  {
+    "id": "m05",
+    "type": "Mottagningsanteckning ortopedi",
+    "text": "Belastningssmärta i hö knä sedan fyra månader, värst nedför trappa. Ingen låsning och ingen vilovärk i hö knä. Artroskopi av vä knä för flera år sedan.\n\nStatus: gång med hälta på hö sida. Hö knä med lätt hydrops och öm medial ledspringa. McMurray ger smärtreaktion. Flexion inskränkt till 110 grader. Extension är full. Främre draglåda u.a. och sidovackling u.a. Vä knä utan anmärkning, med normal rörlighet och ingen svullnad. Distalstatus med palpabel puls i a. dorsalis pedis och a. tibialis posterior på båda fötterna. Sensibilitet under fötterna intakt.\n\nSlätröntgen hö knä visar sänkt medial ledspringa, osteofyter och Ahlbäck grad 2. Ingen fraktur i hö knä.\n\nBedömning: medial gonartros hö, därtill misstänkt meniskskada som inte är avklarad. Magnetkamera beställs. Naproxen 250 mg vid behov, med mera råd om skor. Åter när svaret kommit."
+  },
+  {
+    "id": "m06",
+    "type": "Mottagningsanteckning kardiologi",
+    "text": "Återbesök fyra månader efter NSTEMI med PCI mot LAD, stenten utan anmärkning vid ingreppet. Nu tryck i bröstet i uppförsbacke som släpper i vila inom några minuter. Ingen vilovärk och ingen andnöd på plan mark. Orkar två trappor. Medicinering acetylsalicylsyra 75 mg, ticagrelor 90 mg två gånger dagligen, metoprolol 50 mg, ramipril 5 mg, atorvastatin 40 mg och ezetimib 10 mg, inga uppehåll. BT 132/78 och puls 64. EKG visar sinusrytm och Q-våg i aVL, oförändrat mot EKG vid utskrivningen. Ekokardiografi med EF 50 procent, hypokinesi anteriort, mitralisinsufficiens grad I och ingen perikardvätska, PASP 32 mmHg. Arbetsprov till 125 W avbryts pga bensvaghet, ingen ST-sänkning, signifikant ischemi utesluts. Stabil angina CCS klass II efter genomgången infarkt, ingen instabilitet. Ticagrelor står kvar till tolv månader enligt plan och acetylsalicylsyra fortsätter. Åter om ett år eller snarare vid ändrad karaktär på besvären."
+  },
+  {
+    "id": "m07",
+    "type": "Mottagningsanteckning urologi",
+    "text": "Nybesök för svag stråle och nykturi två till tre gånger per natt sedan ett halvår. Trängningar dagtid, hinner till toaletten. Ingen hematuri och ingen dysuri. Ingen smärta i ländryggen. IPSS 19 poäng. Patienten har känt en knöl i vä testikel sedan en månad. Knölen ömmar inte och har inte vuxit.\n\nStatus: buk mjuk och oöm. Prostata vid rektalpalpation förstorad, cirka 50 ml, fast elastisk, inga hårda partier. Vä testikel med en välavgränsad resistens på 8 mm som är oöm. Höger testikel u.a. Inga förstorade lymfkörtlar i ljumskarna.\n\nLab: PSA 3,1, krea 96 och urinsticka ua. Resturin 40 ml, utan anmärkning.\n\nBedömning: bilden passar med benign prostatahyperplasi. Alfuzosin 10 mg till natten sätts in. Ultraljud beställs. Resistensen kan vara en möjlig epididymiscysta, inget är avgjort än. Åter om två månader."
+  },
+  {
+    "id": "m08",
+    "type": "Besöksanteckning öron-näsa-hals",
+    "text": "Lock för vä öra och sämre hörsel sedan tre veckor, började efter en förkylning. Förnekar öronsmärta, flytning, yrsel och facialisförlamning. Nästäppa på hö sida främst nattetid sedan flera år. Ingen näsblödning. Otoskopi visar vaxpropp i vä hörselgång. Efter rensugning ses en retraherad trumhinna med vätskenivå. Hö öra har normal trumhinna. Weber lateraliserar åt vä. Rinne är negativt på vä öra. Rinne är positivt på hö öra och utan anmärkning. Tympanogram vä är typ B. Tympanogram hö är typ A och utan anmärkning. Septum är devierat mot hö. Slemhinnan i näsan är blek. Inga polyper syns. Munhålan är utan anmärkning. Svalget är utan anmärkning. Tonsillerna är små och oretade. Halsen palperas utan resistens. Tyreoidea är u.a. Ingen ömhet över bihålorna. Det rör sig om sekretorisk otit på vä sida. Den kom efter en övre luftvägsinfektion. Mometason spray till natten i sex veckor och Valsalva flera gånger om dagen. Långvarigt bruk av oximetazolin avråds. Ny kontroll om åtta veckor med audiogram om lockkänslan är kvar."
+  },
+  {
+    "id": "m09",
+    "type": "Mottagningsanteckning neurologi",
+    "text": "Remiss för domningar i vä hand och underarm sedan sex veckor, värst på natten, skakar igång handen. Tappar ibland koppen med vä hand. Ingen svaghet i vä hand enligt patienten själv. Ingen nacksmärta. Ingen huvudvärk. Inga synstörningar. Ingen dysartri.\n\nStatus: vaken och orienterad till alla kvaliteter. Kranialnerver II-XII u.a. Ingen blickdeviation. Kraften är normal i armarna. Kraften är normal i benen. Handgrepp lika. Känseln för stick är nedsatt volart över vä dig II-III. Hö hand är intakt. Bicepsreflex u.a. på båda armarna. Patellarreflex u.a. bilateralt. Achillesreflex vä saknas. Achillesreflex hö är svag men går att utlösa. Babinski är negativ på båda fötterna. Armrörelser utan ataxi. Gången inklusive tågång är normal.\n\nNeurografi beställs. Frågeställningen karpaltunnelsyndrom vä lämnas öppen tills svaret kommer. Cervikal radikulopati är inte utesluten. Den saknade vadreflexen vä gör också att polyneuropati inte är utesluten. Inga akuta centrala bortfall. Åter med neurografisvaret."
+  },
+  {
+    "id": "m10",
+    "type": "Mottagningsanteckning mag-tarm",
+    "text": "Koloskopisvar. Indikation järnbristanemi och tidvis blod i avföringen. Inga buksmärtor och ingen melena. Gastroskopi förra året var u.a., med normal slemhinna i ventrikel och duodenum, och Helicobacter pylori var negativ. Undersökningen var komplett och rengöringen god. Två polyper, 4 och 6 mm, i sigmoideum togs bort med slynga. Histologin visar låggradig dysplasi med fria resektionsytor. I caekum finns en platt rodnad slemhinneförändring på 12 mm som biopserades. Den är en möjlig angiodysplasi, men bilden är inte entydig och PAD inväntas innan något avgörs. Inga divertiklar och inga tecken till inflammatorisk tarmsjukdom. Hb 119 mot tidigare 108, ferritin 9 och CRP 4. Järnsulfat 100 mg varannan dag fortsätter. Ny koloskopi om tre år på grund av fynden ovan. Patienten kontaktas när PAD är klart ifall beskedet ändrar planen."
+  },
+  {
+    "id": "m11",
+    "type": "Besöksanteckning psykiatri",
+    "text": "Planerat besök för pågående depressionsepisod. Sömnen är något bättre på mirtazapin 15 mg till natten, somnar inom en timme men vaknar omkring klockan fyra. Aptiten har ökat och vikten är plus 2 kg på en månad. Stämningsläget är sänkt på morgonen och lättar efter lunch. Tydlig anhedoni. Affekten är avflackad och psykomotoriken lätt hämmad. Ingen suicidalitet, inga psykotiska symtom och ingen ångestattack den senaste veckan. Arbetar halvtid. Koncentrationen räcker dåligt till läsning. Libido är nedsatt sedan sertralin 100 mg sattes in, uppfattas som biverkan.\nFörnekar bröstsmärta. Förnekar yrsel. BT 128/80, puls 70. GAD-7 är 8 och MADRS-S är 24, oförändrat mot föregående besök. Egentlig depression, måttlig episod, med partiellt svar. Mirtazapin höjs till 30 mg till natten. Sertralin står kvar oförändrat. Åter om fyra veckor. Ingen indikation för inneliggande vård."
+  },
+  {
+    "id": "m12",
+    "type": "Epikris medicinavdelning",
+    "text": "Epikris. Inkom pga feber, hosta sedan fyra dygn och nytillkommen förvirring. Känd KOL samt typ 2-diabetes med insulin.\n\nVårdtid på lungavdelningen, vårdavdelning medicin.\n\nFörlopp: initialt misstänkt sepsis, med laktat 3,2 och BT 88/54. Efter vätska och cefotaxim stabiliserades cirkulationen. Laktat sjönk till 1,1 och blodtrycket hölls utan vasopressor. Misstanken om sepsis avskrevs och bedöms inte kräva vidare utredning. Förloppet var en pneumoni. CRP gick från 210 till 48. Afebril sista två dygnen. Saturation 94 procent på 1 liter syrgas.\n\nVid utskrivning är allmäntillståndet förbättrat och patienten orienterad. Pulm har kvar krepitationer basalt vä, mindre än vid ankomsten, och hö sida är u.a. Cor är regelbunden utan biljud. Buken är mjuk och oöm. Underbenen utan ödem. Ingen nackstyvhet.\n\nHb 124, krea 102 mot 146 vid ankomst, glukos 8,4, CRP 48.\n\nDiagnos: samhällsförvärvad pneumoni i vä underlob. Hem med amoxicillin 750 mg tre gånger dagligen i fem dagar. Ordinarie insulin glargin 18 enheter till natten och metformin 500 mg två gånger står kvar. Kontroll på vårdcentralen om en vecka."
+  }
+]

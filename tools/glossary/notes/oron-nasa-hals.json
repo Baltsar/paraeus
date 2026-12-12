@@ -1,0 +1,166 @@
+[
+  {
+    "id": "oron-nasa-hals-01",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Ont i halsen och feber i fyra dagar, svårt att svälja. Aktuellt: Ingen hosta och ingen snuva. Status: Temp 38,6, rodnade tonsiller med vita beläggningar och svullna ömmande lymfknutor på halsen. Ingen trismus, uvula i mittlinjen. Centorkriterier uppfyllda och Strep A-test positivt. Bedömning: Akut tonsillit av grupp A-streptokocker. Åtgärd: Fenoximetylpenicillin 1 g tre gånger dagligen i tio dagar. Paracetamol och ibuprofen för smärtan. Mjuk kost och rikligt drickande. Återbesök vid sväljsvårigheter, snarkande andning eller utebliven förbättring efter tre dagar.",
+    "hardWords": [
+      "tonsiller",
+      "beläggningar",
+      "lymfknutor",
+      "trismus",
+      "uvula",
+      "Centorkriterier",
+      "Strep A-test",
+      "tonsillit",
+      "Fenoximetylpenicillin"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-02",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Näsblod som pågått i fyrtio minuter och inte slutat trots tryck. Aktuellt: Står på Eliquis på grund av förmaksflimmer. Ingen tidigare epistaxis. Status: Blod i svalget och blödning från främre septum på vänster sida. Blodtryck 158/92, Hb 118 och PK-INR tas. Undersökning: Efter lokalanestesi med lidokain och adrenalin sätts en främre tamponad med Merocel. Bedömning: Epistaxis från locus Kiesselbachi, förhöjt blodtryck bidrar. Åtgärd: Tamponaden ligger kvar två dygn och Eliquis pausas i samråd med kardiolog. Blodtrycksjustering och salva mot torr slemhinna. Återbesök för avlägsnande av tamponaden.",
+    "hardWords": [
+      "epistaxis",
+      "septum",
+      "PK-INR",
+      "lokalanestesi",
+      "lidokain",
+      "tamponad",
+      "Merocel",
+      "locus Kiesselbachi",
+      "slemhinna",
+      "Eliquis"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-03",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Täppt näsa, ansiktstryck och nedsatt lukt i över tolv veckor. Aktuellt: Flera kurer med antibiotika utan bestående effekt. Ingen feber och ingen tandvärk. Status: Slemhinnorna i näsan svullna och purulent sekret i mellersta meatus bilateralt. Undersökning: Nasoskopi visar polypös slemhinna i etmoidområdet. DT visar ocklusion av etmoidceller och förtjockad slemhinna i båda maxillarsinus. Bedömning: Kronisk rhinosinusit med näspolyper. Åtgärd: Mometason nässpray två gånger dagligen och nässköljning med koksalt. Remiss till öronklinik för bedömning av funktionskirurgi, FESS. Information om att rökstopp förbättrar läkningen och att lukten ofta återkommer först efter operation.",
+    "hardWords": [
+      "rhinosinusit",
+      "meatus",
+      "Nasoskopi",
+      "polypös",
+      "etmoidområdet",
+      "ocklusion",
+      "näspolyper",
+      "Mometason",
+      "FESS",
+      "maxillarsinus"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-04",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Plötsligt nedsatt hörsel på höger öra sedan i går morse, samt tinnitus och lockkänsla. Aktuellt: Ingen öronvärk, ingen flytning och ingen yrsel. Status: Otoskopi visar normal trumhinna utan vätska. Rinne positivt på höger sida och Weber lateralisering till vänster. Tonaudiometri visar sensorineural hörselnedsättning på 45 dB i mellan- och högfrekvens. Bedömning: Plötslig idiopatisk sensorineural hörselnedsättning, ett akut tillstånd. Åtgärd: Prednisolon 60 mg dagligen i fem dagar med nedtrappning, insatt omgående. Remiss till öronklinik för fortsatt utredning och eventuell intratympanal behandling. Kontroll av hörsel om två veckor. Information om att prognosen är bäst vid tidig behandling.",
+    "hardWords": [
+      "tinnitus",
+      "lockkänsla",
+      "Otoskopi",
+      "trumhinna",
+      "Rinne",
+      "Weber lateralisering",
+      "Tonaudiometri",
+      "sensorineural hörselnedsättning",
+      "Prednisolon",
+      "intratympanal"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-05",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Återkommande yrsel vid vändning i sängen och vid blick uppåt, varar under en minut. Aktuellt: Illamående men inga kräkningar, ingen hörselpåverkan och ingen huvudvärk. Status: Dix-Hallpike på höger sida utlöser rotatorisk nystagmus med latens och uttröttning. Ingen spontannystagmus. Romberg negativt. Bedömning: Benign paroxysmal positionell vertigo i bakre båggången. Åtgärd: Repositionsmanöver enligt Epley utförd med omedelbar symtomlindring. Instruktion om hemtövning enligt Brandt-Daroff två gånger dagligen. Ingen medicinering behövs. Återbesök vid kvarstående besvär efter två veckor, då nystagmus kontrolleras på nytt.",
+    "hardWords": [
+      "Dix-Hallpike",
+      "rotatorisk nystagmus",
+      "latens",
+      "uttröttning",
+      "spontannystagmus",
+      "paroxysmal positionell vertigo",
+      "båggången",
+      "Epley",
+      "Brandt-Daroff",
+      "Repositionsmanöver"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-06",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Ensidigt halsont och en knöl på höger hals sedan två månader, ingen feber. Aktuellt: Röker och dricker alkohol dagligen. Ofrivillig viktnedgång fyra kilo och ingen heshet. Status: Höger tonsill förstorad och hård vid palpation, uvula devierar åt vänster. Fast, ömmande lymfkörtel på höger sida av halsen, cirka tre centimeter. Undersökning: Palpation av munhåla och svalg i narkos planeras. Bedömning: Misstanke om tonsillcancer, malignitet kan inte uteslutas. Åtgärd: Remiss till öron-näsa-halsklinik med prioritet, biopsi och DT hals. Rökstopp och alkoholrådgivning. Information om att utredningen påbörjas inom två veckor enligt standardiserat vårdförlopp.",
+    "hardWords": [
+      "tonsill",
+      "uvula",
+      "lymfkörtel",
+      "tonsillcancer",
+      "malignitet",
+      "biopsi",
+      "standardiserat vårdförlopp",
+      "devierar",
+      "narkos"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-07",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Kraftig snarkning och upprepade andningsuppehåll enligt sängkamraten, samt dagtrötthet. Aktuellt: BMI 34 och hypertoni behandlad med två läkemedel. Somnar omgående vid stillasittande. Status: Trångt svalg, stora tonsiller som nästan möts, stor tunga och kort avstånd mellan hakspets och sköldbrosk. Undersökning: Nattlig andningsregistrering visar AHI 32 med syresättningsfall ner till 82 procent. Bedömning: Måttlig till svår obstruktiv sömnapné. Åtgärd: Remiss för CPAP-behandling och viktminskning med dietistkontakt. Information om ökad risk vid bilkörning och om att inte köra vid sömnighet. Uppföljning av compliance efter tre månader.",
+    "hardWords": [
+      "andningsuppehåll",
+      "dagtrötthet",
+      "tonsiller",
+      "sköldbrosk",
+      "andningsregistrering",
+      "AHI",
+      "syresättningsfall",
+      "sömnapné",
+      "CPAP",
+      "compliance"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-08",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Fick ett slag mot näsan vid idrott och söker för svullnad, nästäppa och blödning. Aktuellt: Ingen medvetslöshet och ingen nacksmärta. Status: Svullnad över näsryggen, deviation av septum åt vänster och ingen palpabel instabilitet i näsbenen i dag. Ingen diplopi och ögonrörelserna fria. Undersökning: Röntgen av näsbenen visar fraktur utan dislokation. Bedömning: Näsbensfraktur utan funktionell påverkan i akut skede. Åtgärd: Avsvällande nässpray och smärtlindring. Ingen reposition nu på grund av svullnaden. Kontroll efter fem dagar för bedömning av eventuell reposition inom två veckor. Information om att undvika kontaktsporter i sex veckor och att söka vid feber eller ökad svullnad.",
+    "hardWords": [
+      "deviation",
+      "septum",
+      "diplopi",
+      "Näsbensfraktur",
+      "dislokation",
+      "reposition",
+      "Avsvällande",
+      "kontaktsporter",
+      "Röntgen"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-09",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Heshet i tre månader utan förkylning, rösten tröttnar snabbt. Aktuellt: Arbetar som lärare och röker inte. Ingen sväljsvårighet och ingen andnöd. Status: Talet är vasst och ansträngt. Undersökning: Videolaryngoskopi visar ett förtjockat, rodnat område på vänster stämband och misstänkt kontaktlesion på motsatt sida. Stämbandsrörligheten är symmetrisk. Bedömning: Kronisk laryngit med misstänkt stämbandsknöl, ingen misstanke om malignitet i nuläget. Åtgärd: Röstvila och remiss till logoped för röstterapi. Uppföljning med ny laryngoskopi efter åtta veckor. Information om att undvika viskande och att dricka vatten regelbundet.",
+    "hardWords": [
+      "Videolaryngoskopi",
+      "stämband",
+      "kontaktlesion",
+      "laryngit",
+      "stämbandsknöl",
+      "logoped",
+      "röstterapi",
+      "laryngoskopi",
+      "malignitet"
+    ]
+  },
+  {
+    "id": "oron-nasa-hals-10",
+    "area": "oron-nasa-hals",
+    "text": "Kontaktorsak: Återkommande svullnad och smärta under vänster käkvinkel vid måltider, går över efter någon timme. Aktuellt: Ingen feber och ingen torr mun. Status: Lätt svullnad över vänster öronspottkörtel, öm vid palpation men ingen rodnad. Ingen pus från utförsgången. Undersökning: Ultraljud visar ett fyra millimeter stort konkrement i utförsgången med måttlig vidgning proximalt. Bedömning: Spottkörtelsten i öronspottkörtelns utförsgång. Åtgärd: Rikligt med vätska, sura tabletter för att öka salivproduktionen och massage över körteln. Remiss till öronklinik för eventuellt avlägsnande med sialendoskopi. Information om att söka vid feber eller kraftig svullnad som engagerar huden.",
+    "hardWords": [
+      "öronspottkörtel",
+      "utförsgången",
+      "Spottkörtelsten",
+      "sialendoskopi",
+      "salivproduktionen",
+      "proximalt",
+      "konkrement",
+      "palpation"
+    ]
+  }
+]

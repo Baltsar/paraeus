@@ -1,0 +1,156 @@
+[
+  {
+    "id": "psykiatri-01",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Nedstämdhet sedan några månader. Aktuellt: Fyrtiotvå år, sover dåligt, vaknar tidigt, orkar inte träna längre. Har slutat träffa vänner. Svårt att koncentrera sig på arbetet, glömsk. Ingen dödstanke, ingen självskada. Status: Avskärmad affekt, långsamt tal, inga hallucinationer, ingen mani. Bedömning: Medelsvår depressiv episod, inga psykotiska symtom. Åtgärd: Påbörja sertralin 50 mg morgon, trappa upp till 100 mg efter två veckor. Remiss till psykolog för KBT. Uppföljning om två veckor, tidigare vid försämring. Information om att effekt dröjer fyra till sex veckor.",
+    "hardWords": [
+      "Avskärmad affekt",
+      "hallucinationer",
+      "mani",
+      "depressiv episod",
+      "psykotiska symtom",
+      "sertralin",
+      "trappa upp",
+      "KBT",
+      "självskada"
+    ]
+  },
+  {
+    "id": "psykiatri-02",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Återkommande panikattacker. Aktuellt: Tjugonio år, plötslig hjärtklappning, andnöd, domningar i händerna, känsla av att dö. Pågår i tio minuter och kommer flera gånger i veckan, framför allt i tunnelbanan. Har börjat undvika kollektivtrafik. Somatisk utredning med EKG och thyroideakontroll utan avvikelse. Status: Orienterad, ångestfylld, ingen suicidalitet. Bedömning: Paniksyndrom med lindrig agorafobi. Åtgärd: Psykologisk behandling med exponering prioriteras. Vid behov sätts SSRI in, diskuteras separat. Information om andningsteknik och om att besvären är ofarliga men verkliga.",
+    "hardWords": [
+      "panikattacker",
+      "andnöd",
+      "domningar",
+      "thyroideakontroll",
+      "suicidalitet",
+      "Paniksyndrom",
+      "agorafobi",
+      "exponering",
+      "SSRI"
+    ]
+  },
+  {
+    "id": "psykiatri-03",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Utredning av koncentrationssvårigheter. Aktuellt: Trettioett år, har alltid tappat saker, avbryter andra, hinner inte klart arbetsuppgifter. Symtom sedan barndomen enligt skolhandlingar. Sover dåligt, dricker mycket kaffe. Inga tecken på depression. Status: Snabbt tal, hoppar mellan ämnen, god orientering. Bedömning: Misstanke om ADHD, debut i barndomen. Åtgärd: Strukturerad utredning med självskattningsformulär, intervju och eventuellt neuropsykiatriskt test. Skicka formulär till anhörig. Diskuterar medicinering senare, centralstimulantia övervägs först efter diagnos. Återbesök inom sex veckor.",
+    "hardWords": [
+      "koncentrationssvårigheter",
+      "skolhandlingar",
+      "självskattningsformulär",
+      "neuropsykiatriskt test",
+      "anhörig",
+      "centralstimulantia",
+      "ADHD",
+      "diagnos"
+    ]
+  },
+  {
+    "id": "psykiatri-04",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Kontroll efter utskrivning. Aktuellt: Trettioåtta år, tidigare vårdad för mani med sömnlöshet, högt tempo och stora inköp. Nu stabilt stämningsläge i tre månader, sover sju timmar. Tar litium, senaste prov 0,6 mmol/L. Inga biverkningar förutom lätt tremor. Status: Adekvat, talar i normalt tempo, inga vanföreställningar. Bedömning: Bipolär sjukdom typ 1 i remission. Åtgärd: Fortsatt litium i oförändrad dos, kontroll av njurfunktion och TSH var tredje månad. Råd om att undvika sömnbrist och alkohol. Ny kontakt vid minskat sömnbehov eller ökad aktivitet.",
+    "hardWords": [
+      "mani",
+      "stämningsläge",
+      "litium",
+      "tremor",
+      "vanföreställningar",
+      "Bipolär sjukdom typ 1",
+      "remission",
+      "njurfunktion",
+      "sömnbrist"
+    ]
+  },
+  {
+    "id": "psykiatri-05",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Sömnbesvär. Aktuellt: Femtiofem år, svårt att somna, ligger vaken en till två timmar, vaknar vid fyra och kan inte somna om. Dagtrötthet som påverkar bilkörning. Dricker tre koppar kaffe efter lunch, tittar på skärm sent. Inga depressiva symtom. Status: Vaken men trött, inga tecken på restless legs. Bedömning: Kronisk insomni. Åtgärd: Sömnhygien gås igenom, fasta tider och inget koffein efter tolv. KBT mot insomni erbjuds i första hand. Zopiklon förskrivs högst tio tabletter som tillfällig hjälp. Undvik bensodiazepiner. Uppföljning om en månad med sömndagbok.",
+    "hardWords": [
+      "Kronisk insomni",
+      "restless legs",
+      "Sömnhygien",
+      "koffein",
+      "KBT mot insomni",
+      "Zopiklon",
+      "bensodiazepiner",
+      "sömndagbok"
+    ]
+  },
+  {
+    "id": "psykiatri-06",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Oro kring alkoholvanor. Aktuellt: Fyrtionio år, dricker fem till sex öl varje kväll, har försökt trappa ner själv utan att lyckas. Morgonskakningar förekommer, sömnen är dålig, humöret kort. Inga epileptiska anfall. Status: Lätt tremor, blodtryck förhöjt, levervärden tagna och förhöjda. Bedömning: Alkoholberoende, måttligt till svårt. Åtgärd: Diskuterar nedtrappning och remiss till beroendemottagning. Tiamin 100 mg dagligen som skydd. Prov för leverstatus och CDT upprepas om fyra veckor. Kort samtalsbehandling påbörjas, motiverande samtal fortsätter vid nästa besök.",
+    "hardWords": [
+      "Morgonskakningar",
+      "epileptiska anfall",
+      "Alkoholberoende",
+      "nedtrappning",
+      "beroendemottagning",
+      "Tiamin",
+      "leverstatus",
+      "CDT",
+      "motiverande samtal"
+    ]
+  },
+  {
+    "id": "psykiatri-07",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Tvångsmässig kontroll. Aktuellt: Tjugosex år, måste kontrollera spisen och låset upprepade gånger innan han lämnar hemmet, tar nästan en timme. Rädd att det ska börja brinna. Har slutat åka till jobbet på grund av detta. Inser att tvångstankarna är orimliga men kan inte låta bli. Status: Skamsen men öppen, ingen psykos. Bedömning: Tvångssyndrom med betydande funktionsnedsättning. Åtgärd: ERP-behandling erbjuds via psykolog, sertralin kan läggas till vid otillräcklig effekt. Information om att undvikande gör ångesten starkare på sikt. Uppföljning efter sex veckor.",
+    "hardWords": [
+      "Tvångsmässig",
+      "tvångstankarna",
+      "Tvångssyndrom",
+      "funktionsnedsättning",
+      "ERP-behandling",
+      "sertralin",
+      "psykos",
+      "undvikande"
+    ]
+  },
+  {
+    "id": "psykiatri-08",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Återkommande mardrömmar efter olycka. Aktuellt: Trettiofyra år, var med om en trafikolycka för åtta månader sedan. Har mardrömmar flera gånger i veckan, vaknar med hjärtklappning, undviker bilen och platsen. Ljud av bromsande bilar ger stark ångest. Svårt att koncentrera sig, lättirriterad. Status: Vaksam, hyperventilerar vid samtal om olyckan. Bedömning: Posttraumatiskt stressyndrom. Åtgärd: Traumafokuserad KBT erbjuds, remiss till psykolog. Sömnbesvär behandlas separat med sömnhygien. Vid behov kortare behandling med SSRI. Uppföljning om tre veckor, patienten får nummer till vårdcentralen och information om traumabehandling.",
+    "hardWords": [
+      "mardrömmar",
+      "Vaksam",
+      "hyperventilerar",
+      "Posttraumatiskt stressyndrom",
+      "Traumafokuserad KBT",
+      "sömnhygien",
+      "SSRI",
+      "traumabehandling"
+    ]
+  },
+  {
+    "id": "psykiatri-09",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Viktnedgång och oro från föräldrar. Aktuellt: Sexton år, gått ner åtta kilo på fem månader, äter mycket lite och hoppar över lunch. Räknar kalorier, tränar varje dag, känner sig tjock trots låg vikt. Mensen har upphört. Status: BMI 15,2, torr hud, bradykardi, inga tecken på uttorkning. Bedömning: Misstänkt anorexia nervosa. Åtgärd: Akut bedömning av somatisk status med EKG och elektrolyter. Remiss till barn- och ungdomspsykiatrin för bedömning. Föräldrar informeras med patientens samtycke. Måltidsstöd och viktkontroll varje vecka.",
+    "hardWords": [
+      "anorexia nervosa",
+      "somatisk status",
+      "elektrolyter",
+      "uttorkning",
+      "barn- och ungdomspsykiatrin",
+      "Måltidsstöd",
+      "viktkontroll",
+      "bradykardi"
+    ]
+  },
+  {
+    "id": "psykiatri-10",
+    "area": "psykiatri",
+    "text": "Kontaktorsak: Akut kris efter separation. Aktuellt: Trettioåtta år, sovit dåligt i två veckor, druckit mer alkohol. Uppger att han tänkt att det vore lättare att inte finnas, men förnekar plan och har inte skadat sig. Skyddsfaktorn är barnen. Status: Gråter, tydligt påverkad men orienterad, ingen psykos. Bedömning: Suicidtankar utan plan, förhöjd risk vid fortsatt alkoholintag. Riskbedömning enligt strukturerat formulär. Åtgärd: Bedöms kunna gå hem med tät kontakt. Säkrar att han inte är ensam i natt, han ringer en vän. Tid till psykiatrisk akutmottagning bokas inom två dagar. Information om 1177 och om att ringa 112 vid akut fara.",
+    "hardWords": [
+      "Skyddsfaktorn",
+      "Suicidtankar",
+      "alkoholintag",
+      "Riskbedömning",
+      "strukturerat formulär",
+      "psykiatrisk akutmottagning",
+      "förnekar plan",
+      "orienterad"
+    ]
+  }
+]
