@@ -21,13 +21,22 @@ export function About(): ReactElement {
   const opened = useRef(false);
   // The confirm step takes focus on its safe choice, and focus returns to the
   // delete button when it closes, so a keyboard user never loses their place.
+  // Escape closes it the same way as Avbryt. It is not a focus trap: the rest
+  // of the page stays usable, and a native dialog would add the browser's chrome.
   useEffect(() => {
-    if (confirming) {
-      opened.current = true;
-      cancelButton.current?.focus();
-    } else if (opened.current) {
-      deleteButton.current?.focus();
+    if (!confirming) {
+      if (opened.current) deleteButton.current?.focus();
+      return;
     }
+    opened.current = true;
+    cancelButton.current?.focus();
+    const onKey = (event: KeyboardEvent): void => {
+      if (event.key !== "Escape") return;
+      event.preventDefault();
+      setConfirming(false);
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
   }, [confirming]);
   const bergetHeading = useRef<HTMLHeadingElement>(null);
   // The consent sheet links here. useRoute scrolls to the top on hashchange,
