@@ -6,11 +6,13 @@
  * can count what the model tried to say.
  */
 
+import { findDrift, type Drift } from "../lang/sv/drift";
+import { findWords, svWords, type WordKind } from "../lang/sv/lexicon";
 import type { GlossaryStatus, SourceRef } from "../model";
 
 export type AiTerm = { word: string; explain: string };
 
-export type DropReason = "not-in-text" | "too-many-words" | "value" | "judging" | "too-long" | "duplicate";
+export type DropReason = "not-in-text" | "too-many-words" | "value" | "judging" | "too-long" | "duplicate" | "drift";
 
 export type Placed = {
   start: number;
@@ -137,6 +139,51 @@ const shapeProblem = (word: string, explain: string): DropReason | null => {
   return null;
 };
 
+// Plain Swedish writes "sin" as a possessive ("tar sin medicin"). Only a note
+// writes it for the left side, so it is taken out of the explanation first.
+const POSSESSIVE_SIN = /(?<![\p{L}\p{N}])sin(?![\p{L}\p{N}])/giu;
+
+// An explanation keeps a doubt in words the shared lexicon does not hold:
+// "Misstanke om" for "Misstänkt", as Gemma wrote it, and "Differentialdiagnos"
+// for "DD", the short form spelled out. The lexicon itself is left alone,
+// since the annotator and the question list read notes with it.
+const PLAIN_DOUBT = /(?<![\p{L}\p{N}])(?:misstank|differentialdiagnos)\p{L}*/iu;
+
+// "Oförändrad" explained as "Har inte ändrats" defines the word itself: there
+// are no other words in it whose time, doubt or negation could be lost, and a
+// plain definition seldom uses the lexicon's own words.
+const isOnlyWordsOf = (span: string, kind: WordKind): boolean => {
+  let rest = span;
+  for (const word of findWords(span, svWords)) {
+    if (word.kind === kind) rest = `${rest.slice(0, word.start)}${" ".repeat(word.end - word.start)}${rest.slice(word.end)}`;
+  }
+  return !/\p{L}/u.test(rest);
+};
+
+const changesWhatItSays = (drift: Drift, span: string, explain: string): boolean => {
+  // A code keeps its digit (SpO2 in "Hur mycket syre blodet bär"), and any
+  // other number has already been dropped as a value.
+  if (drift.kind === "number") return false;
+  if (drift.change === "lost") {
+    if (isOnlyWordsOf(span, drift.kind)) return false;
+    return !(drift.kind === "hedge" && PLAIN_DOUBT.test(explain));
+  }
+  // An added side is often right ("V4-V6": "på bröstets vänstra sida"), so only
+  // a side other than the one the note's words name counts.
+  return drift.change === "changed";
+};
+
+/**
+ * Whether an explanation says something other than the words it explains: it
+ * loses an "ej", a "misstänkt", a "tidigare" or a side that the note's words
+ * hold, or it names another side than they do. An added negation, doubt, time
+ * or side is let through: "Utan feber" for "afebril" and "kan vara orsakad av"
+ * are how plain Swedish explains a word. `span` is the note's own text, so the
+ * check reads what the note says, not what the model quoted.
+ */
+export const explanationDrifts = (span: string, explain: string): boolean =>
+  findDrift(span, explain.replace(POSSESSIVE_SIN, " "), "sv").some((drift) => changesWhatItSays(drift, span, explain));
+
 const isShortForm = (text: string): boolean => {
   const letters = text.match(/\p{L}/gu) ?? [];
   const allCapitals = /\p{Lu}/u.test(text) && !/\p{Ll}/u.test(text);
@@ -169,6 +216,12 @@ export const placeAiTerms = (
     const match = word === "" ? null : wholeWord(word).exec(text);
     if (match === null) {
       dropped.push({ term, reason: "not-in-text" });
+      continue;
+    }
+
+    // Checked before the span is taken, so a later answer for the same words can still be placed.
+    if (explanationDrifts(match[0], explain)) {
+      dropped.push({ term, reason: "drift" });
       continue;
     }
 

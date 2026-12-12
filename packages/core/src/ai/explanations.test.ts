@@ -284,6 +284,42 @@ describe("placeAiTerms", () => {
   });
 
   it.each([
+    ["Ej palpabel resistens.", "Ej palpabel", "Går att känna med händerna"],
+    ["Misstänkt pneumoni i vänster lunga.", "Misstänkt pneumoni", "Lunginflammation"],
+    ["Smärta i vänster knä.", "vänster knä", "Höger knä"],
+    ["Tidigare infarkt 2019.", "Tidigare infarkt", "Hjärtattack"],
+    ["Ont i höger knä.", "höger knä", "Knät"],
+  ])("drops an explanation that changes what the note says: %j, %j -> %j", (text, word, explain) => {
+    expect(reasonFor(text, { word, explain })).toBe("drift");
+  });
+
+  it.each([
+    ["Ej palpabel resistens.", "Ej palpabel", "Går inte att känna med händerna"],
+    ["Pat afebril.", "afebril", "Utan feber"],
+    ["SpO2 i vila.", "SpO2", "Hur mycket syre blodet bär"],
+    ["Pneumoni.", "Pneumoni", "Infektion i lungan som kan vara orsakad av bakterier"],
+    ["Smärta i höger knä.", "höger knä", "Knät på höger sida, där patienten känner sin smärta"],
+    ["Pulm: rena andningsljud.", "Pulm", "Båda lungorna"],
+    ["Misstänkt NSTEMI.", "Misstänkt NSTEMI", "Misstanke om en typ av hjärtinfarkt"],
+    ["DD lungemboli.", "DD", "Differentialdiagnos"],
+    ["Oförändrad jämfört med 2023.", "Oförändrad", "Har inte ändrats"],
+    ["Progressiv dyspné.", "Progressiv", "Blir värre med tiden"],
+    ["Tidigare frisk.", "Tidigare", "Förut"],
+  ])("keeps an explanation that says what the note says: %j, %j -> %j", (text, word, explain) => {
+    expect(reasonFor(text, { word, explain })).toBe("placed");
+  });
+
+  it("lets a later answer explain a word whose first answer changed its meaning", () => {
+    const { placed, dropped } = placeAiTerms("Ej palpabel resistens.", [
+      { word: "Ej palpabel", explain: "Går att känna" },
+      { word: "Ej palpabel", explain: "Går inte att känna" },
+    ]);
+
+    expect(placed.map((entry) => entry.explain)).toEqual(["Går inte att känna"]);
+    expect(dropped.map(({ reason }) => reason)).toEqual(["drift"]);
+  });
+
+  it.each([
     ["AT", "AT opåverkad.", true],
     ["Cor", "Cor: ua.", true],
     ["PQ", "PQ förlängd.", true],
