@@ -100,6 +100,14 @@ const glossarySection = (
     seen.add(term);
     const note = term.status === "clinician_reviewed" ? "" : " (inte granskad)";
     lines.push(`- **${term.term}**: ${term.explain}${note}`);
+    // The same explanation in the languages it has been translated into, each
+    // marked until a volunteer who speaks the language has checked it.
+    if (term.translations?.ar !== undefined) {
+      lines.push(`  - العربية: ${term.translations.ar}${term.translationReviewed?.includes("ar") === true ? "" : " (inte granskad översättning)"}`);
+    }
+    if (term.translations?.es !== undefined) {
+      lines.push(`  - Español: ${term.translations.es}${term.translationReviewed?.includes("es") === true ? "" : " (inte granskad översättning)"}`);
+    }
   };
 
   for (const sentence of [...sentences].sort((a, b) => a.index - b.index)) {

@@ -101,6 +101,10 @@ export const SourceRefSchema = z.object({
 
 export const GlossaryStatusSchema = z.enum(["ai_draft", "source_checked", "clinician_reviewed", "needs_recheck"]);
 
+// Languages the explanations can be shown in besides the Swedish the record is
+// written in. The app's own words still exist only in Swedish and English.
+export const ExplanationLanguageSchema = z.enum(["ar", "es"]);
+
 export const GlossaryTermSchema = z.object({
   term: z.string(),
   aliases: z.array(z.string()),
@@ -109,6 +113,12 @@ export const GlossaryTermSchema = z.object({
   sources: z.array(SourceRefSchema),
   // A role from ROLES in packs/ledger.ts, never a person's name.
   checkedBy: z.string().nullable(),
+  // Translations of `explain`, keyed by language; a language with no text has
+  // nothing better to show than the Swedish. Absent means no translation yet.
+  translations: z.object({ ar: z.string().optional(), es: z.string().optional() }).optional(),
+  // Languages whose translation a volunteer who speaks the language has
+  // checked. Absent, or a language missing here, is still unreviewed.
+  translationReviewed: z.array(ExplanationLanguageSchema).optional(),
 });
 
 // One line of a pack's *.ledger.json. Only tools write it. "wrong" takes the
@@ -167,9 +177,20 @@ export type Annotation = z.infer<typeof AnnotationSchema>;
 export type AnnotationKind = z.infer<typeof AnnotationKindSchema>;
 export type SourceRef = z.infer<typeof SourceRefSchema>;
 export type GlossaryStatus = z.infer<typeof GlossaryStatusSchema>;
+export type ExplanationLanguage = z.infer<typeof ExplanationLanguageSchema>;
 export type GlossaryTerm = z.infer<typeof GlossaryTermSchema>;
 // What a pack's drafts file holds: the text, before the ledger says how it was checked.
-export type GlossaryDraft = Pick<GlossaryTerm, "term" | "aliases" | "explain">;
+export type GlossaryDraft = Pick<GlossaryTerm, "term" | "aliases" | "explain" | "translations" | "translationReviewed">;
+
+/** The explanation in one language, or the Swedish when that language has no translation yet. */
+export const explanationIn = (
+  term: Pick<GlossaryTerm, "explain" | "translations">,
+  language: ExplanationLanguage,
+): string => term.translations?.[language] ?? term.explain;
+
+/** Whether a volunteer who speaks the language has checked this translation. */
+export const isTranslationReviewed = (term: Pick<GlossaryTerm, "translationReviewed">, language: ExplanationLanguage): boolean =>
+  term.translationReviewed?.includes(language) ?? false;
 export type LedgerEntry = z.infer<typeof LedgerEntrySchema>;
 export type LexiconEntry = z.infer<typeof LexiconEntrySchema>;
 export type Pack = z.infer<typeof PackSchema>;

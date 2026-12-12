@@ -39,6 +39,7 @@ pnpm e2e
 3. Leave `reviewed: false`. Only a clinician's review sets it to `true`, and the app shows "inte granskad" until then.
 4. Bump the pack `version`. Folders built with an older version are rebuilt on load and the person is told the explanations were updated.
 5. Matching is exact and case-insensitive on whole words, so add inflected forms as aliases.
+6. To translate an explanation, add `translations: { ar: "...", es: "..." }` beside `explain` in the same drafts file, in plain language in that language. Leave `translationReviewed` unset: only a volunteer who speaks the language checks a translation and then adds its language (for example `translationReviewed: ["ar"]`). The app shows "inte granskad" beside a translation until then. If a reviewer later rewrites the Swedish text in the ledger, the old translations are dropped with it, so write them anew. Remember step 4: editing the drafts file changes its hash, so bump the pack version with `node tools/knowledge/version.mjs --pack <id> --bump minor`.
 
 ## Adding an importer
 

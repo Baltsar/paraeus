@@ -1,9 +1,13 @@
 import { describe, expect, it } from "vitest";
 import {
   AnnotationSchema,
+  GlossaryTermSchema,
   SourceDocumentSchema,
   documentId,
+  explanationIn,
+  isTranslationReviewed,
   normalizeForId,
+  type GlossaryTerm,
   type SourceDocument,
 } from "./model";
 
@@ -77,6 +81,45 @@ describe("SourceDocumentSchema", () => {
     expect(
       SourceDocumentSchema.safeParse({ ...validDocument, id: "0123456789abcde" }).success,
     ).toBe(false);
+  });
+});
+
+describe("explanationIn and isTranslationReviewed", () => {
+  const term: GlossaryTerm = {
+    term: "Rtg",
+    aliases: [],
+    explain: "Röntgen.",
+    status: "ai_draft",
+    sources: [],
+    checkedBy: null,
+    translations: { ar: "الأشعة السينية.", es: "Radiografía." },
+    translationReviewed: ["es"],
+  };
+
+  it("gives the translation in that language", () => {
+    expect(explanationIn(term, "ar")).toBe("الأشعة السينية.");
+    expect(explanationIn(term, "es")).toBe("Radiografía.");
+  });
+
+  it("falls back to the Swedish when the language has no translation", () => {
+    expect(explanationIn({ explain: "Röntgen." }, "ar")).toBe("Röntgen.");
+    expect(explanationIn({ ...term, translations: { es: "Radiografía." } }, "ar")).toBe("Röntgen.");
+  });
+
+  it("knows which languages a volunteer has checked", () => {
+    expect(isTranslationReviewed(term, "es")).toBe(true);
+    expect(isTranslationReviewed(term, "ar")).toBe(false);
+    expect(isTranslationReviewed({}, "ar")).toBe(false);
+  });
+
+  it("parses a term with translations, and one without", () => {
+    expect(GlossaryTermSchema.safeParse(term).success).toBe(true);
+    const bare = { term: "Rtg", aliases: [], explain: "Röntgen.", status: "ai_draft", sources: [], checkedBy: null };
+    expect(GlossaryTermSchema.safeParse(bare).success).toBe(true);
+  });
+
+  it("rejects a translation in a language Paraeus does not offer", () => {
+    expect(GlossaryTermSchema.safeParse({ ...term, translationReviewed: ["so"] }).success).toBe(false);
   });
 });
 

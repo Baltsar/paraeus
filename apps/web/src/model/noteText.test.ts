@@ -1,4 +1,4 @@
-import { annotate, healthSv, importVictor, shortFormsSv, splitSentences, type Pack, type Placed } from "@paraeus/core";
+import { annotate, healthSv, importVictor, shortFormsSv, splitSentences, type GlossaryTerm, type Pack, type Placed } from "@paraeus/core";
 import { describe, expect, it } from "vitest";
 import { copies } from "../copy";
 import { sourceLine } from "../screens/sourceLine";
@@ -65,6 +65,33 @@ describe("noteParagraphs with the glossary's sources", () => {
     const [line] = read("DT beställs.");
     expect(line?.segments[0]).toMatchObject({ kind: "term", text: "DT", value: "DT", pack: healthSv.id, source: "glossary", reviewedBy: null, shortForm: false });
     expect(terms(read("DT beställs."))[0]?.explain).toBe(healthSv.terms.find((term) => term.term === "DT")?.explain);
+  });
+
+  it("carries the glossary's Arabic and Spanish translations on the term, and no review mark yet", () => {
+    const dt = healthSv.terms.find((term) => term.term === "DT");
+    const [term] = terms(read("DT beställs."));
+    expect(term?.translations).toEqual(dt?.translations);
+    expect(term?.translations?.es).toBe(dt?.translations?.es);
+    expect(term?.translationReviewed).toBeUndefined();
+  });
+
+  it("carries a volunteer's review mark for the language that has one", () => {
+    const reviewed: GlossaryTerm[] = [
+      {
+        term: "kotkropp",
+        aliases: [],
+        explain: "Den tjocka delen av en ryggkota.",
+        status: "ai_draft",
+        sources: [],
+        checkedBy: null,
+        translations: { es: "La parte gruesa de una vértebra." },
+        translationReviewed: ["es"],
+      },
+    ];
+    const pack: Pack = { ...healthSv, id: "made-up-translated", terms: reviewed };
+    const [term] = terms(read("Sänkt höjd av L1 kotkropp.", { packs: [pack] }));
+    expect(term?.translations).toEqual({ es: "La parte gruesa de una vértebra." });
+    expect(term?.translationReviewed).toEqual(["es"]);
   });
 
   it("names a reviewed entry and its reviewer", () => {

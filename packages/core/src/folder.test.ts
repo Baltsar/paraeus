@@ -103,6 +103,12 @@ describe("renderFolder", () => {
     expect(file.content).toContain("## Frågor att ta med");
   });
 
+  it("gives the explanation in Arabic and Spanish too, marked until a volunteer has checked it", () => {
+    const file = findJournal("journal/2025-03-12-rontgensvar-");
+    expect(file.content).toContain("  - العربية: الأشعة السينية. (inte granskad översättning)");
+    expect(file.content).toContain("  - Español: Radiografía. (inte granskad översättning)");
+  });
+
   it("explains glossary words that appear as section headings, in reading order", () => {
     const file = findJournal("journal/2025-03-12-besoksanteckning-");
     const glossary = file.content.slice(file.content.indexOf("## Ord som förklaras"));

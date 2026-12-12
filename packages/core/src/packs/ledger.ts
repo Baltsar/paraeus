@@ -149,14 +149,19 @@ export const applyLedger = (drafts: readonly GlossaryDraft[], ledger: readonly L
     const entry = byTerm.get(draft.term);
     if (entry === undefined) return [{ ...draft, status: "ai_draft", sources: [], checkedBy: null }];
     if (entry.status === "wrong") return [];
-    return [
-      {
-        ...draft,
-        explain: entry.explain ?? draft.explain,
-        status: entry.status,
-        sources: entry.sources,
-        checkedBy: entry.checkedBy,
-      },
-    ];
+    const term: GlossaryTerm = {
+      ...draft,
+      explain: entry.explain ?? draft.explain,
+      status: entry.status,
+      sources: entry.sources,
+      checkedBy: entry.checkedBy,
+    };
+    // A reviewer's new Swedish text no longer matches the old translations, so
+    // they go with it rather than explain words the note no longer shows.
+    if (entry.explain !== undefined && entry.explain !== draft.explain) {
+      delete term.translations;
+      delete term.translationReviewed;
+    }
+    return [term];
   });
 };
