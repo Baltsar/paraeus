@@ -87,7 +87,7 @@ export function LanguageMenu(): ReactElement {
             must not be a tab stop a keyboard or screen reader user lands on and
             cannot use. It is still read in order, under "Kommer snart". */}
         {UPCOMING.map((upcoming) => (
-          <span key={upcoming.code} className="language-soon" aria-disabled="true">
+          <span key={upcoming.code} className="language-soon">
             <LockIcon size={14} />
             <span lang={upcoming.code} dir={upcoming.dir}>
               {upcoming.native}

@@ -159,8 +159,7 @@ export function useTurn(): Turn {
 
 /**
  * The plaster figure in its niche. A picture of what the card beside it says,
- * so it is hidden from assistive technology. It turns by pointer drag; the
- * segmented buttons under it (Welcome) do the same turn from a keyboard.
+ * so it is hidden from assistive technology; it turns by pointer drag only.
  */
 export function TurningFigure({ turn }: { turn: Turn }): ReactElement {
   const [x, y] = pointAt(turn.step);

@@ -42,18 +42,6 @@ export function Welcome(): ReactElement {
         </div>
         <div className="entry-body">
           <TurningFigure turn={turn} />
-          {/* The figure itself is hidden from assistive technology and turns by
-              pointer drag; these buttons are the same turn for a keyboard. */}
-          <div className="entry-turn">
-            <div className="segmented" role="group" aria-label={copy.atlas.facing}>
-              <button type="button" aria-pressed={turn.region === "hip-left"} onClick={() => turn.turnTo("hip-left")}>
-                {copy.atlas.front}
-              </button>
-              <button type="button" aria-pressed={turn.region === "spine-lumbar"} onClick={() => turn.turnTo("spine-lumbar")}>
-                {copy.atlas.back}
-              </button>
-            </div>
-          </div>
         </div>
         <div className="entry-line">
           <div className="entry-card entry-record">

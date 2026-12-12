@@ -146,11 +146,11 @@ main { padding-block: var(--s-8) var(--s-12); }
 .language-button[aria-expanded="true"] { background: var(--plaster-300); }
 .language-list { position: absolute; right: 0; top: calc(100% + 6px); z-index: 20; width: max-content; min-width: 16rem; max-width: calc(100vw - 2 * var(--s-4)); max-height: min(70vh, 34rem); overflow: auto; display: grid; gap: 2px; padding: var(--s-2); background: var(--plaster-50); border-radius: var(--r-md); box-shadow: var(--line), 0 12px 32px -12px rgba(30, 33, 27, 0.35); }
 .language-list[hidden] { display: none; }
-.language-list button, .language-list .language-soon { appearance: none; border: 0; background: none; font: inherit; text-align: start; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-sm); display: flex; align-items: center; gap: var(--s-2); cursor: pointer; color: var(--ink-900); }
+.language-list button { appearance: none; border: 0; background: none; font: inherit; text-align: start; min-height: 40px; padding: 0 var(--s-3); border-radius: var(--r-sm); display: flex; align-items: center; gap: var(--s-2); cursor: pointer; color: var(--ink-900); }
+.language-list .language-soon { min-height: 40px; padding: 0 var(--s-3); display: flex; align-items: center; gap: var(--s-2); cursor: default; color: var(--ink-500); }
 .language-list button[aria-pressed="true"] { background: var(--verdigris-100); font-weight: 600; }
 .language-list button:not([aria-disabled]):hover { background: var(--plaster-200); }
 .language-list .label { padding: var(--s-3) var(--s-3) var(--s-1); }
-.language-list .language-soon { color: var(--ink-500); cursor: default; }
 .language-name { margin-inline-start: auto; padding-inline-start: var(--s-4); font-size: var(--t-small); }
 .segmented { display: inline-flex; padding: 3px; border-radius: var(--r-pill); background: var(--plaster-200); }
 .segmented button { appearance: none; border: 0; background: transparent; font: inherit; font-size: var(--t-small); font-weight: 600; min-height: 30px; min-width: 40px; padding: 0 var(--s-3); border-radius: var(--r-pill); cursor: pointer; color: var(--ink-700); }
@@ -193,7 +193,6 @@ main { padding-block: var(--s-8) var(--s-12); }
 .entry-trust { display: inline-flex; align-items: center; gap: var(--s-2); color: var(--ink-700); }
 .entry-trust svg { flex: none; color: var(--verdigris-700); }
 .entry-body { grid-area: body; }
-.entry-turn { display: flex; justify-content: center; margin-top: var(--s-3); }
 /* The line stands beside the body with its first row at the height of the mark,
    so the thread is straight. Under it, pinned to it, what it means, and then the
    question it gives. Three cards as the product shows them, lying on the page. */
