@@ -16,6 +16,18 @@ Thank you for helping. Paraeus is for people reading their own health record, so
 - **Calm words.** "Läs noga", never "Varning". Colour never carries meaning on its own.
 - **No new dependencies** without an issue that explains why.
 
+## AI-assisted contributions
+
+AI tools are welcome. Paraeus is built with them too. A pull request is still a person's work, and that person answers for it.
+
+1. **Claim the issue first.** Write in the issue that you are taking it, and wait for a yes before you open a pull request.
+2. **One open pull request per person** until it is merged or closed.
+3. **A person has read and run it.** Say in the pull request what you checked yourself: the commands you ran and what you looked at in the app.
+4. **Say what the AI wrote.** Name the tool and the parts it produced.
+5. **Medical text and translations need a person who knows the field.** Explanations of medical words, and every translation, are written or checked by someone who knows the subject and reads the language. Machine translation is not enough, even when it is marked as not reviewed.
+
+Pull requests that do not follow these rules are put on hold. They are picked up again when a person writes in the issue.
+
 ## Licence and sign-off
 
 Paraeus is open source. Code is licensed under AGPL-3.0-only (see `LICENSE`), and glossary text under CC BY-SA 4.0. Your contribution is licensed the same way, and you keep the copyright in it. There is no separate contributor agreement.
