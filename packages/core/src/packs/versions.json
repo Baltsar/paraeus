@@ -1,7 +1,7 @@
 {
   "health-sv": {
-    "version": "0.7.0",
-    "drafts": "3a0a269778c5460ce4fa0f6817540aa51461463a4132fbfebe7bf1b08368ef2c",
+    "version": "0.8.0",
+    "drafts": "1025d2560481b6d2ce9dc1e66d9601a224a646feae504845969e250b20dbfb7a",
     "ledger": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
   },
   "short-forms-sv": {

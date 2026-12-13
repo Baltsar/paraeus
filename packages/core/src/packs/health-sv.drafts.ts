@@ -4,9 +4,11 @@ import type { GlossaryDraft } from "../model";
 
 // The explanations below are unreviewed drafts. A clinician must check every
 // explanation before launch. Only a handful of Arabic and Spanish translations
-// ship for now, corrected and still marked unreviewed in the reader's language;
-// the rest land language by language after a volunteer who speaks the language
-// has checked each one (and the Swedish is clinician-reviewed). The glossary
+// ship for now. They were drafted by a model from the Swedish, corrected for
+// the errors a reviewer flagged, and no reader of either language has checked
+// them yet, so they stay marked unreviewed in the reader's language; the rest
+// land language by language after a volunteer who speaks the language has
+// checked each one (and the Swedish is clinician-reviewed). The glossary
 // content is licensed CC BY-SA 4.0.
 // Words that are themselves a verdict, such as godartad, elakartad, malign and
 // malignitet, are left out until the clinician reviewer decides whether the

@@ -54,6 +54,31 @@ describe("sourceLine", () => {
     );
   });
 
+  it("leaves the generic unreviewed suffix out when a translation is shown", () => {
+    // The caller appends the mark in the reader's own language
+    // (translationUnreviewedMark); saying "inte granskad" in Swedish under an
+    // Arabic or Spanish text would tell the same thing in a language they may
+    // not read. Only the generic suffix goes: a checked source, a clinician's
+    // review and a recheck keep their words.
+    expect(sourceLine(glossary({}), n, "Berget", { translated: true })).toBe("Ur Paraeus ordlista");
+    expect(sourceLine(glossary({}), copies.en.note, "Berget", { translated: true })).toBe("From the Paraeus glossary");
+    const proposed = { ...termbank, checkedAt: null };
+    expect(sourceLine(glossary({ status: "source_checked", sources: [proposed] }), n, "Berget", { translated: true })).toBe(
+      "Ur Paraeus ordlista",
+    );
+    expect(sourceLine(glossary({ status: "source_checked", sources: [termbank] }), n, "Berget", { translated: true })).toBe(
+      "Ur Paraeus ordlista · stämd mot Socialstyrelsens termbank 4.3.6",
+    );
+    const term = glossary({ source: "reviewed", status: "clinician_reviewed", sources: [termbank], reviewedBy: "sjuksköterska" });
+    expect(sourceLine(term, n, "Berget", { translated: true })).toBe("Ur Paraeus ordlista · granskad av sjuksköterska");
+    expect(sourceLine(glossary({ status: "needs_recheck", sources: [termbank] }), n, "Berget", { translated: true })).toBe(
+      "Ur Paraeus ordlista · källan har ändrats, kontrolleras igen",
+    );
+    // Without the flag the line is unchanged.
+    expect(sourceLine(glossary({}), n, "Berget")).toBe("Ur Paraeus ordlista · inte granskad");
+    expect(sourceLine(glossary({}), n, "Berget", { translated: false })).toBe("Ur Paraeus ordlista · inte granskad");
+  });
+
   it("never calls an AI explanation checked or reviewed", () => {
     const line = sourceLine({ source: "ai", status: null, sources: [], reviewedBy: null }, n, "Berget");
     expect(line).not.toMatch(/granskad|stämd/);

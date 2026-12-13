@@ -364,7 +364,7 @@ export function Note({ id }: { id: string }): ReactElement {
                           </span>
                         )}
                         <small lang={language} className="b1-source" data-source={edgeOf(explanation)}>
-                          {sourceLine(explanation, n, aiShort)}
+                          {sourceLine(explanation, n, aiShort, { translated: translated !== undefined })}
                           {unreviewedMark !== null && (
                             <>
                               {" · "}
