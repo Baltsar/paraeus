@@ -111,19 +111,26 @@ describe("renderFolder", () => {
   });
 
   it("keeps the mark when only the translation is checked, and drops it only when both steps are done", () => {
-    const withReviewed = (status: "ai_draft" | "clinician_reviewed") => ({
+    const withReviewed = (status: "ai_draft" | "source_checked" | "needs_recheck" | "clinician_reviewed") => ({
       ...healthSv,
       terms: healthSv.terms.map((term) =>
         term.term === "Rtg" ? { ...term, status, translationReviewed: ["ar" as const, "es" as const] } : term,
       ),
     });
-    const draftFile = renderFolder({ documents, sentences, annotations, questions, packs: [withReviewed("ai_draft")] })
-      .find(({ path }) => path.startsWith("journal/2025-03-12-rontgensvar-"));
-    expect(draftFile?.content).toContain("  - العربية: الأشعة السينية. (ترجمة غير مراجعة)");
-    expect(draftFile?.content).toContain("  - Español: Radiografía. (Traducción no revisada)");
+    const fileWith = (status: "ai_draft" | "source_checked" | "needs_recheck" | "clinician_reviewed") =>
+      renderFolder({ documents, sentences, annotations, questions, packs: [withReviewed(status)] }).find(({ path }) =>
+        path.startsWith("journal/2025-03-12-rontgensvar-"),
+      );
 
-    const reviewedFile = renderFolder({ documents, sentences, annotations, questions, packs: [withReviewed("clinician_reviewed")] })
-      .find(({ path }) => path.startsWith("journal/2025-03-12-rontgensvar-"));
+    // The volunteer's check alone never drops the mark: the Swedish must be
+    // clinician-reviewed too.
+    for (const status of ["ai_draft", "source_checked", "needs_recheck"] as const) {
+      const marked = fileWith(status);
+      expect(marked?.content).toContain("  - العربية: الأشعة السينية. (ترجمة غير مراجعة)");
+      expect(marked?.content).toContain("  - Español: Radiografía. (Traducción no revisada)");
+    }
+
+    const reviewedFile = fileWith("clinician_reviewed");
     expect(reviewedFile?.content).toContain("  - العربية: الأشعة السينية.\n");
     expect(reviewedFile?.content).toContain("  - Español: Radiografía.\n");
     expect(reviewedFile?.content).not.toContain("ترجمة غير مراجعة");

@@ -52,13 +52,18 @@ describe("the Arabic and Spanish translations", () => {
     expect(byTerm("cytostatika")?.translations?.ar).toContain("مضادة للسرطان");
     // Pigment in the skin is pigment, not dye.
     expect(byTerm("hyperpigmentering")?.translations?.es).toContain("más pigmento");
+    expect(byTerm("hyperpigmentering")?.translations?.ar).toContain("الصبغة");
     // ADHD affects attention; it is not a deterioration.
     expect(byTerm("ADHD")?.translations?.es).toContain("trastorno neuropsiquiátrico");
+    expect(byTerm("ADHD")?.translations?.ar).toContain("اضطراب عصبي نفسي");
     // The parathyroid glands: جار الدرقية, in two words.
     expect(byTerm("hyperparatyreoidism")?.translations?.ar).toContain("جار الدرقية");
     // "Som gäller magen och tarmarna" names its subject, not "as for".
     expect(byTerm("gastrointestinal")?.translations?.es).toBe("Relativo al estómago y los intestinos.");
+    expect(byTerm("gastrointestinal")?.translations?.ar).toBe("المتعلق بالمعدة والأمعاء.");
+    // Incontinence is about not holding urine or stool, not a garbled word.
     expect(byTerm("inkontinens")?.translations?.ar).toContain("تسرب البول");
+    expect(byTerm("inkontinens")?.translations?.es).toContain("orina");
   });
 
   it("marks no shipped translation reviewed: both steps are still outstanding", () => {

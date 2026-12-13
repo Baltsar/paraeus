@@ -111,6 +111,8 @@ describe("explanationIn and isTranslationReviewed", () => {
     // A volunteer's check alone does not remove the mark while the Swedish is
     // still an AI draft: the clinician must have reviewed the Swedish too.
     expect(isTranslationReviewed(term, "es")).toBe(false);
+    expect(isTranslationReviewed({ ...term, status: "source_checked" }, "es")).toBe(false);
+    expect(isTranslationReviewed({ ...term, status: "needs_recheck" }, "es")).toBe(false);
     expect(isTranslationReviewed({ ...term, status: "clinician_reviewed" }, "es")).toBe(true);
     expect(isTranslationReviewed({ ...term, status: "clinician_reviewed" }, "ar")).toBe(false);
     expect(isTranslationReviewed(term, "ar")).toBe(false);
