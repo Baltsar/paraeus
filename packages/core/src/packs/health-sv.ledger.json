@@ -1,1 +1,182 @@
-[]
+[
+  {
+    "term": "Kontaktorsak",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138818933",
+        "title": "Socialstyrelsens termbank: sökorsak",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "Bedömning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138816881",
+        "title": "Socialstyrelsens termbank: bedömning",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "Planering",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138814574",
+        "title": "Socialstyrelsens termbank: planering",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "Diagnos",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138820421",
+        "title": "Socialstyrelsens termbank: diagnos",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "anhörig",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138816762",
+        "title": "Socialstyrelsens termbank: anhörig",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "komplikation",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138816951",
+        "title": "Socialstyrelsens termbank: komplikation",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "hemtjänst",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138820155",
+        "title": "Socialstyrelsens termbank: hemtjänst",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "smittspårning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138819232",
+        "title": "Socialstyrelsens termbank: smittspårning",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "funktionsnedsättning",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15760791289257",
+        "title": "Socialstyrelsens termbank: funktionsnedsättning",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "sedering",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138816330",
+        "title": "Socialstyrelsens termbank: sedering",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "dagkirurgi",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138815595",
+        "title": "Socialstyrelsens termbank: dagkirurgi",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  },
+  {
+    "term": "hemsjukvård",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138820595",
+        "title": "Socialstyrelsens termbank: hemsjukvård",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  }
+]

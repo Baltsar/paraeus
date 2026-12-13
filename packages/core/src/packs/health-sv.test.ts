@@ -1,7 +1,20 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { judgingIn } from "../ai/explanations";
 import { healthSv } from "./health-sv";
 import { explainProblems } from "./short-forms-sv";
+
+// Read as a file: the snapshot lives under tools/, outside this package.
+const snapshot: { release: string; terms: { id: string; term: string; synonyms: string[] }[] } = JSON.parse(
+  readFileSync(new URL("../../../../tools/knowledge/termbank/4.3.6.json", import.meta.url), "utf8"),
+);
+
+const termbankByName = new Map<string, string>();
+for (const term of snapshot.terms) {
+  for (const name of [term.term, ...term.synonyms]) {
+    if (!termbankByName.has(name.toLowerCase())) termbankByName.set(name.toLowerCase(), term.id);
+  }
+}
 
 const phrasesOf = (term: { term: string; aliases: readonly string[] }): string[] => [term.term, ...term.aliases];
 
@@ -34,6 +47,26 @@ describe("health-sv", () => {
       }
     }
     expect(twice).toEqual([]);
+  });
+
+  it("proposes a checked-at-null termbank source for every word the termbank knows", () => {
+    const ids = new Set(snapshot.terms.map((term) => term.id));
+    const missing: string[] = [];
+    for (const term of healthSv.terms) {
+      const known = termbankByName.get(term.term.toLowerCase());
+      if (known !== undefined && !term.sources.some((source) => source.kind === "termbank" && source.id === known)) {
+        missing.push(term.term);
+      }
+      for (const source of term.sources) {
+        if (source.kind !== "termbank") continue;
+        expect(ids.has(source.id), `${term.term}: ${source.id}`).toBe(true);
+        expect(source.version, term.term).toBe(snapshot.release);
+        expect(source.url.startsWith("https://"), `${term.term}: ${source.url}`).toBe(true);
+        expect(source.checkedAt, term.term).toBeNull();
+        expect(term.status, term.term).toBe("ai_draft");
+      }
+    }
+    expect(missing).toEqual([]);
   });
 
   it("leaves out the words other tests use as unexplained", () => {

@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import sourceList from "../../../../tools/glossary/short-forms.json";
 import { judgingIn } from "../ai/explanations";
@@ -121,6 +122,33 @@ describe("shortFormsSv", () => {
       expect(term.status, term.term).toBe(byTerm.get(term.term) ?? "ai_draft");
     }
     expect(shortFormsSv.terms).toHaveLength(shortFormDrafts.length - wrong.size);
+  });
+
+  it("proposes a checked-at-null termbank source for every short form the termbank knows", () => {
+    // Read as a file: the snapshot lives under tools/, outside this package.
+    const snapshot: { release: string; terms: { id: string; term: string; synonyms: string[] }[] } = JSON.parse(
+      readFileSync(new URL("../../../../tools/knowledge/termbank/4.3.6.json", import.meta.url), "utf8"),
+    );
+    const byName = new Map<string, string>();
+    for (const term of snapshot.terms) {
+      for (const name of [term.term, ...term.synonyms]) {
+        if (!byName.has(name.toLowerCase())) byName.set(name.toLowerCase(), term.id);
+      }
+    }
+    const missing: string[] = [];
+    for (const term of shortFormsSv.terms) {
+      const known = byName.get(term.term.toLowerCase());
+      if (known !== undefined && !term.sources.some((source) => source.kind === "termbank" && source.id === known)) {
+        missing.push(term.term);
+      }
+      for (const source of term.sources) {
+        if (source.kind !== "termbank") continue;
+        expect(source.version, term.term).toBe(snapshot.release);
+        expect(source.url.startsWith("https://"), `${term.term}: ${source.url}`).toBe(true);
+        expect(source.checkedAt, term.term).toBeNull();
+      }
+    }
+    expect(missing).toEqual([]);
   });
 
   it("keeps every explanation within the glossary's rules", () => {
