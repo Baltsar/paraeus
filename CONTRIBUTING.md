@@ -51,6 +51,7 @@ pnpm e2e
 3. Leave `reviewed: false`. Only a clinician's review sets it to `true`, and the app shows "inte granskad" until then.
 4. Bump the pack `version`. Folders built with an older version are rebuilt on load and the person is told the explanations were updated.
 5. Matching is exact and case-insensitive on whole words, so add inflected forms as aliases.
+6. To translate an explanation, add `translations: { ar: "...", es: "..." }` beside `explain` in the same drafts file, in plain language in that language. Translations land language by language, after a check that the meaning has not changed and a reader of the language has gone through them; only a handful ship at first. Leave `translationReviewed` unset: only a volunteer who speaks the language checks a translation and then adds its language (for example `translationReviewed: ["ar"]`). The app and the folder export show the unreviewed mark in the reader's own language (for example "ترجمة غير مراجعة" or "Traducción no revisada"), and it stays until both steps are done: the Swedish has a clinician's review and the language is in `translationReviewed`. If a reviewer later rewrites the Swedish text in the ledger, the old translations are dropped with it, so write them anew. Remember step 4: editing the drafts file changes its hash, so bump the pack version with `node tools/knowledge/version.mjs --pack <id> --bump minor`.
 
 ## Adding an importer
 

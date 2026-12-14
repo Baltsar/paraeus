@@ -103,6 +103,40 @@ describe("renderFolder", () => {
     expect(file.content).toContain("## Frågor att ta med");
   });
 
+  it("gives the explanation in Arabic and Spanish too, marked in each reader's language", () => {
+    const file = findJournal("journal/2025-03-12-rontgensvar-");
+    expect(file.content).toContain("  - العربية: الأشعة السينية. (ترجمة غير مراجعة)");
+    expect(file.content).toContain("  - Español: Radiografía. (Traducción no revisada)");
+    expect(file.content).not.toContain("(inte granskad översättning)");
+  });
+
+  it("keeps the mark when only the translation is checked, and drops it only when both steps are done", () => {
+    const withReviewed = (status: "ai_draft" | "source_checked" | "needs_recheck" | "clinician_reviewed") => ({
+      ...healthSv,
+      terms: healthSv.terms.map((term) =>
+        term.term === "Rtg" ? { ...term, status, translationReviewed: ["ar" as const, "es" as const] } : term,
+      ),
+    });
+    const fileWith = (status: "ai_draft" | "source_checked" | "needs_recheck" | "clinician_reviewed") =>
+      renderFolder({ documents, sentences, annotations, questions, packs: [withReviewed(status)] }).find(({ path }) =>
+        path.startsWith("journal/2025-03-12-rontgensvar-"),
+      );
+
+    // The volunteer's check alone never drops the mark: the Swedish must be
+    // clinician-reviewed too.
+    for (const status of ["ai_draft", "source_checked", "needs_recheck"] as const) {
+      const marked = fileWith(status);
+      expect(marked?.content).toContain("  - العربية: الأشعة السينية. (ترجمة غير مراجعة)");
+      expect(marked?.content).toContain("  - Español: Radiografía. (Traducción no revisada)");
+    }
+
+    const reviewedFile = fileWith("clinician_reviewed");
+    expect(reviewedFile?.content).toContain("  - العربية: الأشعة السينية.\n");
+    expect(reviewedFile?.content).toContain("  - Español: Radiografía.\n");
+    expect(reviewedFile?.content).not.toContain("ترجمة غير مراجعة");
+    expect(reviewedFile?.content).not.toContain("Traducción no revisada");
+  });
+
   it("explains glossary words that appear as section headings, in reading order", () => {
     const file = findJournal("journal/2025-03-12-besoksanteckning-");
     const glossary = file.content.slice(file.content.indexOf("## Ord som förklaras"));

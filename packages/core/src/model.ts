@@ -101,6 +101,10 @@ export const SourceRefSchema = z.object({
 
 export const GlossaryStatusSchema = z.enum(["ai_draft", "source_checked", "clinician_reviewed", "needs_recheck"]);
 
+// Languages the explanations can be shown in besides the Swedish the record is
+// written in. The app's own words still exist only in Swedish and English.
+export const ExplanationLanguageSchema = z.enum(["ar", "es"]);
+
 export const GlossaryTermSchema = z.object({
   term: z.string(),
   aliases: z.array(z.string()),
@@ -109,6 +113,13 @@ export const GlossaryTermSchema = z.object({
   sources: z.array(SourceRefSchema),
   // A role from ROLES in packs/ledger.ts, never a person's name.
   checkedBy: z.string().nullable(),
+  // Translations of `explain`, keyed by language; a language with no text has
+  // nothing better to show than the Swedish. Absent means no translation yet.
+  translations: z.object({ ar: z.string().optional(), es: z.string().optional() }).optional(),
+  // Languages whose translation a volunteer who speaks the language has
+  // checked. Absent, or a language missing here, is still unreviewed. Even
+  // when present, the mark stays until `status` is also `clinician_reviewed`.
+  translationReviewed: z.array(ExplanationLanguageSchema).optional(),
 });
 
 // One line of a pack's *.ledger.json. Only tools write it. "wrong" takes the
@@ -167,9 +178,38 @@ export type Annotation = z.infer<typeof AnnotationSchema>;
 export type AnnotationKind = z.infer<typeof AnnotationKindSchema>;
 export type SourceRef = z.infer<typeof SourceRefSchema>;
 export type GlossaryStatus = z.infer<typeof GlossaryStatusSchema>;
+export type ExplanationLanguage = z.infer<typeof ExplanationLanguageSchema>;
 export type GlossaryTerm = z.infer<typeof GlossaryTermSchema>;
 // What a pack's drafts file holds: the text, before the ledger says how it was checked.
-export type GlossaryDraft = Pick<GlossaryTerm, "term" | "aliases" | "explain">;
+export type GlossaryDraft = Pick<GlossaryTerm, "term" | "aliases" | "explain" | "translations" | "translationReviewed">;
+
+/** The explanation in one language, or the Swedish when that language has no translation yet. */
+export const explanationIn = (
+  term: Pick<GlossaryTerm, "explain" | "translations">,
+  language: ExplanationLanguage,
+): string => term.translations?.[language] ?? term.explain;
+
+// The "not reviewed" mark for a translation, in the language of the reader who
+// needs it: someone who reads Arabic cannot be told so only in Swedish.
+export const TRANSLATION_UNREVIEWED_MARKS: Record<ExplanationLanguage, string> = {
+  ar: "ترجمة غير مراجعة",
+  es: "Traducción no revisada",
+};
+
+/** The unreviewed mark for a translation, written in that translation's language. */
+export const translationUnreviewedMark = (language: ExplanationLanguage): string => TRANSLATION_UNREVIEWED_MARKS[language];
+
+/**
+ * Whether a translation may be shown without the unreviewed mark. Both steps
+ * are needed: a clinician has reviewed the Swedish (`clinician_reviewed`) and
+ * a reader of the language has checked the translation (`translationReviewed`).
+ * A volunteer's check alone does not remove the mark while the Swedish is
+ * still an AI draft, and a missing status counts as not clinician-reviewed.
+ */
+export const isTranslationReviewed = (
+  term: Pick<GlossaryTerm, "translationReviewed"> & { status?: GlossaryStatus | null },
+  language: ExplanationLanguage,
+): boolean => term.status === "clinician_reviewed" && (term.translationReviewed?.includes(language) ?? false);
 export type LedgerEntry = z.infer<typeof LedgerEntrySchema>;
 export type LexiconEntry = z.infer<typeof LexiconEntrySchema>;
 export type Pack = z.infer<typeof PackSchema>;

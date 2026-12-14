@@ -1,5 +1,16 @@
 import { Fragment, useEffect, useId, useMemo, useRef, useState, type ReactElement } from "react";
-import { asideOf, maskForCopy, unknownTerms, type Annotation, type Aside, type Sentence, type SourceDocument } from "@paraeus/core";
+import {
+  asideOf,
+  isTranslationReviewed,
+  maskForCopy,
+  translationUnreviewedMark,
+  unknownTerms,
+  type Annotation,
+  type Aside,
+  type ExplanationLanguage,
+  type Sentence,
+  type SourceDocument,
+} from "@paraeus/core";
 import { cloudBuild, reviewBuild } from "../build";
 import { firstAiExplanation, tooLongForCloud } from "../ai/offer";
 import { providerById } from "../ai/providers";
@@ -24,6 +35,14 @@ import { sourceLine } from "./sourceLine";
 import { UsefulBox } from "./UsefulBox";
 
 type Term = Extract<Segment, { kind: "term" }>;
+
+// The languages an explanation can be shown in, each in its own words. Swedish
+// is the record's own; Arabic reads right to left.
+const EXPLAIN_LANGUAGES: readonly { code: "sv" | ExplanationLanguage; native: string; dir?: "rtl" }[] = [
+  { code: "sv", native: "Svenska" },
+  { code: "ar", native: "العربية", dir: "rtl" },
+  { code: "es", native: "Español" },
+];
 
 // The word a mark names: the note's own spelling for the AI, the glossary's entry otherwise.
 const wordOf = (term: Term): string => (term.source === "ai" ? term.text : term.value);
@@ -145,6 +164,8 @@ export function Note({ id }: { id: string }): ReactElement {
   const mine = useMyQuestions();
   const asksTitle = useId();
   const [open, setOpen] = useState<string | null>(null);
+  // The language the open explanation is shown in. Starts at the Swedish every time.
+  const [explainLang, setExplainLang] = useState<"sv" | ExplanationLanguage>("sv");
   // The first word opened in the tab lifts and settles as plain words (B1);
   // every word after that opens as the still. Asked on the press.
   const [settling, setSettling] = useState<string | null>(null);
@@ -201,6 +222,9 @@ export function Note({ id }: { id: string }): ReactElement {
   useEffect(() => {
     if (cloudBuild && readingDone) noteReadingDone();
   }, [readingDone]);
+  useEffect(() => {
+    setExplainLang("sv");
+  }, [open]);
   // Back from the key screen with "Klar": the yes sheet opens at once, once.
   useEffect(() => {
     if (cloudBuild && takeAskOnArrival(id) && wantsReading.current) setSheet("consent");
@@ -249,6 +273,17 @@ export function Note({ id }: { id: string }): ReactElement {
             {paragraphs.map((paragraph) => {
               const openTerm = paragraph.segments.find((segment): segment is Term => segment.kind === "term" && segment.key === open);
               const explanation = openTerm !== undefined && openTerm.explain !== "" ? openTerm : null;
+              // The chosen language's text, or the Swedish when it has none.
+              const translated = explanation !== null && explainLang !== "sv" ? explanation.translations?.[explainLang] : undefined;
+              const shownLang = translated === undefined ? "sv" : explainLang;
+              // The mark is in the reader's language, and stays until both the
+              // Swedish is clinician-reviewed and the translation is checked.
+              const translationUnreviewed =
+                translated !== undefined &&
+                explanation !== null &&
+                explainLang !== "sv" &&
+                !isTranslationReviewed({ status: explanation.status, translationReviewed: explanation.translationReviewed }, explainLang);
+              const unreviewedMark = translationUnreviewed ? translationUnreviewedMark(explainLang as ExplanationLanguage) : null;
               return (
                 <Fragment key={paragraph.key}>
                   <p>
@@ -305,14 +340,39 @@ export function Note({ id }: { id: string }): ReactElement {
                   <div id={`${paragraph.key}-explain`} aria-live="polite">
                     {explanation !== null && (
                       <div key={explanation.key} className="explain" data-b1={settling === explanation.key ? "play" : undefined}>
-                        <p lang="sv">
+                        <p lang={shownLang} dir={shownLang === "ar" ? "rtl" : undefined}>
                           <strong className="b1-word" data-word={wordOf(explanation)}>
                             {wordOf(explanation)}
                           </strong>
-                          : {explanation.explain}
+                          : {translated ?? explanation.explain}
                         </p>
+                        {explanation.source !== "ai" && explanation.translations !== undefined && (
+                          <span className="explain-langs" role="group" aria-label={n.translation}>
+                            {EXPLAIN_LANGUAGES.filter(({ code }) => code === "sv" || explanation.translations?.[code] !== undefined).map(({ code, native, dir }) => (
+                              <button
+                                key={code}
+                                type="button"
+                                className="btn btn-small btn-secondary"
+                                aria-pressed={explainLang === code}
+                                lang={code}
+                                dir={dir}
+                                onClick={() => setExplainLang(code)}
+                              >
+                                {native}
+                              </button>
+                            ))}
+                          </span>
+                        )}
                         <small lang={language} className="b1-source" data-source={edgeOf(explanation)}>
-                          {sourceLine(explanation, n, aiShort)}
+                          {sourceLine(explanation, n, aiShort, { translated: translated !== undefined })}
+                          {unreviewedMark !== null && (
+                            <>
+                              {" · "}
+                              <span lang={explainLang} dir={explainLang === "ar" ? "rtl" : undefined}>
+                                {unreviewedMark}
+                              </span>
+                            </>
+                          )}
                         </small>
                         {cloudBuild && explanation.source === "ai" && firstAiExplanation.is(explanation.key) && (
                           <div className="ai-notice" lang={language}>

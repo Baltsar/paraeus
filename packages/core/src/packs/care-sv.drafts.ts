@@ -5,8 +5,10 @@ import type { GlossaryDraft } from "../model";
 // Words from the care system itself: how care is organised, paid for and
 // written down. Unreviewed drafts written by a model in plain Swedish; each is
 // anchored to an open source in care-sv.ledger.json, which the founder checks
-// with the source sheet. Fees and day counts never go in the text. The
-// glossary content is licensed CC BY-SA 4.0.
+// with the source sheet. Fees and day counts never go in the text. No Arabic
+// or Spanish translations ship in this pack yet: they land language by language
+// after a volunteer who speaks the language has checked each one. The glossary
+// content is licensed CC BY-SA 4.0.
 export const careSvDrafts: readonly GlossaryDraft[] = [
   {
     term: "remiss",

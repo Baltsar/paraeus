@@ -4,7 +4,9 @@ import type { GlossaryDraft } from "../model";
 
 // Unreviewed drafts written by a model from general medical knowledge. Each
 // says what the short form stands for and what it means in general. Where a
-// short form has two common meanings, both are written out. The glossary
+// short form has two common meanings, both are written out. No Arabic or
+// Spanish translations ship in this pack yet: they land language by language
+// after a volunteer who speaks the language has checked each one. The glossary
 // content is licensed CC BY-SA 4.0.
 export const shortFormDrafts: readonly GlossaryDraft[] = [
   {

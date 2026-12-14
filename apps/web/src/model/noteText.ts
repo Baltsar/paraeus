@@ -1,4 +1,14 @@
-import { mergeExplanations, shortFormsSv, svHeadings, type Annotation, type Pack, type Placed, type Sentence, type SourceDocument } from "@paraeus/core";
+import {
+  mergeExplanations,
+  shortFormsSv,
+  svHeadings,
+  type Annotation,
+  type GlossaryTerm,
+  type Pack,
+  type Placed,
+  type Sentence,
+  type SourceDocument,
+} from "@paraeus/core";
 
 // A term can also be a heading ("Status:") or an uncertain word ("misstänkt"):
 // it keeps that look and still opens its explanation. It carries where its
@@ -20,6 +30,10 @@ export type Segment =
       sources: Placed["sources"];
       reviewedBy: string | null;
       shortForm: boolean;
+      // The glossary explanation in Arabic and Spanish, when it has them; AI
+      // spans carry none. Which of them a volunteer has checked is beside it.
+      translations?: GlossaryTerm["translations"];
+      translationReviewed?: GlossaryTerm["translationReviewed"];
     }
   | { kind: "careful"; text: string };
 
@@ -97,10 +111,12 @@ export function noteParagraphs(
   // The glossary's words become explanations of the same shape as the AI's, so
   // the two are merged by one rule: the glossary keeps its places.
   const values = new Map<string, string>();
+  const translationsBySpan = new Map<string, { translations: GlossaryTerm["translations"]; translationReviewed: GlossaryTerm["translationReviewed"] }>();
   const glossary: Placed[] = found.map((term) => {
     const entry = packs.find((pack) => pack.id === term.pack)?.terms.find((candidate) => candidate.term === term.value);
     const clinician = entry !== undefined && entry.status === "clinician_reviewed" ? entry : null;
     values.set(`${term.start}:${term.end}`, term.value);
+    translationsBySpan.set(`${term.start}:${term.end}`, { translations: entry?.translations, translationReviewed: entry?.translationReviewed });
     return {
       start: term.start,
       end: term.end,
@@ -140,6 +156,7 @@ export function noteParagraphs(
     const heading = headings.some((range) => inside(term, range));
     const careful = hedges.some((range) => overlaps(term, range));
     const value = term.source === "ai" ? term.text : (values.get(`${term.start}:${term.end}`) ?? term.text);
+    const carried = translationsBySpan.get(`${term.start}:${term.end}`);
     spans.push({
       start: term.start,
       end: term.end,
@@ -160,6 +177,8 @@ export function noteParagraphs(
         sources: term.sources,
         reviewedBy: term.reviewedBy,
         shortForm: term.shortForm,
+        ...(carried?.translations === undefined ? {} : { translations: carried.translations }),
+        ...(carried?.translationReviewed === undefined ? {} : { translationReviewed: carried.translationReviewed }),
       }),
     });
   }

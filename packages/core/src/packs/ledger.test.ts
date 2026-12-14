@@ -62,6 +62,54 @@ describe("applyLedger", () => {
     });
   });
 
+  it("keeps a draft's translations and their review marks", () => {
+    const withTranslations: GlossaryDraft[] = [
+      {
+        term: "Remiss",
+        aliases: [],
+        explain: "En begäran från en vårdenhet till en annan.",
+        translations: { ar: "طلب من وحدة رعاية إلى أخرى.", es: "Una solicitud de una unidad de cuidados a otra." },
+        translationReviewed: ["es"],
+      },
+    ];
+    const [remiss] = applyLedger(withTranslations, [entry({ term: "Remiss", status: "source_checked", sources: [termbank] })]);
+    expect(remiss?.translations).toEqual(withTranslations[0]?.translations);
+    expect(remiss?.translationReviewed).toEqual(["es"]);
+  });
+
+  it("drops the translations when a reviewer rewrites the Swedish text", () => {
+    const withTranslations: GlossaryDraft[] = [
+      {
+        term: "Remiss",
+        aliases: [],
+        explain: "En begäran från en vårdenhet till en annan.",
+        translations: { ar: "طلب من وحدة رعاية إلى أخرى.", es: "Una solicitud de una unidad de cuidados a otra." },
+        translationReviewed: ["es"],
+      },
+    ];
+    const [remiss] = applyLedger(withTranslations, [
+      entry({ term: "Remiss", status: "clinician_reviewed", checkedBy: "läkare", explain: "En begäran om vård till en annan mottagning." }),
+    ]);
+    expect(remiss?.explain).toBe("En begäran om vård till en annan mottagning.");
+    expect(remiss?.translations).toBeUndefined();
+    expect(remiss?.translationReviewed).toBeUndefined();
+  });
+
+  it("keeps the translations when a reviewer confirms the same Swedish text", () => {
+    const withTranslations: GlossaryDraft[] = [
+      {
+        term: "Remiss",
+        aliases: [],
+        explain: "En begäran från en vårdenhet till en annan.",
+        translations: { es: "Una solicitud de una unidad de cuidados a otra." },
+      },
+    ];
+    const [remiss] = applyLedger(withTranslations, [
+      entry({ term: "Remiss", status: "clinician_reviewed", checkedBy: "läkare", explain: "En begäran från en vårdenhet till en annan." }),
+    ]);
+    expect(remiss?.translations).toEqual({ es: "Una solicitud de una unidad de cuidados a otra." });
+  });
+
   it("carries a checked source and keeps the draft text when the ledger gives none", () => {
     const [remiss] = applyLedger(drafts, [entry({ term: "Remiss", status: "source_checked", sources: [termbank], checkedBy: "grundare" })]);
     expect(remiss?.status).toBe("source_checked");

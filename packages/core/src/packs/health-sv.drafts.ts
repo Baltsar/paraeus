@@ -3,7 +3,13 @@
 import type { GlossaryDraft } from "../model";
 
 // The explanations below are unreviewed drafts. A clinician must check every
-// explanation before launch. The glossary content is licensed CC BY-SA 4.0.
+// explanation before launch. Only a handful of Arabic and Spanish translations
+// ship for now. They were drafted by a model from the Swedish, corrected for
+// the errors a reviewer flagged, and no reader of either language has checked
+// them yet, so they stay marked unreviewed in the reader's language; the rest
+// land language by language after a volunteer who speaks the language has
+// checked each one (and the Swedish is clinician-reviewed). The glossary
+// content is licensed CC BY-SA 4.0.
 // Words that are themselves a verdict, such as godartad, elakartad, malign and
 // malignitet, are left out until the clinician reviewer decides whether the
 // glossary may explain them: their meaning alone tells the reader what a
@@ -13,6 +19,7 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "Kontaktorsak",
     aliases: [],
     explain: "Anledningen till kontakten med vården. Ibland är det vården som har hört av sig.",
+    translations: { ar: "سبب التواصل مع الرعاية الصحية. أحيانًا تكون الرعاية الصحية هي التي بادرت بالتواصل.", es: "El motivo del contacto con la atención sanitaria. A veces es la atención sanitaria la que se ha puesto en contacto." },
   },
   {
     term: "Anamnes",
@@ -43,6 +50,7 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "Rtg",
     aliases: [],
     explain: "Röntgen.",
+    translations: { ar: "الأشعة السينية.", es: "Radiografía." },
   },
   {
     term: "kotkropp",
@@ -615,6 +623,7 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "cytostatika",
     aliases: [],
     explain: "Cellgifter: läkemedel som hindrar celler från att dela sig. Används främst mot cancer.",
+    translations: { ar: "أدوية مضادة للسرطان: أدوية تمنع الخلايا من الانقسام. تُستخدم بشكل رئيسي ضد السرطان.", es: "Citostáticos: medicamentos que impiden que las células se dividan. Se utilizan principalmente contra el cáncer." },
   },
   {
     term: "dilatation",
@@ -902,6 +911,7 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "gastrointestinal",
     aliases: ["gastrointestinala"],
     explain: "Som gäller magen och tarmarna.",
+    translations: { ar: "المتعلق بالمعدة والأمعاء.", es: "Relativo al estómago y los intestinos." },
   },
   {
     term: "gastrointestinal blödning",
@@ -1457,6 +1467,7 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "inkontinens",
     aliases: [],
     explain: "Att man inte kan hålla tätt, så att urin eller avföring läcker.",
+    translations: { ar: "عدم القدرة على التحكم في التبول أو التبرز، مما يؤدي إلى تسرب البول أو البراز.", es: "No poder contener la orina o las heces, de modo que se escapan." },
   },
   {
     term: "ischemi",
@@ -1749,11 +1760,13 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "hyperparatyreoidism",
     aliases: [],
     explain: "Att bisköldkörtlarna bildar för mycket hormon. Hormonet styr halten av kalcium i blodet.",
+    translations: { ar: "أن الغدد جار الدرقية تنتج كمية كبيرة من الهرمون. يتحكم الهرمون في مستوى الكالسيوم في الدم.", es: "Que las glándulas paratiroides producen demasiada hormona. La hormona controla el nivel de calcio en la sangre." },
   },
   {
     term: "hyperpigmentering",
     aliases: [],
     explain: "Mörkare fläckar i huden där det har bildats mer färgämne.",
+    translations: { ar: "بقع داكنة في الجلد حيث تتشكل المزيد من الصبغة.", es: "Manchas más oscuras en la piel donde se ha formado más pigmento." },
   },
   {
     term: "hypofysadenom",
@@ -2331,6 +2344,7 @@ export const healthSvDrafts: readonly GlossaryDraft[] = [
     term: "ADHD",
     aliases: [],
     explain: "En neuropsykiatrisk funktionsnedsättning som påverkar uppmärksamhet, aktivitetsnivå och impulsivitet.",
+    translations: { ar: "اضطراب عصبي نفسي يؤثر على الانتباه ومستوى النشاط والاندفاعية.", es: "Un trastorno neuropsiquiátrico que afecta la atención, el nivel de actividad y la impulsividad." },
   },
   {
     term: "GCS",
