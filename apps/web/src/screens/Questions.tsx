@@ -1,4 +1,4 @@
-import { useId, useState, type ReactElement } from "react";
+import { useEffect, useId, useRef, useState, type ReactElement } from "react";
 import type { Question } from "@paraeus/core";
 import { formatDate } from "../copy";
 import { hrefFor, type Behind } from "../router";
@@ -28,6 +28,29 @@ export function Questions(): ReactElement {
   const chosen = mine.chosen.map((id) => bySentence.get(id)).filter((question): question is Question => question !== undefined);
   const suggestions = all.filter((question) => !mine.chosen.includes(question.sentenceId));
   const listed = chosen.length + mine.own.length;
+  const ownInput = useRef<HTMLInputElement>(null);
+  const removeButtons = useRef(new Map<string, HTMLButtonElement>());
+  const ownRemoveButtons = useRef<(HTMLButtonElement | null)[]>([]);
+  const suggestButtons = useRef(new Map<string, HTMLButtonElement>());
+  // Pressing a remove or add button takes that button out of the page with the
+  // row it stood in; without this the keyboard focus falls to the top of the
+  // page. Focus instead goes to the button that takes its place in the list,
+  // and to the own-question field when the list runs out.
+  const focusNext = useRef<{ list: "chosen" | "own" | "suggestions"; at: number } | null>(null);
+  useEffect(() => {
+    const wish = focusNext.current;
+    if (wish === null) return;
+    focusNext.current = null;
+    if (wish.list === "chosen") {
+      const target = chosen[Math.min(wish.at, chosen.length - 1)];
+      (target !== undefined ? removeButtons.current.get(target.sentenceId) : ownInput.current)?.focus();
+    } else if (wish.list === "own") {
+      (ownRemoveButtons.current[Math.min(wish.at, mine.own.length - 1)] ?? ownInput.current)?.focus();
+    } else {
+      const target = suggestions[Math.min(wish.at, suggestions.length - 1)];
+      (target !== undefined ? suggestButtons.current.get(target.sentenceId) : ownInput.current)?.focus();
+    }
+  }, [chosen, suggestions, mine.own]);
 
   // What the question is about, and the note it comes from, which opens over this page.
   const about = (question: Question): ReactElement | null => {
@@ -74,7 +97,7 @@ export function Questions(): ReactElement {
           <p className="my-empty">{q.empty}</p>
         ) : (
           <ul className="my-list">
-            {chosen.map((question) => (
+            {chosen.map((question, at) => (
               <li key={question.sentenceId} className="my-row">
                 <span className="my-ask">
                   <span className="ask-text" lang="sv">
@@ -82,7 +105,21 @@ export function Questions(): ReactElement {
                   </span>
                   {about(question)}
                 </span>
-                <button type="button" className="my-remove no-print" aria-label={`${q.remove}: ${question.ask}${question.phrase === null ? "" : ` (${q.about(question.phrase)})`}`} onClick={() => void toggleQuestion(question.sentenceId)}>
+                <button
+                  type="button"
+                  className="my-remove no-print"
+                  aria-label={`${q.remove}: ${question.ask}${question.phrase === null ? "" : ` (${q.about(question.phrase)})`}`}
+                  ref={(button) => {
+                    if (button === null) removeButtons.current.delete(question.sentenceId);
+                    else removeButtons.current.set(question.sentenceId, button);
+                  }}
+                  onClick={() => {
+                    focusNext.current = { list: "chosen", at };
+                    void toggleQuestion(question.sentenceId).then((saved) => {
+                      if (!saved) focusNext.current = null;
+                    });
+                  }}
+                >
                   ×
                 </button>
               </li>
@@ -92,7 +129,20 @@ export function Questions(): ReactElement {
                 <span className="my-ask">
                   <span className="ask-text">{text}</span>
                 </span>
-                <button type="button" className="my-remove no-print" aria-label={`${q.remove}: ${text}`} onClick={() => void removeOwnQuestion(at)}>
+                <button
+                  type="button"
+                  className="my-remove no-print"
+                  aria-label={`${q.remove}: ${text}`}
+                  ref={(button) => {
+                    ownRemoveButtons.current[at] = button;
+                  }}
+                  onClick={() => {
+                    focusNext.current = { list: "own", at };
+                    void removeOwnQuestion(at).then((saved) => {
+                      if (!saved) focusNext.current = null;
+                    });
+                  }}
+                >
                   ×
                 </button>
               </li>
@@ -108,7 +158,7 @@ export function Questions(): ReactElement {
           addDraft();
         }}
       >
-        <input type="text" aria-label={q.ownPlaceholder} placeholder={q.ownPlaceholder} value={draft} onChange={(event) => setDraft(event.target.value)} />
+        <input ref={ownInput} type="text" aria-label={q.ownPlaceholder} placeholder={q.ownPlaceholder} value={draft} onChange={(event) => setDraft(event.target.value)} />
         <button type="submit" className="btn btn-secondary" disabled={draft.trim() === ""}>
           {q.add}
         </button>
@@ -134,7 +184,21 @@ export function Questions(): ReactElement {
                   </span>
                   {about(question)}
                 </span>
-                <button type="button" className="ask-toggle" aria-describedby={`${suggestionsTitle}-${at}`} onClick={() => void toggleQuestion(question.sentenceId)}>
+                <button
+                  type="button"
+                  className="ask-toggle"
+                  aria-describedby={`${suggestionsTitle}-${at}`}
+                  ref={(button) => {
+                    if (button === null) suggestButtons.current.delete(question.sentenceId);
+                    else suggestButtons.current.set(question.sentenceId, button);
+                  }}
+                  onClick={() => {
+                    focusNext.current = { list: "suggestions", at };
+                    void toggleQuestion(question.sentenceId).then((saved) => {
+                      if (!saved) focusNext.current = null;
+                    });
+                  }}
+                >
                   {q.addSuggestion}
                 </button>
               </li>

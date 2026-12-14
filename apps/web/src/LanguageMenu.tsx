@@ -83,14 +83,17 @@ export function LanguageMenu(): ReactElement {
           </button>
         ))}
         <p className="label">{copy.nav.soon}</p>
+        {/* Text, not buttons: a coming language does nothing when pressed, so it
+            must not be a tab stop a keyboard or screen reader user lands on and
+            cannot use. It is still read in order, under "Kommer snart". */}
         {UPCOMING.map((upcoming) => (
-          <button key={upcoming.code} type="button" className="language-soon" aria-disabled="true">
+          <span key={upcoming.code} className="language-soon">
             <LockIcon size={14} />
             <span lang={upcoming.code} dir={upcoming.dir}>
               {upcoming.native}
             </span>
             <span className="language-name">{upcoming[language]}</span>
-          </button>
+          </span>
         ))}
       </div>
     </span>

@@ -35,6 +35,7 @@ export function Intake(): ReactElement {
   const i = copy.intake;
   const fieldId = useId();
   const picker = useRef<HTMLInputElement>(null);
+  const field = useRef<HTMLTextAreaElement>(null);
   const readers = useRef(new Set<PhotoReader>());
   const [text, setText] = useState("");
   const [chips, setChips] = useState<Chip[]>([]);
@@ -208,6 +209,7 @@ export function Intake(): ReactElement {
           {i.label}
         </label>
         <textarea
+          ref={field}
           id={fieldId}
           className="intake-text"
           rows={3}
@@ -233,6 +235,9 @@ export function Intake(): ReactElement {
                     onClick={() => {
                       drop(chip.id);
                       setError(null);
+                      // This button leaves the page with its chip; the text
+                      // field is where the person was headed anyway.
+                      field.current?.focus();
                     }}
                   >
                     <svg viewBox="0 0 12 12" width={12} height={12} aria-hidden="true">
