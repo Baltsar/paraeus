@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "term": "PEG",
+    "status": "ai_draft",
+    "sources": [
+      {
+        "kind": "termbank",
+        "id": "15517138814583",
+        "title": "Socialstyrelsens termbank: perkutan endoskopisk gastrostomi",
+        "version": "4.3.6",
+        "url": "https://www.socialstyrelsen.se/statistik-och-data/oppna-data/termbanken/",
+        "checkedAt": null
+      }
+    ],
+    "checkedBy": null
+  }
+]
