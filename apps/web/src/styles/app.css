@@ -301,31 +301,19 @@ main { padding-block: var(--s-8) var(--s-12); }
   .entry-cast { transform: translateY(-4.5%); }
 }
 
-/* Under the first screen, the three steps from a note on 1177 to the questions,
-   each with a small picture of the screen it happens on. */
-.entry-steps { display: grid; gap: var(--s-6); margin-top: var(--s-12); padding-top: var(--s-10); border-top: 1px solid var(--plaster-300); }
-.entry-steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-6); }
-/* After the rule above, or it would win: one column of steps on a phone. */
-@media (width < 1120px) { .entry-steps ol { gap: var(--s-4); } }
-@media (width < 600px) { .entry-steps ol { grid-template-columns: minmax(0, 1fr); gap: var(--s-8); } }
-.entry-step { display: grid; align-content: start; gap: var(--s-2); }
-.entry-step > p:last-child { color: var(--ink-700); line-height: 1.5; text-wrap: pretty; }
-.entry-step-art { position: relative; display: grid; place-items: center; height: 184px; margin-bottom: var(--s-2); padding: var(--s-4); border-radius: var(--r-lg); background: var(--plaster-100); box-shadow: var(--line); overflow: hidden; }
-/* The note as it is pasted: the record's type in the paste box, the caret after it. */
-.entry-step-paste { width: 100%; padding: var(--s-3); border: 1.5px solid var(--ink-500); border-radius: var(--r-md); background: var(--plaster-50); font-family: var(--font-record); font-size: 0.95rem; line-height: 1.5; }
-.entry-step-paste p { display: inline; }
-.entry-step-caret { display: inline-block; width: 1.5px; height: 1.1em; margin-left: 2px; vertical-align: text-bottom; background: var(--ink-900); }
-/* The niche, small, from the head to the waist, with the mark on the lower back. */
-.entry-step-art[data-step="2"] { place-items: end center; padding-bottom: 0; }
-.entry-step-niche { position: relative; width: 112px; height: 152px; overflow: hidden; border-radius: 56px 56px 0 0; background: #cfd0c3; }
-.entry-step-niche img { display: block; width: 100%; height: auto; }
-.entry-step-spot { position: absolute; left: 50%; top: calc(224px * 0.37); width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; border: 1.5px solid var(--verdigris-600); background: rgba(63, 111, 95, 0.15); }
-/* Two questions as the questions screen lists them, the first one chosen. */
-.entry-step-checks { display: grid; gap: var(--s-2); width: 100%; margin: 0; padding: 0; list-style: none; }
-.entry-step-checks li { position: relative; display: grid; grid-template-columns: 16px minmax(0, 1fr); gap: var(--s-2); align-items: start; padding: var(--s-2) var(--s-3); border-radius: var(--r-md); background: var(--plaster-50); box-shadow: var(--line); font-size: 0.88rem; line-height: 1.35; }
-.entry-step-checks li::before { content: ""; width: 16px; height: 16px; margin-top: 1px; border-radius: 4px; border: 1.5px solid var(--ink-500); box-sizing: border-box; }
-.entry-step-checks li[data-chosen="true"]::before { border-color: var(--verdigris-700); background: var(--verdigris-700); }
-.entry-step-checks li[data-chosen="true"]::after { content: ""; position: absolute; left: calc(var(--s-3) + 5px); top: calc(var(--s-2) + 3px); width: 4px; height: 8px; border: solid var(--plaster-50); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+/* Under the first screen, the way from a note on 1177 to the questions in one
+   line: three steps with an arrow between them, not three cards. On a phone
+   they stand under each other, numbered. */
+.entry-steps { display: grid; gap: var(--s-5); margin-top: var(--s-10); padding-top: var(--s-8); border-top: 1px solid var(--plaster-300); }
+.entry-steps ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s-4) 0; }
+.entry-step { position: relative; display: grid; align-content: end; gap: var(--s-1); }
+.entry-step + .entry-step { padding-left: calc(var(--s-6) * 2 + 1.3rem); }
+.entry-step + .entry-step::before { content: "→" / ""; position: absolute; left: var(--s-6); bottom: 0; font-size: var(--t-h3); line-height: 1.15; color: var(--verdigris-600); }
+@media (width < 600px) {
+  .entry-steps ol { flex-direction: column; gap: var(--s-4); }
+  .entry-step + .entry-step { padding-left: 0; }
+  .entry-step + .entry-step::before { content: none; }
+}
 
 /* A promise about where the text is read, said plainly before the text goes in. */
 .trust { color: var(--ink-700); max-width: 60ch; }

@@ -58,9 +58,9 @@ const sv = {
     steps: {
       title: "Så går det till",
       items: [
-        { label: "Steg 1", title: "Klistra in från 1177", text: "Kopiera en anteckning på 1177.se och klistra in den här, eller lägg till ett foto eller en PDF av den. Det tar 1–2 minuter." },
-        { label: "Steg 2", title: "Se den på kroppen", text: "Varje anteckning hamnar där på kroppen den handlar om. Svåra ord förklaras där de står." },
-        { label: "Steg 3", title: "Ta med frågor", text: "Paraeus föreslår frågor till nästa besök. Välj de du vill ställa och skriv ut dem." },
+        { label: "Steg 1", title: "Klistra in från 1177" },
+        { label: "Steg 2", title: "Se den på kroppen" },
+        { label: "Steg 3", title: "Ta med frågor" },
       ],
     },
     demo: "Prova med en påhittad journal",
@@ -530,9 +530,9 @@ const en: Copy = {
     steps: {
       title: "How it works",
       items: [
-        { label: "Step 1", title: "Paste from 1177", text: "Copy a note on 1177.se and paste it here, or add a photo or a PDF of it. It takes 1–2 minutes." },
-        { label: "Step 2", title: "See it on the body", text: "Each note lands where on the body it is about. Hard words are explained where they stand." },
-        { label: "Step 3", title: "Bring questions", text: "Paraeus suggests questions for your next visit. Choose the ones you want to ask and print them." },
+        { label: "Step 1", title: "Paste from 1177" },
+        { label: "Step 2", title: "See it on the body" },
+        { label: "Step 3", title: "Bring questions" },
       ],
     },
     demo: "Try a made-up journal",

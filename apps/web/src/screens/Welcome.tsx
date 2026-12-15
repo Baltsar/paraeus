@@ -1,23 +1,19 @@
 import type { ReactElement } from "react";
 import { formatDate } from "../copy";
 import { HERO_CASE } from "../entry/heroCase";
-import { BACK_STILL, TurningFigure, useTurn } from "../entry/TurningFigure";
+import { TurningFigure, useTurn } from "../entry/TurningFigure";
 import { Intake } from "../intake/Intake";
 import { hrefFor, goToTop } from "../router";
 import { useApp } from "../state/app";
 import { CarefulIcon, QuestionIcon, useCopy } from "../ui";
-
-// The second question the made-up record gets about the lower back. It only
-// fills the small picture of the questions step, beside the one the hero shows.
-const OTHER_QUESTION = "Behöver det följas upp igen, och i så fall när?";
 
 // The first screen says in three sentences what people have today, what is
 // missing and what Paraeus does, and shows it as the product shows it: one line
 // of a made-up record, its hard word explained and the question to bring. The way
 // in is one slip: the box that takes whatever the person has, with where it is
 // read and that nothing is sent without a yes, and under it the made-up record
-// and the way to the whole one. Under it all, the three steps from a note to the
-// questions. Nothing here is sent anywhere.
+// and the way to the whole one. Under it all, the way from a note to the
+// questions in one line of three steps. Nothing here is sent anywhere.
 export function Welcome(): ReactElement {
   const { copy } = useCopy();
   const { actions } = useApp();
@@ -104,35 +100,10 @@ export function Welcome(): ReactElement {
       <section className="entry-steps" aria-labelledby="steps-title">
         <h2 id="steps-title">{w.steps.title}</h2>
         <ol>
-          {w.steps.items.map((step, at) => (
+          {w.steps.items.map((step) => (
             <li key={step.label} className="entry-step">
-              <div className="entry-step-art" data-step={at + 1} aria-hidden="true">
-                {at === 0 && (
-                  <div className="entry-step-paste">
-                    <p lang="sv">{hero.parts.map((part) => part.text).join("")}</p>
-                    <span className="entry-step-caret" />
-                  </div>
-                )}
-                {at === 1 && (
-                  <div className="entry-step-niche">
-                    <img src={BACK_STILL} alt="" width="900" height="1800" loading="lazy" decoding="async" draggable="false" />
-                    <span className="entry-step-spot" />
-                  </div>
-                )}
-                {at === 2 && (
-                  <ul className="entry-step-checks">
-                    <li data-chosen="true" lang="sv">
-                      {hero.question}
-                    </li>
-                    <li data-chosen="false" lang="sv">
-                      {OTHER_QUESTION}
-                    </li>
-                  </ul>
-                )}
-              </div>
               <p className="label">{step.label}</p>
               <h3>{step.title}</h3>
-              <p>{step.text}</p>
             </li>
           ))}
         </ol>
