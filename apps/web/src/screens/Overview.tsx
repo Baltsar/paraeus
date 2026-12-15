@@ -14,9 +14,10 @@ import { NextStep } from "./NextStep";
 const OVERVIEW: Behind = { name: "overview" };
 
 // The character sheet: the latest note first (the carrot), then the next
-// questions on one sheet, with the body beside them; under them the whole
-// timeline, the words still unexplained and the next step. So the first view
-// holds three things: the note, the questions and the body.
+// questions on one sheet, with the body beside them; under them one sheet with
+// the whole timeline, the words still unexplained and the next step. So the
+// page holds four things, and the first view three: the note, the questions and
+// the body.
 // Online, once a reading has finished in this tab, the closing card comes first.
 export function Overview(): ReactElement {
   const { copy } = useCopy();
@@ -92,9 +93,12 @@ export function Overview(): ReactElement {
         </section>
 
         <section aria-labelledby="questions-title" className="stack">
+          {/* One way on to Mina frågor, beside the heading, whatever the count. */}
           <div className="section-title">
             <h2 id="questions-title">{o.questions}</h2>
-            {index.questions.length > 3 && <a href={hrefFor.questions}>{o.allQuestions(index.questions.length)}</a>}
+            {index.questions.length > 0 && (
+              <a href={hrefFor.questions}>{index.questions.length > 3 ? o.allQuestions(index.questions.length) : copy.questions.title}</a>
+            )}
           </div>
           {index.questions.length === 0 ? (
             <p className="empty">
@@ -102,90 +106,88 @@ export function Overview(): ReactElement {
               <span>{o.noQuestions}</span>
             </p>
           ) : (
-            <div className="stack">
-              <div className="questions-sheet">
-                {index.questions.slice(0, 3).map((question) => {
-                  const document = index.byId.get(question.documentId);
-                  return (
-                    <div key={question.sentenceId} className="question">
-                      <p lang="sv">{question.text}</p>
-                      {document !== undefined && (
-                        <a href={hrefFor.noteOn(OVERVIEW, document.id)}>
-                          {document.title ?? "Anteckning"}, {formatDate(document.date, copy, copy.note.noDate)}
-                        </a>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-              <a className="btn btn-secondary" href={hrefFor.questions} style={{ justifySelf: "start" }}>
-                {copy.questions.title}
-              </a>
+            <div className="questions-sheet">
+              {index.questions.slice(0, 3).map((question) => {
+                const document = index.byId.get(question.documentId);
+                return (
+                  <div key={question.sentenceId} className="question">
+                    <p lang="sv">{question.text}</p>
+                    {document !== undefined && (
+                      <a href={hrefFor.noteOn(OVERVIEW, document.id)}>
+                        {document.title ?? "Anteckning"}, {formatDate(document.date, copy, copy.note.noDate)}
+                      </a>
+                    )}
+                  </div>
+                );
+              })}
             </div>
           )}
         </section>
 
-        <section aria-labelledby="timeline-title" className="stack">
-          <div className="section-title">
-            <h2 id="timeline-title">{o.timeline}</h2>
-            <span className="muted">{index.documents.length}</span>
-          </div>
-          <ol className="timeline">
-            {index.documents.map((document) => (
-              <li key={document.id}>
-                <a href={hrefFor.noteOn(OVERVIEW, document.id)}>
-                  <span className="date">{formatDate(document.date, copy, copy.note.noDate)}</span>
-                  <span>
-                    <span style={{ fontWeight: 650 }} lang="sv">
-                      {document.title ?? "Anteckning"}
+        {/* The whole record and what comes after it, on one sheet. */}
+        <div className="sheet overview-record">
+          <section aria-labelledby="timeline-title" className="stack">
+            <div className="section-title">
+              <h2 id="timeline-title">{o.timeline}</h2>
+              <span className="muted">{index.documents.length}</span>
+            </div>
+            <ol className="timeline">
+              {index.documents.map((document) => (
+                <li key={document.id}>
+                  <a href={hrefFor.noteOn(OVERVIEW, document.id)}>
+                    <span className="date">{formatDate(document.date, copy, copy.note.noDate)}</span>
+                    <span>
+                      <span style={{ fontWeight: 650 }} lang="sv">
+                        {document.title ?? "Anteckning"}
+                      </span>
+                      {document.issuer !== null && <span className="issuer"> · {document.issuer}</span>}
                     </span>
-                    {document.issuer !== null && <span className="issuer"> · {document.issuer}</span>}
-                  </span>
-                  <span className="row" style={{ gap: 6 }}>
-                    {hasHedge(document) && (
-                      <span className="pill" data-kind="careful">
-                        <CarefulIcon size={12} /> {copy.note.careful}
-                      </span>
-                    )}
-                    {questionsFor(document) > 0 && (
-                      <span className="pill" data-kind="question">
-                        <QuestionIcon size={12} /> {o.questionCount(questionsFor(document))}
-                      </span>
-                    )}
-                  </span>
-                </a>
-              </li>
-            ))}
-          </ol>
-          <div className="row">
-            <a className="btn btn-small btn-secondary" href={hrefFor.import}>
-              {o.addMore}
-            </a>
-            <a className="btn btn-small btn-secondary" href={hrefFor.paste}>
-              {o.pasteMore}
-            </a>
-          </div>
-        </section>
-        <section aria-labelledby="unknown-title" className="stack">
-          <h2 id="unknown-title" style={{ fontSize: "var(--t-h3)" }}>
-            {o.unknown}
-          </h2>
-          {index.unknown.length === 0 ? (
-            <p className="muted">{o.noUnknown}</p>
-          ) : (
-            <>
-              <p className="muted">{o.unknownHint}</p>
-              <p className="row" style={{ gap: 6 }}>
-                {index.unknown.map((word) => (
-                  <span key={word} className="pill" lang="sv">
-                    {word}
-                  </span>
-                ))}
-              </p>
-            </>
-          )}
-        </section>
-        <NextStep />
+                    <span className="row" style={{ gap: 6 }}>
+                      {hasHedge(document) && (
+                        <span className="pill" data-kind="careful">
+                          <CarefulIcon size={12} /> {copy.note.careful}
+                        </span>
+                      )}
+                      {questionsFor(document) > 0 && (
+                        <span className="pill" data-kind="question">
+                          <QuestionIcon size={12} /> {o.questionCount(questionsFor(document))}
+                        </span>
+                      )}
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ol>
+            <div className="row">
+              <a className="btn btn-small btn-secondary" href={hrefFor.import}>
+                {o.addMore}
+              </a>
+              <a className="btn btn-small btn-secondary" href={hrefFor.paste}>
+                {o.pasteMore}
+              </a>
+            </div>
+          </section>
+          <section aria-labelledby="unknown-title" className="stack">
+            <h2 id="unknown-title" style={{ fontSize: "var(--t-h3)" }}>
+              {o.unknown}
+            </h2>
+            {index.unknown.length === 0 ? (
+              <p className="muted">{o.noUnknown}</p>
+            ) : (
+              <>
+                <p className="muted">{o.unknownHint}</p>
+                <p className="row" style={{ gap: 6 }}>
+                  {index.unknown.map((word) => (
+                    <span key={word} className="pill" lang="sv">
+                      {word}
+                    </span>
+                  ))}
+                </p>
+              </>
+            )}
+          </section>
+          <NextStep />
+        </div>
       </div>
 
       <aside className="overview-side">

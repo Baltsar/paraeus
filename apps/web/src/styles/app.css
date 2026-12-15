@@ -322,9 +322,14 @@ main { padding-block: var(--s-8) var(--s-12); }
 .overview { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--s-6); align-items: start; }
 .overview-side { display: grid; gap: var(--s-6); }
 .section-title { display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-3); margin-bottom: var(--s-3); }
+/* Översikt's last block: the timeline, the words still unexplained and the next
+   step on one sheet, parted by rules, each under a heading of the same size. */
+.overview-record { display: grid; gap: var(--s-6); }
+.overview-record h2 { font-size: var(--t-h3); line-height: 1.25; }
+.overview-record > section + section { border-top: 1px solid var(--plaster-300); padding-top: var(--s-5); }
 .timeline { list-style: none; margin: 0; padding: 0; display: grid; }
 .timeline li { border-top: 1px solid var(--plaster-300); }
-.timeline a { display: grid; grid-template-columns: 7.5rem minmax(0, 1fr) auto; gap: var(--s-3); align-items: baseline; padding: var(--s-3) var(--s-1); color: inherit; text-decoration: none; }
+.timeline a { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr) auto; gap: var(--s-3); align-items: baseline; padding: var(--s-3) var(--s-1); color: inherit; text-decoration: none; }
 .timeline a:hover { background: var(--plaster-200); }
 .timeline .date { font-family: var(--font-label); font-size: var(--t-small); color: var(--ink-500); font-variant-numeric: tabular-nums; }
 .timeline .issuer { color: var(--ink-500); font-size: var(--t-small); }
