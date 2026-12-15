@@ -709,6 +709,9 @@ pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; fo
   .skip { display: inline-flex; align-items: center; }
   .skip, .wordmark, .topbar nav a, .language-button, .btn-small, .btn-quiet, .demo-band .btn, .segmented button { min-height: 44px; }
   .segmented { gap: var(--s-1); }
+  /* The row under the figure is as tall as the switch in either view, so the list
+     below never moves when the figure changes. */
+  .atlas-controls { grid-template-rows: minmax(calc(44px + 6px), auto); }
   .footer .wrap a, .section-title > a, .question a, .atlas-note > a { padding-block: calc((44px - 1lh) / 2); margin-block: calc((1lh - 44px) / 2); }
   .footer .wrap a { padding-inline: var(--s-3); margin-inline: calc(-1 * var(--s-3)); }
 }
