@@ -127,9 +127,12 @@ export function AiBox({
   onChoose: () => void;
   onKeyAgain: () => void;
   onLocalStart: () => void;
-}): ReactElement {
+}): ReactElement | null {
   const b = useCopy().copy.note.box;
   const first = aiBoxLine(known, missing);
+  // A build with no way to AI shows the line alone. For one word it says nothing
+  // the hint above does not: that word is the one to press.
+  if (!localModelBuilt && !cloudBuild && first === "all-known" && known === 1) return null;
   return (
     <section className="ai-box">
       <p className="ai-box-line">{first === "missing" ? b.missing(missing) : first === "all-known" ? b.allKnown(known) : b.noWords}</p>

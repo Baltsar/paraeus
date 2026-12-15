@@ -622,6 +622,10 @@ html:has(dialog.note-sheet[open]) { overflow: hidden; scrollbar-gutter: stable; 
 .note-sheet .ai-mark { font-size: var(--t-small); }
 .ai-box { display: grid; gap: var(--s-3); justify-items: start; padding: var(--s-4); border-radius: var(--r-md); background: var(--plaster-100); box-shadow: var(--line); }
 .ai-box-line { font-weight: 600; }
+/* With nothing to choose the box is only its line: one quiet line under the
+   record's hint, not a card of its own. */
+.ai-box:not(:has(> :nth-child(2))) { margin-top: calc(var(--s-3) - var(--s-6)); padding: 0; border-radius: 0; background: none; box-shadow: none; }
+.ai-box:not(:has(> :nth-child(2))) .ai-box-line { font-size: var(--t-small); font-weight: 400; color: var(--ink-500); }
 .ai-box .ai-read { margin-top: 0; }
 .ai-box .ai-read:empty { display: none; }
 .ai-route { font-size: var(--t-small); color: var(--ink-700); }
