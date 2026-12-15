@@ -702,6 +702,19 @@ pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; fo
 .footer { border-top: 1px solid var(--plaster-300); }
 .footer .wrap { padding-block: var(--s-6); display: flex; flex-wrap: wrap; gap: var(--s-4); justify-content: space-between; font-size: var(--t-small); color: var(--ink-500); }
 
+/* On a touch screen every control is at least 44 px tall, so a thumb hits the one
+   it means. A link that stands among lines of text gets the height as padding
+   around its line and gives the room back as margin, so nothing around it moves. */
+@media (width <= 600px), (pointer: coarse) {
+  .skip { display: inline-flex; align-items: center; }
+  .skip, .wordmark, .topbar nav a, .language-button, .btn-small, .btn-quiet, .demo-band .btn, .segmented button { min-height: 44px; }
+  .segmented { gap: var(--s-1); }
+  .footer .wrap a, .section-title > a, .question a, .atlas-note > a { padding-block: calc((44px - 1lh) / 2); margin-block: calc((1lh - 44px) / 2); }
+  .footer .wrap a { padding-inline: var(--s-3); margin-inline: calc(-1 * var(--s-3)); }
+}
+/* The box's file picker is opened by its button and is never pressed itself. */
+.intake input[type="file"] { pointer-events: none; }
+
 @media (max-width: 820px) {
   .overview { grid-template-columns: minmax(0, 1fr); }
   .timeline a { grid-template-columns: minmax(0, 1fr) auto; }
