@@ -89,85 +89,88 @@ export function Questions(): ReactElement {
         {q.printHeading} · {formatDate(new Date().toISOString().slice(0, 10), copy, "")}
       </h1>
 
-      <section className="my-questions" aria-labelledby={listTitle}>
-        <h2 id={listTitle} className="visually-hidden">
-          {q.title}
-        </h2>
-        {listed === 0 ? (
-          <p className="my-empty">{q.empty}</p>
-        ) : (
-          <ul className="my-list">
-            {chosen.map((question, at) => (
-              <li key={question.sentenceId} className="my-row">
-                <span className="my-ask">
-                  <span className="ask-text" lang="sv">
-                    {question.ask}
+      {/* Your list, your own question and print, on one sheet. */}
+      <div className="sheet my-panel">
+        <section className="my-questions" aria-labelledby={listTitle}>
+          <h2 id={listTitle} className="visually-hidden">
+            {q.title}
+          </h2>
+          {listed === 0 ? (
+            <p className="my-empty">{q.empty}</p>
+          ) : (
+            <ul className="my-list">
+              {chosen.map((question, at) => (
+                <li key={question.sentenceId} className="my-row">
+                  <span className="my-ask">
+                    <span className="ask-text" lang="sv">
+                      {question.ask}
+                    </span>
+                    {about(question)}
                   </span>
-                  {about(question)}
-                </span>
-                <button
-                  type="button"
-                  className="my-remove no-print"
-                  aria-label={`${q.remove}: ${question.ask}${question.phrase === null ? "" : ` (${q.about(question.phrase)})`}`}
-                  ref={(button) => {
-                    if (button === null) removeButtons.current.delete(question.sentenceId);
-                    else removeButtons.current.set(question.sentenceId, button);
-                  }}
-                  onClick={() => {
-                    focusNext.current = { list: "chosen", at };
-                    void toggleQuestion(question.sentenceId).then((saved) => {
-                      if (!saved) focusNext.current = null;
-                    });
-                  }}
-                >
-                  ×
-                </button>
-              </li>
-            ))}
-            {mine.own.map((text, at) => (
-              <li key={`own-${at}-${text}`} className="my-row">
-                <span className="my-ask">
-                  <span className="ask-text">{text}</span>
-                </span>
-                <button
-                  type="button"
-                  className="my-remove no-print"
-                  aria-label={`${q.remove}: ${text}`}
-                  ref={(button) => {
-                    ownRemoveButtons.current[at] = button;
-                  }}
-                  onClick={() => {
-                    focusNext.current = { list: "own", at };
-                    void removeOwnQuestion(at).then((saved) => {
-                      if (!saved) focusNext.current = null;
-                    });
-                  }}
-                >
-                  ×
-                </button>
-              </li>
-            ))}
-          </ul>
-        )}
-      </section>
+                  <button
+                    type="button"
+                    className="my-remove no-print"
+                    aria-label={`${q.remove}: ${question.ask}${question.phrase === null ? "" : ` (${q.about(question.phrase)})`}`}
+                    ref={(button) => {
+                      if (button === null) removeButtons.current.delete(question.sentenceId);
+                      else removeButtons.current.set(question.sentenceId, button);
+                    }}
+                    onClick={() => {
+                      focusNext.current = { list: "chosen", at };
+                      void toggleQuestion(question.sentenceId).then((saved) => {
+                        if (!saved) focusNext.current = null;
+                      });
+                    }}
+                  >
+                    ×
+                  </button>
+                </li>
+              ))}
+              {mine.own.map((text, at) => (
+                <li key={`own-${at}-${text}`} className="my-row">
+                  <span className="my-ask">
+                    <span className="ask-text">{text}</span>
+                  </span>
+                  <button
+                    type="button"
+                    className="my-remove no-print"
+                    aria-label={`${q.remove}: ${text}`}
+                    ref={(button) => {
+                      ownRemoveButtons.current[at] = button;
+                    }}
+                    onClick={() => {
+                      focusNext.current = { list: "own", at };
+                      void removeOwnQuestion(at).then((saved) => {
+                        if (!saved) focusNext.current = null;
+                      });
+                    }}
+                  >
+                    ×
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </section>
 
-      <form
-        className="my-own no-print"
-        onSubmit={(event) => {
-          event.preventDefault();
-          addDraft();
-        }}
-      >
-        <input ref={ownInput} type="text" aria-label={q.ownPlaceholder} placeholder={q.ownPlaceholder} value={draft} onChange={(event) => setDraft(event.target.value)} />
-        <button type="submit" className="btn btn-secondary" disabled={draft.trim() === ""}>
-          {q.add}
-        </button>
-      </form>
+        <form
+          className="my-own no-print"
+          onSubmit={(event) => {
+            event.preventDefault();
+            addDraft();
+          }}
+        >
+          <input ref={ownInput} type="text" aria-label={q.ownPlaceholder} placeholder={q.ownPlaceholder} value={draft} onChange={(event) => setDraft(event.target.value)} />
+          <button type="submit" className="btn btn-secondary" disabled={draft.trim() === ""}>
+            {q.add}
+          </button>
+        </form>
 
-      <div className="row no-print">
-        <button type="button" className="btn btn-primary" onClick={() => window.print()} disabled={listed === 0}>
-          {q.print}
-        </button>
+        <div className="row no-print">
+          <button type="button" className="btn btn-primary" onClick={() => window.print()} disabled={listed === 0}>
+            {q.print}
+          </button>
+        </div>
       </div>
 
       {suggestions.length > 0 && (

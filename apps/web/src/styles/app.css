@@ -348,6 +348,10 @@ main { padding-block: var(--s-8) var(--s-12); }
 .question a { font-size: var(--t-small); }
 /* Mina frågor: the list you build, your own question, and the record's suggestions. */
 .my-page { max-width: 820px; }
+/* The list, the own question and print are one sheet; the suggestions wait below it. */
+.my-panel { display: grid; gap: var(--s-4); }
+.my-panel .my-empty { border: 0; padding: 0; }
+.my-panel .my-row:first-child { border-top: 0; padding-top: 0; }
 .my-list { list-style: none; margin: 0; padding: 0; display: grid; }
 .my-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s-3); align-items: start; padding: var(--s-3) 0; border-top: 1px solid var(--plaster-300); }
 .my-row:last-child { border-bottom: 1px solid var(--plaster-300); }
@@ -746,6 +750,7 @@ pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; fo
   .overview { grid-template-columns: minmax(0, 1fr); }
   .timeline a { grid-template-columns: minmax(0, 1fr) auto; }
   .timeline .date { grid-column: 1 / -1; }
+  .overview-record, .my-panel { padding: var(--s-4); }
   .record { font-size: 1.12rem; }
   main { padding-block: var(--s-6) var(--s-10); }
   /* The bar says where a person's own record is. The made-up one is nowhere, so on
@@ -848,7 +853,8 @@ pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; fo
   /* Paper from the test build says so too; a sheet prints no background. */
   .test-band { background: none; color: #000; border-bottom: 1px solid #999; }
   main { padding: 0; }
-  .my-row { border-top: 1px solid #999; break-inside: avoid; }
+  .my-panel { background: none; box-shadow: none; padding: 0; }
+  .my-row, .my-panel .my-row:first-child { border-top: 1px solid #999; padding-top: var(--s-3); break-inside: avoid; }
   .my-empty { display: none; }
   .print-only { display: block !important; }
   /* The note's date after its title, on the same line. */
