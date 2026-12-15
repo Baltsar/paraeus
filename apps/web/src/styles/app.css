@@ -190,8 +190,6 @@ main { padding-block: var(--s-8) var(--s-12); }
 .entry-intro h1 { font-size: clamp(2.2rem, 3.6vw, 2.75rem); line-height: 1.1; }
 .entry-intro h1 { max-width: 16ch; text-wrap: balance; }
 .entry-lead { font-size: var(--t-lead); line-height: 1.45; color: var(--ink-700); max-width: 32rem; text-wrap: pretty; }
-.entry-trust { display: inline-flex; align-items: center; gap: var(--s-2); color: var(--ink-700); }
-.entry-trust svg { flex: none; color: var(--verdigris-700); }
 .entry-body { grid-area: body; }
 /* The line stands beside the body with its first row at the height of the mark,
    so the thread is straight. Under it, in the same slip, what it means and then
@@ -210,8 +208,7 @@ main { padding-block: var(--s-8) var(--s-12); }
 .entry-ask { gap: var(--s-1); }
 .entry-ask .label { display: inline-flex; align-items: center; gap: var(--s-2); }
 .entry-question { font-weight: 600; line-height: 1.4; text-wrap: pretty; }
-.entry-actions { grid-area: actions; margin-top: var(--s-8); display: grid; justify-items: start; gap: var(--s-3); }
-.entry-actions .btn-primary { margin-top: var(--s-2); white-space: nowrap; }
+.entry-actions { grid-area: actions; margin-top: var(--s-6); width: 100%; max-width: 30rem; }
 .entry-way { display: inline-flex; align-items: center; min-height: 44px; color: var(--verdigris-700); font-weight: 500; text-decoration: underline; text-underline-offset: 4px; }
 /* One box for whatever a person has, like a message box: it lies on the page as
    the cards beside the body do. Text goes in it, a file goes on it, and a file
@@ -246,6 +243,22 @@ main { padding-block: var(--s-8) var(--s-12); }
 .intake-read { min-height: 44px; }
 .intake-local { display: inline-flex; align-items: center; gap: var(--s-2); padding-left: var(--s-4); color: var(--ink-500); font-size: var(--t-small); }
 .intake-local svg { flex: none; color: var(--verdigris-700); }
+/* On the first screen the way in is one slip, like the one beside the body: the
+   box lies flat in it, the line under the box says where the text is read and
+   that nothing is sent without a yes, and under a hairline come the made-up
+   record and the way to the whole one. The box rings on the inside, since the
+   slip clips what lies outside it. */
+.entry-actions { display: grid; background: var(--plaster-50); border-radius: var(--r-lg); box-shadow: var(--line), var(--lift); overflow: hidden; }
+.entry-actions .intake { max-width: none; gap: 0; }
+.entry-actions .intake-box { border-radius: var(--r-lg) var(--r-lg) 0 0; box-shadow: none; padding: var(--s-4) var(--s-4) var(--s-2) var(--s-5); }
+.entry-actions .intake-box:focus-within { box-shadow: inset 0 0 0 2px var(--verdigris-600); }
+.entry-actions .intake-box[data-over="true"] { box-shadow: inset 0 0 0 2px var(--verdigris-600); }
+.entry-actions .intake-local { display: flex; align-items: baseline; padding: var(--s-1) var(--s-5) var(--s-4); color: var(--ink-700); font-size: var(--t-body); line-height: 1.45; }
+/* Each sentence breaks as a whole, so a line never ends on half a promise. */
+.entry-actions .intake-local span span { display: inline-block; }
+.entry-actions .intake-status:not(:empty), .entry-actions .error { margin: 0 var(--s-5) var(--s-4); }
+.entry-try { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-2) var(--s-5); padding: var(--s-4) var(--s-5); border-top: 1px solid var(--plaster-300); }
+.entry-try .btn-primary { white-space: nowrap; }
 .entry-figure { position: relative; width: 100%; height: var(--entry-height); }
 /* The colour of the niche's wall, so nothing flashes before its still is there. */
 /* A true half circle on top, whatever the size: half the width both ways. */

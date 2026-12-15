@@ -5,7 +5,7 @@ import { BACK_STILL, TurningFigure, useTurn } from "../entry/TurningFigure";
 import { Intake } from "../intake/Intake";
 import { hrefFor, goToTop } from "../router";
 import { useApp } from "../state/app";
-import { CarefulIcon, LockIcon, QuestionIcon, useCopy } from "../ui";
+import { CarefulIcon, QuestionIcon, useCopy } from "../ui";
 
 // The second question the made-up record gets about the lower back. It only
 // fills the small picture of the questions step, beside the one the hero shows.
@@ -14,8 +14,10 @@ const OTHER_QUESTION = "Behöver det följas upp igen, och i så fall när?";
 // The first screen says in three sentences what people have today, what is
 // missing and what Paraeus does, and shows it as the product shows it: one line
 // of a made-up record, its hard word explained and the question to bring. The way
-// in is one box that takes whatever the person has. Under it all, the three steps
-// from a note to the questions. Nothing here is sent anywhere.
+// in is one slip: the box that takes whatever the person has, with where it is
+// read and that nothing is sent without a yes, and under it the made-up record
+// and the way to the whole one. Under it all, the three steps from a note to the
+// questions. Nothing here is sent anywhere.
 export function Welcome(): ReactElement {
   const { copy } = useCopy();
   const { actions } = useApp();
@@ -35,10 +37,6 @@ export function Welcome(): ReactElement {
         <div className="entry-intro">
           <h1 id="welcome-title">{w.title}</h1>
           <p className="entry-lead">{w.lead}</p>
-          <p className="entry-trust">
-            <LockIcon size={15} />
-            <span>{w.trust}</span>
-          </p>
         </div>
         <div className="entry-body">
           <TurningFigure turn={turn} />
@@ -92,13 +90,15 @@ export function Welcome(): ReactElement {
           </div>
         </div>
         <div className="entry-actions">
-          <Intake />
-          <button type="button" className="btn btn-primary btn-large" onClick={startDemo}>
-            {w.demo}
-          </button>
-          <a className="entry-way" href={hrefFor.import}>
-            {copy.intake.howTo}
-          </a>
+          <Intake promise={w.trust} />
+          <div className="entry-try">
+            <button type="button" className="btn btn-primary btn-large" onClick={startDemo}>
+              {w.demo}
+            </button>
+            <a className="entry-way" href={hrefFor.import}>
+              {copy.intake.howTo}
+            </a>
+          </div>
         </div>
       </section>
       <section className="entry-steps" aria-labelledby="steps-title">

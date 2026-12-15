@@ -27,9 +27,10 @@ let nextId = 0;
  * is read at once. A text file, a PDF's text and a photo's text are read here
  * in the browser and put in the box, to be checked before Läs takes them on to
  * the paste screen. Sound cannot be read yet: it is said so and kept until it
- * is removed.
+ * is removed. Under the box it says where the text is read, and after that the
+ * promise its page makes, so the two are said once, in one line.
  */
-export function Intake(): ReactElement {
+export function Intake({ promise }: { promise?: string }): ReactElement {
   const { copy } = useCopy();
   const { actions } = useApp();
   const i = copy.intake;
@@ -263,7 +264,15 @@ export function Intake(): ReactElement {
       </div>
       <p className="intake-local">
         <LockIcon size={13} />
-        <span>{i.local}</span>
+        <span>
+          <span>{i.local}</span>
+          {promise !== undefined && (
+            <>
+              {" "}
+              <span>{promise}</span>
+            </>
+          )}
+        </span>
       </p>
       <input
         ref={picker}
