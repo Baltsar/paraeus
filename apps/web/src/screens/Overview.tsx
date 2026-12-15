@@ -171,9 +171,7 @@ export function Overview(): ReactElement {
           <h2 id="body-title" style={{ fontSize: "var(--t-h3)" }}>
             {o.body}
           </h2>
-          <p className="muted" style={{ fontSize: "var(--t-small)" }}>
-            {o.bodyHint}
-          </p>
+          <p className="muted">{o.bodyHint}</p>
           <BodyMap regions={index.regions} />
         </section>
         <section aria-labelledby="unknown-title" className="stack">
@@ -181,14 +179,10 @@ export function Overview(): ReactElement {
             {o.unknown}
           </h2>
           {index.unknown.length === 0 ? (
-            <p className="muted" style={{ fontSize: "var(--t-small)" }}>
-              {o.noUnknown}
-            </p>
+            <p className="muted">{o.noUnknown}</p>
           ) : (
             <>
-              <p className="muted" style={{ fontSize: "var(--t-small)" }}>
-                {o.unknownHint}
-              </p>
+              <p className="muted">{o.unknownHint}</p>
               <p className="row" style={{ gap: 6 }}>
                 {index.unknown.map((word) => (
                   <span key={word} className="pill" lang="sv">
