@@ -194,18 +194,20 @@ main { padding-block: var(--s-8) var(--s-12); }
 .entry-trust svg { flex: none; color: var(--verdigris-700); }
 .entry-body { grid-area: body; }
 /* The line stands beside the body with its first row at the height of the mark,
-   so the thread is straight. Under it, pinned to it, what it means, and then the
-   question it gives. Three cards as the product shows them, lying on the page. */
-.entry-line { grid-area: line; align-self: start; display: grid; padding-top: calc(var(--entry-height) * 0.37 - 5.05rem); }
-.entry-card { position: relative; display: grid; gap: var(--s-2); background: var(--plaster-50); border-radius: var(--r-lg); box-shadow: var(--line), var(--lift); padding: var(--s-4) var(--s-5); }
+   so the thread is straight. Under it, in the same slip, what it means and then
+   the question it gives: one card lying on the page, so the eye sees one thing
+   beside the body and not three. The slip has no padding of its own, so the line
+   starts where the thread ends. */
+.entry-line { grid-area: line; align-self: start; display: grid; margin-top: calc(var(--entry-height) * 0.37 - 5.05rem); background: var(--plaster-50); border-radius: var(--r-lg); box-shadow: var(--line), var(--lift); overflow: hidden; }
+.entry-card { position: relative; display: grid; gap: var(--s-2); padding: var(--s-4) var(--s-5); }
 .entry-card small { color: var(--ink-500); font-size: var(--t-small); }
 .entry-card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 var(--s-3); }
 .entry-says { font-family: var(--font-record); font-size: 1.12rem; line-height: 1.55; text-wrap: pretty; }
 /* The explained word as a note shows it while its explanation is open. */
 .entry-word { background: var(--verdigris-100); border-radius: 3px; box-shadow: 0 0 0 2px var(--verdigris-100); color: inherit; text-decoration: underline solid var(--verdigris-600); text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.entry-means { z-index: 1; gap: var(--s-1); margin: calc(-1 * var(--s-3)) 0 0 var(--s-8); background: var(--verdigris-100); box-shadow: var(--lift); line-height: 1.45; }
+.entry-means { gap: var(--s-1); background: var(--verdigris-100); line-height: 1.45; }
 .entry-means .label, .entry-ask .label { color: var(--verdigris-700); }
-.entry-ask { gap: var(--s-1); margin: var(--s-4) var(--s-6) 0 calc(-1 * var(--s-6)); }
+.entry-ask { gap: var(--s-1); }
 .entry-ask .label { display: inline-flex; align-items: center; gap: var(--s-2); }
 .entry-question { font-weight: 600; line-height: 1.4; text-wrap: pretty; }
 .entry-actions { grid-area: actions; margin-top: var(--s-8); display: grid; justify-items: start; gap: var(--s-3); }
@@ -270,8 +272,7 @@ main { padding-block: var(--s-8) var(--s-12); }
     grid-template-areas: "intro body" "actions body" "line body" ". body";
     gap: var(--s-8);
   }
-  .entry-line { padding-top: 0; }
-  .entry-ask { margin: var(--s-4) 0 0; }
+  .entry-line { margin-top: 0; }
   .entry-actions { margin-top: 0; }
   .entry-thread { display: none; }
 }
@@ -285,7 +286,6 @@ main { padding-block: var(--s-8) var(--s-12); }
   .entry-figure { height: auto; aspect-ratio: 1 / 1.16; }
   .entry-niche { border-radius: 50% 50% var(--r-md) var(--r-md) / 43.1% 43.1% var(--r-md) var(--r-md); }
   .entry-cast { transform: translateY(-4.5%); }
-  .entry-means { margin-left: var(--s-6); }
 }
 
 /* Under the first screen, the three steps from a note on 1177 to the questions,
