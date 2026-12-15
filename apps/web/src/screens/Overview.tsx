@@ -14,9 +14,10 @@ import { NextStep } from "./NextStep";
 const OVERVIEW: Behind = { name: "overview" };
 
 // The character sheet: the latest note first (the carrot), then the next
-// questions, the body, the whole timeline and the words still unexplained.
-// Online, once a reading has finished in this tab, the closing card comes first;
-// after the timeline, the next step.
+// questions on one sheet, with the body beside them; under them the whole
+// timeline, the words still unexplained and the next step. So the first view
+// holds three things: the note, the questions and the body.
+// Online, once a reading has finished in this tab, the closing card comes first.
 export function Overview(): ReactElement {
   const { copy } = useCopy();
   const { state } = useApp();
@@ -101,20 +102,22 @@ export function Overview(): ReactElement {
               <span>{o.noQuestions}</span>
             </p>
           ) : (
-            <div className="stack" style={{ gap: 10 }}>
-              {index.questions.slice(0, 3).map((question) => {
-                const document = index.byId.get(question.documentId);
-                return (
-                  <div key={question.sentenceId} className="question">
-                    <p lang="sv">{question.text}</p>
-                    {document !== undefined && (
-                      <a href={hrefFor.noteOn(OVERVIEW, document.id)}>
-                        {document.title ?? "Anteckning"}, {formatDate(document.date, copy, copy.note.noDate)}
-                      </a>
-                    )}
-                  </div>
-                );
-              })}
+            <div className="stack">
+              <div className="questions-sheet">
+                {index.questions.slice(0, 3).map((question) => {
+                  const document = index.byId.get(question.documentId);
+                  return (
+                    <div key={question.sentenceId} className="question">
+                      <p lang="sv">{question.text}</p>
+                      {document !== undefined && (
+                        <a href={hrefFor.noteOn(OVERVIEW, document.id)}>
+                          {document.title ?? "Anteckning"}, {formatDate(document.date, copy, copy.note.noDate)}
+                        </a>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
               <a className="btn btn-secondary" href={hrefFor.questions} style={{ justifySelf: "start" }}>
                 {copy.questions.title}
               </a>
@@ -163,17 +166,6 @@ export function Overview(): ReactElement {
             </a>
           </div>
         </section>
-        <NextStep />
-      </div>
-
-      <aside className="overview-side">
-        <section aria-labelledby="body-title" className="sheet stack">
-          <h2 id="body-title" style={{ fontSize: "var(--t-h3)" }}>
-            {o.body}
-          </h2>
-          <p className="muted">{o.bodyHint}</p>
-          <BodyMap regions={index.regions} />
-        </section>
         <section aria-labelledby="unknown-title" className="stack">
           <h2 id="unknown-title" style={{ fontSize: "var(--t-h3)" }}>
             {o.unknown}
@@ -192,6 +184,16 @@ export function Overview(): ReactElement {
               </p>
             </>
           )}
+        </section>
+        <NextStep />
+      </div>
+
+      <aside className="overview-side">
+        <section aria-labelledby="body-title" className="sheet stack">
+          <h2 id="body-title" style={{ fontSize: "var(--t-h3)" }}>
+            {o.body}
+          </h2>
+          <BodyMap regions={index.regions} />
         </section>
       </aside>
     </div>
