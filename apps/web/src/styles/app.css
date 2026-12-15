@@ -463,6 +463,11 @@ main { padding-block: var(--s-8) var(--s-12); }
 .atlas-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); width: 100%; max-width: 720px; justify-self: center; }
 .atlas-slot { position: relative; container-type: inline-size; min-width: 0; border-radius: var(--r-lg); background: var(--plaster-50); box-shadow: var(--line); transition: transform 120ms var(--ease), box-shadow 120ms var(--ease); }
 .atlas-slot[data-open="true"] { box-shadow: 0 0 0 2px var(--verdigris-600); transform: translateY(-2px); }
+/* Only the chosen place is a card. The others are the figure's own labels at
+   the end of their threads, so the screen holds the body and one card, not a
+   card for every place. */
+.atlas-slot[data-open="false"] { background: none; box-shadow: none; }
+.atlas-slot[data-open="false"] .atlas-mention { color: var(--ink-700); }
 .atlas-slot h2 { font: inherit; letter-spacing: normal; }
 /* The name and the count share the first line; a long name wraps before the
    count does, and the mark takes a line of its own. */
@@ -472,7 +477,7 @@ main { padding-block: var(--s-8) var(--s-12); }
 .atlas-slot[data-open="false"] h2 > button::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
 /* Only where a pointer can rest: a tap leaves the hover behind on a phone. */
 @media (hover: hover) {
-  .atlas-slot[data-open="false"]:has(h2 > button:hover) { box-shadow: 0 0 0 1.5px var(--ink-700); }
+  .atlas-slot[data-open="false"]:has(h2 > button:hover) { background: var(--plaster-50); box-shadow: 0 0 0 1.5px var(--ink-700); }
 }
 /* Inside the header, so the focus ring and the chosen ring stay two rings. */
 .atlas-slot h2 > button:focus-visible { outline-offset: -8px; }
@@ -509,9 +514,18 @@ main { padding-block: var(--s-8) var(--s-12); }
    under it: a place opened from the figure or from its card comes up right
    below it, and both stay in view. */
 @media screen and (width <= 820px) {
-  .atlas-figure { position: sticky; top: 0; z-index: 3; background: var(--plaster-100); padding-block: var(--s-2); gap: var(--s-2); }
-  .atlas-frame { width: auto; height: min(380px, 40svh); aspect-ratio: 280 / 380; }
-  .atlas-slot { scroll-margin-top: calc(min(380px, 40svh) + 9rem); }
+  /* A panel from edge to edge with a line under it, about a third of the screen:
+     the places go in under it instead of showing around its sides. */
+  .atlas-figure {
+    position: sticky; top: 0; z-index: 3; background: var(--plaster-100); padding-block: var(--s-2); gap: var(--s-2);
+    box-shadow: 0 0 0 100vmax var(--plaster-100), 0 1px 0 100vmax var(--plaster-300);
+    clip-path: inset(0 -100vmax -1px);
+  }
+  .atlas-frame { width: auto; height: min(380px, 30svh); aspect-ratio: 280 / 380; }
+  .atlas-slot { scroll-margin-top: calc(min(380px, 30svh) + 9rem); }
+  /* The places are one list on one sheet; the chosen one keeps its ring. */
+  .atlas-list { gap: 0; border-radius: var(--r-lg); background: var(--plaster-50); box-shadow: var(--line); }
+  .atlas-slot + .atlas-slot[data-open="false"] { box-shadow: inset 0 1px 0 var(--plaster-300); border-radius: 0; }
 }
 .atlas-slot[data-column="left"] { --atlas-column: 1; }
 .atlas-slot[data-column="right"] { --atlas-column: 3; }
