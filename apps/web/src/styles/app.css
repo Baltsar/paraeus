@@ -742,6 +742,11 @@ pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; fo
   .topbar nav { gap: 0; }
   .topbar nav a { padding: var(--s-2) 6px; }
   .wordmark sup { display: none; }
+  /* On the first screen the name, the chip, Om and the language fit one row on a
+     375 px phone when the chip and the language button are a little closer. */
+  .brand { gap: var(--s-2); }
+  .brand .saved-here { gap: 4px; padding: 4px 8px 4px 6px; }
+  .language-button { padding: 0 var(--s-2); }
   /* With a record the bar also holds Kroppen; the footer still links to Om. */
   nav[data-record] .nav-about { display: none; }
   .dialog-body { padding: var(--s-4); }
