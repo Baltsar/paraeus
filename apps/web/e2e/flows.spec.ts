@@ -457,7 +457,7 @@ test("demo: welcome, overview, note, copy sheet, questions and about", async ({ 
 });
 
 const TITLE = "Du får läsa din journal. Nu kan du förstå den.";
-const LEAD = "Journalen på 1177 är skriven för läkare. Ingen förklarar den för dig. Paraeus visar den på kroppen, förklarar orden och ger dig frågor till nästa besök.";
+const LEAD = "Journalen på 1177 är skriven för läkare. Paraeus visar den på kroppen, förklarar orden och ger dig frågor till nästa besök.";
 // The made-up record's sentence as the first screen marks it: the uncertain word
 // carries its calm mark, which a screen reader hears in brackets.
 const SAYS = "DT ländrygg: Lätt sänkt höjd av L1 kotkropp, misstänkt (Läs noga) osteoporotisk kompressionsfraktur.";

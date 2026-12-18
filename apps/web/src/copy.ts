@@ -49,8 +49,8 @@ const sv = {
   inviteOnly: { line: "Har du fått en inbjudan? Öppna länken du fick.", back: "Till startsidan" },
   welcome: {
     title: "Du får läsa din journal. Nu kan du förstå den.",
-    // What people have today, what is missing, and what Paraeus does, in three sentences.
-    lead: "Journalen på 1177 är skriven för läkare. Ingen förklarar den för dig. Paraeus visar den på kroppen, förklarar orden och ger dig frågor till nästa besök.",
+    // What people have today and what Paraeus does, in two sentences.
+    lead: "Journalen på 1177 är skriven för läkare. Paraeus visar den på kroppen, förklarar orden och ger dig frågor till nästa besök.",
     trust: "Inget skickas utan ditt ja.",
     says: "Så står det i 1177",
     means: "Så betyder det",
@@ -522,7 +522,7 @@ const en: Copy = {
   inviteOnly: { line: "Have you been invited? Open the link you were sent.", back: "To the start page" },
   welcome: {
     title: "You can read your health record. Now you can understand it.",
-    lead: "Your record on 1177 is written for doctors. Nobody explains it to you. Paraeus shows it on the body, explains the words and gives you questions for your next visit.",
+    lead: "Your record on 1177 is written for doctors. Paraeus shows it on the body, explains the words and gives you questions for your next visit.",
     trust: "Nothing is sent without your yes.",
     says: "What 1177 says",
     means: "What it means",
