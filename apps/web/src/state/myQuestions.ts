@@ -1,25 +1,34 @@
 /**
  * Mina frågor: one in-memory copy shared by the note and the list. While the
  * record itself is kept on this device, so are the questions, and memory
- * changes only after the database took the write. While it is not (the demo,
- * or a browser that keeps nothing), they live in memory and leave with the tab.
+ * changes only after the database took the write. While it is not (a browser
+ * that keeps nothing), they live in memory and leave with the tab. The ones
+ * chosen in the made-up record are kept with the tab, so a reload does not
+ * take them, and never reach a person's own list.
  */
 import { useSyncExternalStore } from "react";
 import { EMPTY_QUESTIONS, openQuestionsStore, type QuestionsStore, type SavedQuestions } from "../storage/questionsStore";
+import { readDemoQuestions, writeDemoQuestions } from "./demoSession";
+
+/** Where the made-up record's questions stand while the tab is open. */
+export type TabQuestions = { read(): SavedQuestions; write(saved: SavedQuestions): void };
+
+const NO_TAB: TabQuestions = { read: () => EMPTY_QUESTIONS, write: () => undefined };
 
 export type MyQuestionsState = {
   get(): SavedQuestions;
   subscribe(listener: () => void): () => void;
-  keep(on: boolean): Promise<void>;
+  keep(on: boolean, inTab?: boolean): Promise<void>;
   toggle(sentenceId: string): Promise<boolean>;
   addOwn(text: string): Promise<boolean>;
   removeOwn(index: number): Promise<boolean>;
   clear(): Promise<void>;
 };
 
-export const createMyQuestions = (open: () => Promise<QuestionsStore>): MyQuestionsState => {
+export const createMyQuestions = (open: () => Promise<QuestionsStore>, tab: TabQuestions = NO_TAB): MyQuestionsState => {
   let current: SavedQuestions = EMPTY_QUESTIONS;
   let kept = false;
+  let keptInTab = false;
   let store: Promise<QuestionsStore | null> | null = null;
   const listeners = new Set<() => void>();
 
@@ -46,6 +55,8 @@ export const createMyQuestions = (open: () => Promise<QuestionsStore>): MyQuesti
       } catch {
         return false;
       }
+    } else if (keptInTab) {
+      tab.write(next);
     }
     set(next);
     return true;
@@ -57,10 +68,11 @@ export const createMyQuestions = (open: () => Promise<QuestionsStore>): MyQuesti
       listeners.add(listener);
       return () => listeners.delete(listener);
     },
-    async keep(on) {
+    async keep(on, inTab = false) {
       kept = on;
+      keptInTab = !on && inTab;
       if (!on) {
-        set(EMPTY_QUESTIONS);
+        set(keptInTab ? tab.read() : EMPTY_QUESTIONS);
         return;
       }
       const opened = await storeNow();
@@ -95,11 +107,11 @@ export const createMyQuestions = (open: () => Promise<QuestionsStore>): MyQuesti
   };
 };
 
-const myQuestions = createMyQuestions(() => openQuestionsStore());
+const myQuestions = createMyQuestions(() => openQuestionsStore(), { read: () => readDemoQuestions(), write: (saved) => writeDemoQuestions(saved) });
 
 export const getMyQuestions = (): SavedQuestions => myQuestions.get();
 export const subscribeMyQuestions = (listener: () => void): (() => void) => myQuestions.subscribe(listener);
-export const keepMyQuestions = (on: boolean): Promise<void> => myQuestions.keep(on);
+export const keepMyQuestions = (on: boolean, inTab = false): Promise<void> => myQuestions.keep(on, inTab);
 export const toggleQuestion = (sentenceId: string): Promise<boolean> => myQuestions.toggle(sentenceId);
 export const addOwnQuestion = (text: string): Promise<boolean> => myQuestions.addOwn(text);
 export const removeOwnQuestion = (index: number): Promise<boolean> => myQuestions.removeOwn(index);

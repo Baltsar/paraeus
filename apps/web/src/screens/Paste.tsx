@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactElement } from "react";
-import type { SourceDocument } from "@paraeus/core";
+import { pageLinesIn, type SourceDocument } from "@paraeus/core";
 import { cloudBuild, reviewBuild } from "../build";
 import { clearHandedText, peekHandedText } from "../intake/handoff";
 import { go, hrefFor } from "../router";
@@ -135,6 +135,7 @@ export function Paste(): ReactElement {
           <h2 ref={foundHeading} tabIndex={-1}>
             {p.found(drafts.length)}
           </h2>
+          {pageLinesIn(text) > 0 && <p className="muted">{p.pageLines(pageLinesIn(text))}</p>}
           {drafts.map((draft, index) => (
             <div key={`${draft.document.id}-${index}`} className="sheet stack">
               <div className="row" style={{ alignItems: "flex-end" }}>

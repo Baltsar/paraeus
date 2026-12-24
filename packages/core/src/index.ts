@@ -22,7 +22,7 @@ export { splitSentences } from "./lang/sv/sentences";
 export { normalizeDate } from "./dates";
 export { importVictor } from "./importers/victor";
 export { importHisham } from "./importers/hisham";
-export { importPasted } from "./importers/paste";
+export { importPasted, pageLinesIn } from "./importers/paste";
 export { markdownToPlain } from "./importers/markdown";
 export { mergeDocuments } from "./importers/merge";
 export { buildFolderData, detectConnector, importAll, sourcePaths } from "./pipeline";

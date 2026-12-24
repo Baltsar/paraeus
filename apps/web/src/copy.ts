@@ -46,7 +46,12 @@ const sv = {
   nav: { overview: "Översikt", body: "Kroppen", questions: "Frågor", about: "Om", language: "Språk", soon: "Kommer snart" },
   demoBand: { text: "Det här är en påhittad journal. Din egen ser likadan ut.", own: "Prova med din egen", leave: "Lämna demon" },
   testBand: { text: "Testversion för granskning. Visa den inte för patienter." },
-  inviteOnly: { line: "Har du fått en inbjudan? Öppna länken du fick.", back: "Till startsidan" },
+  inviteOnly: {
+    line: "Din egen journal kräver en inbjudan än så länge.",
+    text: "Paraeus är inte öppet för alla än. Har du fått en inbjudan? Öppna länken du fick. Då klistrar du in en anteckning från 1177, och inget skickas utan ditt ja.",
+    demo: "Tillbaka till den påhittade journalen",
+    back: "Till startsidan",
+  },
   welcome: {
     title: "Du får läsa din journal. Nu kan du förstå den.",
     // What people have today and what Paraeus does, in two sentences.
@@ -104,6 +109,8 @@ const sv = {
     placeholder: "Klistra in här",
     read: "Läs anteckningen",
     found: (count: number) => (count === 1 ? "Vi hittade en anteckning. Stämmer det här?" : `Vi hittade ${count} anteckningar. Stämmer det här?`),
+    // Said when the page's menu came along in the copy, so the person knows why the text is shorter.
+    pageLines: (count: number) => (count === 1 ? "En rad från sidans meny är borttagen." : `${count} rader från sidans meny och sidfot är borttagna. Anteckningen är orörd.`),
     date: "Datum",
     dateMissing: "Datum saknas. Lägg till om du vill.",
     type: "Typ av anteckning",
@@ -519,7 +526,12 @@ const en: Copy = {
   nav: { overview: "Overview", body: "Body", questions: "Questions", about: "About", language: "Language", soon: "Coming soon" },
   demoBand: { text: "This is a made-up journal. Yours looks the same.", own: "Try with your own", leave: "Leave the demo" },
   testBand: { text: "Test version for review. Do not show it to patients." },
-  inviteOnly: { line: "Have you been invited? Open the link you were sent.", back: "To the start page" },
+  inviteOnly: {
+    line: "Your own record needs an invitation for now.",
+    text: "Paraeus is not open to everyone yet. Have you been invited? Open the link you were sent. Then you paste a note from 1177, and nothing is sent without your yes.",
+    demo: "Back to the made-up record",
+    back: "To the start page",
+  },
   welcome: {
     title: "You can read your health record. Now you can understand it.",
     lead: "Your record on 1177 is written for doctors. Paraeus shows it on the body, explains the words and gives you questions for your next visit.",
@@ -575,6 +587,7 @@ const en: Copy = {
     placeholder: "Paste here",
     read: "Read the note",
     found: (count: number) => (count === 1 ? "We found one note. Is this right?" : `We found ${count} notes. Is this right?`),
+    pageLines: (count: number) => (count === 1 ? "One line from the page's menu was left out." : `${count} lines from the page's menu and foot were left out. The note is untouched.`),
     date: "Date",
     dateMissing: "No date found. Add one if you like.",
     type: "Type of note",

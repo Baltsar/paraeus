@@ -11,6 +11,7 @@ import { InviteOnly } from "./screens/InviteOnly";
 import { KeyScreen } from "./screens/KeyScreen";
 import { DeviceIcon } from "./screens/signals";
 import { demoOnly, useInviteGate } from "./online/invite";
+import { markDemo } from "./state/demoSession";
 import { DemoStart } from "./screens/DemoStart";
 import { Gate } from "./screens/Gate";
 import { NoteSheet } from "./screens/NoteSheet";
@@ -222,6 +223,7 @@ function Shell(): ReactElement {
                     // A visitor without an invite leaves for the door itself, in place of
                     // this entry, and never sees the app's start on the way.
                     if (demoOnly()) {
+                      markDemo(false);
                       window.location.replace("/");
                       return;
                     }

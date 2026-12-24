@@ -26,6 +26,7 @@ import { readDirectory, saveToDirectory } from "../storage/directory";
 import { openFolderStore, type FolderFiles, type FolderStore } from "../storage/folderStore";
 import { fromZip, toZip } from "../storage/zip";
 import { clearAiSettings, loadAiSettings } from "./aiSettings";
+import { demoIsRunning, markDemo } from "./demoSession";
 import { clearMyQuestions, keepMyQuestions } from "./myQuestions";
 import { useCopy } from "../ui";
 
@@ -185,8 +186,15 @@ export function AppProvider({ children }: { children: ReactNode }): ReactElement
   // the tab while it is not, and never from the made-up record into your own.
   const keepsQuestions = state.mode === "own" && state.persistence !== "memory";
   useEffect(() => {
-    void keepMyQuestions(keepsQuestions);
+    void keepMyQuestions(keepsQuestions, state.mode === "demo");
   }, [keepsQuestions, state.mode]);
+
+  // The tab remembers that the made-up record is open, so a reload opens it
+  // again. Whatever ends the demo, leaving it or saving a note of one's own,
+  // ends that too.
+  useEffect(() => {
+    if (state.phase !== "loading") markDemo(state.mode === "demo");
+  }, [state.mode, state.phase]);
 
   useEffect(() => {
     let cancelled = false;
@@ -217,6 +225,11 @@ export function AppProvider({ children }: { children: ReactNode }): ReactElement
         return;
       }
       if (files.size === 0) {
+        if (demoIsRunning()) {
+          const demo = demoFiles();
+          setState((current) => ({ ...current, phase: "ready", mode: "demo", files: demo.files, index: demo.index, persistence }));
+          return;
+        }
         setState((current) => ({ ...current, phase: "empty", persistence }));
         return;
       }
@@ -243,6 +256,12 @@ export function AppProvider({ children }: { children: ReactNode }): ReactElement
         }
       }
       ownRef.current = { files: current, index: loaded.index };
+      if (demoIsRunning()) {
+        // The person's own record waits behind the demo, as it does when the demo is opened by hand.
+        const demo = demoFiles();
+        setState((previous) => ({ ...previous, phase: "ready", mode: "demo", files: demo.files, index: demo.index, persistence, notice }));
+        return;
+      }
       setState((previous) => ({ ...previous, phase: "ready", mode: "own", files: current, index: loaded.index, persistence, notice }));
     })();
     return () => {

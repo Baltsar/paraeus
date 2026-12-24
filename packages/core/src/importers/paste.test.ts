@@ -3,7 +3,7 @@ import { renderFolder } from "../folder";
 import { healthSv } from "../packs/health-sv";
 import { buildFolderData, importAll } from "../pipeline";
 import { readFolder } from "../readFolder";
-import { importPasted } from "./paste";
+import { importPasted, pageLinesIn } from "./paste";
 
 const first = (documents: ReturnType<typeof importPasted>): ReturnType<typeof importPasted>[number] => {
   const document = documents[0];
@@ -26,11 +26,11 @@ describe("importPasted", () => {
     expect(importPasted("   \n ", "inklistrad")).toEqual([]);
   });
 
-  it("reads an unlabelled note as one note, with the date from its first lines", () => {
+  it("reads an unlabelled note as one note, with the date and the kind from its first lines", () => {
     const document = first(importPasted(ONE_NOTE, "inklistrad"));
 
     expect(document.date).toBe("2025-03-12");
-    expect(document.title).toBeNull();
+    expect(document.title).toBe("Besöksanteckning");
     expect(document.author).toBeNull();
     expect(document.text).toBe(ONE_NOTE);
     expect(document.issuer).toBeNull();
@@ -90,6 +90,58 @@ describe("importPasted", () => {
   it("turns a non-breaking space into an ordinary space", () => {
     const document = first(importPasted("Anamnes:\u00a0Ont i knät.", "inklistrad"));
     expect(document.text).toBe("Anamnes: Ont i knät.");
+  });
+});
+
+const PAGE_TOP = ["1177", "Start", "Inkorg", "Bokade tider", "Journalen", "Intyg", "Läkemedel", "Anna Exempelsson", "Logga ut", "Meny", "Sök", "Journalen / Anteckningar", "Journalöversikt", "Anteckningar", "Diagnoser", "Provsvar", "Filtrera", "Visa fler"];
+const PAGE_FOOT = ["Skriv ut", "Dela", "Tillbaka till toppen", "Kontakta oss", "Om 1177", "Behandling av personuppgifter", "Tillgänglighetsredogörelse"];
+const NOTE_LINES = ["2025-05-06 14:32", "Röntgensvar", "Röntgenkliniken, Exempelsjukhuset", "Utlåtande: Rtg höger handled: Distal radiusfraktur.", "Signerad 2025-05-06"];
+
+describe("a whole page pasted", () => {
+  it("cuts the menu and the foot of the page and keeps the note", () => {
+    const pasted = [...PAGE_TOP, ...NOTE_LINES, ...PAGE_FOOT].join("\n");
+    const document = first(importPasted(pasted, "inklistrad"));
+
+    expect(document.text).toBe(NOTE_LINES.join("\n"));
+    expect(document.date).toBe("2025-05-06");
+    expect(document.title).toBe("Röntgensvar");
+    expect(pageLinesIn(pasted)).toBe(PAGE_TOP.length + PAGE_FOOT.length);
+  });
+
+  it("keeps a heading that is also a page word", () => {
+    const note = "Diagnoser\nM54.5 Lumbago.\nLäkemedel\nParacetamol 500 mg vb.";
+    expect(first(importPasted(note, "inklistrad")).text).toBe(note);
+    expect(pageLinesIn(note)).toBe(0);
+  });
+
+  it("keeps page words inside the note", () => {
+    const note = ["Start", "Inkorg", "Logga ut", "Anamnes: Ont.", "Diagnoser", "Provsvar", "Bedömning: Lumbago.", "Skriv ut", "Dela"].join("\n");
+    expect(first(importPasted(note, "inklistrad")).text).toBe("Anamnes: Ont.\nDiagnoser\nProvsvar\nBedömning: Lumbago.");
+  });
+
+  it("hands a text of nothing but page words back whole", () => {
+    const pasted = PAGE_TOP.join("\n");
+    expect(first(importPasted(pasted, "inklistrad")).text).toBe(pasted);
+    expect(pageLinesIn(pasted)).toBe(0);
+  });
+
+  it("leaves a text with the 1177 label to the label", () => {
+    const pasted = ["Start", "Inkorg", "Logga ut", "Datum 2025-03-12, anteckningstyp Besöksanteckning, antecknad av Karin Exempelsson.", "Anamnes: Ont."].join("\n");
+    expect(pageLinesIn(pasted)).toBe(0);
+    expect(first(importPasted(pasted, "inklistrad")).title).toBe("Besöksanteckning");
+  });
+});
+
+describe("the kind of note without a label", () => {
+  it("reads it from a line that holds only the kind and a date", () => {
+    expect(first(importPasted("Besöksanteckning 2025-03-12\nVårdcentralen Björkbacken\nAnamnes: Ont.", "inklistrad")).title).toBe("Besöksanteckning");
+    expect(first(importPasted("2025-03-12 kl 14.30, Epikris\nAnamnes: Ont.", "inklistrad")).title).toBe("Epikris");
+  });
+
+  it("leaves it null when no line holds only a kind of note", () => {
+    expect(first(importPasted("2025-03-12 Vårdcentralen\nAnamnes: Väntar på provsvar.", "inklistrad")).title).toBeNull();
+    expect(first(importPasted("Provsvar har kommit.\nBedömning: ua.", "inklistrad")).title).toBeNull();
+    expect(first(importPasted("Svar\nBedömning: ua.", "inklistrad")).title).toBeNull();
   });
 });
 

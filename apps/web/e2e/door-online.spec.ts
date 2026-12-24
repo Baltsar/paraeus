@@ -115,7 +115,7 @@ test("door: an invited reviewer offline still gets the app", async ({ page, cont
 });
 
 const DEMO_BAND = "Det här är en påhittad journal. Din egen ser likadan ut.";
-const INVITE_ONLY = "Har du fått en inbjudan? Öppna länken du fick.";
+const INVITE_ONLY = "Din egen journal kräver en inbjudan än så länge.";
 const DEMO_NOTE = "Röntgensvar, 12 februari 2025";
 
 // Opens the made-up X-ray note from the left hip and the explanation of "coxartros".
@@ -324,12 +324,36 @@ test("door: Back from the made-up record after the skip link gives the door at i
 
 // Safari keeps pages in its back-forward cache, and Playwright's Chromium turns that cache
 // off, so the restore is told to the page as the browser would tell it.
-test("door: a made-up record the browser restores from its cache loads again as the door", async ({ page }) => {
+// The load is a new one, and the tab remembers the open demo, so it is the made-up record again.
+test("door: a made-up record the browser restores from its cache loads again as the made-up record", async ({ page }) => {
   await page.goto("/#/demo");
   await expect(page.getByText(DEMO_BAND)).toBeVisible();
-  await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true })));
+  const loaded = page.waitForEvent("load");
+  await page.evaluate(() => window.dispatchEvent(new PageTransitionEvent("pageshow", { persisted: true }))).catch(() => undefined);
+  await loaded;
+  await expect(page.getByText(DEMO_BAND)).toBeVisible();
+  await expect(page.locator("#door")).toHaveCount(0);
+});
+
+test("door: a reload inside the made-up record keeps it and the questions, and the start page is still the door", async ({ page }) => {
+  await page.goto("/#/demo");
+  await expect(page.getByText(DEMO_BAND)).toBeVisible();
+  await page.goto("/#/fragor");
+  await page.reload();
+  await expect(page.getByText(DEMO_BAND)).toBeVisible();
+  await expect(page).toHaveURL(/#\/fragor$/);
+  await page.goto("/");
   await expect(doorHeading(page)).toBeVisible();
-  await expect(page.getByText(DEMO_BAND)).toHaveCount(0);
+});
+
+test("door: your own record without an invite says what opens it and leads back to the made-up record", async ({ page }) => {
+  await page.goto("/#/demo");
+  await expect(page.getByText(DEMO_BAND)).toBeVisible();
+  await page.getByRole("link", { name: "Prova med din egen", exact: true }).click();
+  await expect(page.getByRole("heading", { name: INVITE_ONLY })).toBeVisible();
+  await page.getByRole("link", { name: "Tillbaka till den påhittade journalen", exact: true }).click();
+  await expect(page.getByText(DEMO_BAND)).toBeVisible();
+  await expect(page).toHaveURL(/#\/oversikt$/);
 });
 
 // Holds one script until the test lets it through, to stand for a slow phone.
