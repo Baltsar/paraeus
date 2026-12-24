@@ -1,9 +1,9 @@
 import { Canvas, useFrame, useLoader, useThree, type ThreeEvent } from "@react-three/fiber";
-import { memo, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactElement } from "react";
+import { memo, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactElement } from "react";
 import { Box3, Color, Group, Mesh, MeshStandardMaterial, PerspectiveCamera, Vector3 } from "three";
 import { GLTFLoader, type GLTF } from "three/examples/jsm/loaders/GLTFLoader.js";
 import { isBackPlace, placesOf, type Place } from "./places";
-import type { Projected } from "./threads";
+import { placeNear, type Projected } from "./threads";
 
 // A neutral adult: a MakeHuman base mesh (CC0) with BodyParts3D bones
 // (CC BY-SA 2.1 Japan) for the lumbar spine, pelvis and femurs fitted inside.
@@ -93,9 +93,11 @@ const DENSITY: Record<Tone, { core: number; halo: number }> = {
   faint: { core: 0.5, halo: 0.1 },
 };
 
-type MarkerProps = { place: Place; position: Vector3; tone: Tone; still: boolean; onPick: (place: Place) => void };
+type MarkerProps = { position: Vector3; tone: Tone; still: boolean };
 
-const Marker = memo(function Marker({ place, position, tone, still, onPick }: MarkerProps): ReactElement {
+// A marker only shows where a place is and that it can be pressed. The press
+// itself is read on the screen, in BodyModel, where a finger's reach is known.
+const Marker = memo(function Marker({ position, tone, still }: MarkerProps): ReactElement {
   const strong = tone === "chosen";
   const halo = useRef<Mesh | null>(null);
   const canvas = useThree((three) => three.gl.domElement);
@@ -116,18 +118,13 @@ const Marker = memo(function Marker({ place, position, tone, still, onPick }: Ma
     // A slow breath on the chosen place; still otherwise.
     halo.current.scale.setScalar(strong ? 1 + Math.sin(clock.elapsedTime * 2.2) * 0.12 : 1);
   });
-  // The front one of two places in a line is the one that was meant.
-  const onClick = (event: ThreeEvent<MouseEvent>): void => {
-    event.stopPropagation();
-    onPick(place);
-  };
   const onPointerOver = (event: ThreeEvent<PointerEvent>): void => {
     event.stopPropagation();
     setPointed(true);
   };
 
   return (
-    <group position={position} onClick={onClick} onPointerOver={onPointerOver} onPointerOut={() => setPointed(false)}>
+    <group position={position} onPointerOver={onPointerOver} onPointerOut={() => setPointed(false)}>
       <mesh visible={false}>
         <sphereGeometry args={[REACH, 8, 8]} />
       </mesh>
@@ -161,10 +158,9 @@ type FigureProps = {
   inView: boolean;
   facing: Facing;
   onProject: (points: Projected) => void;
-  onPick: (place: Place) => void;
 };
 
-function Figure({ gltf, mentioned, lit, still, inView, facing, onProject, onPick }: FigureProps): ReactElement {
+function Figure({ gltf, mentioned, lit, still, inView, facing, onProject }: FigureProps): ReactElement {
   const turn = useRef<Group | null>(null);
   const stand = useRef<Group | null>(null);
 
@@ -307,7 +303,7 @@ function Figure({ gltf, mentioned, lit, still, inView, facing, onProject, onPick
           const isLit = lit.includes(place);
           if (!isLit && !mentioned.includes(place)) return null;
           const tone: Tone = isLit ? "chosen" : lit.length === 0 ? "clear" : "faint";
-          return <Marker key={place} place={place} position={position} tone={tone} still={still} onPick={onPick} />;
+          return <Marker key={place} position={position} tone={tone} still={still} />;
         })}
       </group>
     </group>
@@ -322,7 +318,7 @@ type BodyModelProps = {
   onPick: (place: Place) => void;
 };
 
-function Scene({ regions, selected, inView, facing, onProject, onPick }: BodyModelProps & { inView: boolean }): ReactElement {
+function Scene({ regions, selected, inView, facing, onProject }: Omit<BodyModelProps, "onPick"> & { inView: boolean }): ReactElement {
   // Loaded out here and not inside the canvas, which is a React tree of its own
   // that reports an error to the window even when a boundary takes care of it.
   const gltf = useLoader(GLTFLoader, MODEL_URL);
@@ -344,7 +340,7 @@ function Scene({ regions, selected, inView, facing, onProject, onPick }: BodyMod
       <hemisphereLight args={["#ffffff", "#8a8680", 1.6]} />
       <directionalLight position={[-2, 3.5, 3]} intensity={2.2} />
       <directionalLight position={[3, 2, -3]} intensity={0.9} />
-      <Figure gltf={gltf} mentioned={mentioned} lit={lit} still={still} inView={inView} facing={facing} onProject={onProject} onPick={onPick} />
+      <Figure gltf={gltf} mentioned={mentioned} lit={lit} still={still} inView={inView} facing={facing} onProject={onProject} />
     </Canvas>
   );
 }
@@ -366,10 +362,33 @@ export function BodyModel(props: BodyModelProps): ReactElement {
     return () => observer.disconnect();
   }, []);
 
+  // Where the places were in the last frame that was told, for a press to be read against.
+  const { regions, selected, facing, onProject, onPick } = props;
+  const shown = useRef<Projected>({});
+  const project = useCallback(
+    (points: Projected): void => {
+      shown.current = points;
+      onProject(points);
+    },
+    [onProject],
+  );
+  const press = (event: MouseEvent<HTMLDivElement>): void => {
+    // Only the places that carry a marker: the body knows where the others are too.
+    const marked = new Set<Place>([...regions.flatMap(placesOf), ...(selected === null ? [] : placesOf(selected))]);
+    const points: Projected = {};
+    for (const place of marked) {
+      const point = shown.current[place];
+      if (point !== undefined) points[place] = point;
+    }
+    const bounds = event.currentTarget.getBoundingClientRect();
+    const place = placeNear(points, { x: event.clientX - bounds.left, y: event.clientY - bounds.top }, bounds);
+    if (place !== null) onPick(place);
+  };
+
   return (
-    <div ref={box} className="body-canvas">
+    <div ref={box} className="body-canvas" onClick={press}>
       <Suspense fallback={null}>
-        <Scene {...props} inView={inView} />
+        <Scene regions={regions} selected={selected} facing={facing} onProject={project} inView={inView} />
       </Suspense>
     </div>
   );

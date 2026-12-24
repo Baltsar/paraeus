@@ -874,6 +874,7 @@ pre.consent-text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; fo
 .print-only { display: none; }
 
 .invite-only-line { font-size: clamp(1.5rem, 4vw, 2.2rem); margin-top: var(--s-8, 4rem); max-width: 28ch; }
+.invite-only-text { max-width: 52ch; }
 
 /* Your own AI key (2026-12-07). One grid: sheets and pages pad 16 a side,
    cards and panels 16 more, and route drawings are drawn at 1:1 inside it. */
