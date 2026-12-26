@@ -164,6 +164,8 @@ html:not([data-boot="app"]) body { margin: 0; background: #262320; overflow-x: h
 
 /* ---------- the moment ---------- */
 .door .moment { min-height: 170vh; min-height: 170svh; }
+/* With the script, the page holds the moment for four stretches of scroll, a word each. */
+.door.is-js .moment { min-height: 320vh; min-height: 320svh; }
 .door .moment__hold {
   position: sticky; top: 0; min-height: 100vh; min-height: 100svh;
   display: flex; flex-direction: column; justify-content: center;
