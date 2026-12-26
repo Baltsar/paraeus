@@ -282,6 +282,7 @@ function scrolled() {
   toPile = clamp(1 - (pile.offsetTop - scrollY) / screen, 0, 1);
   toBack = clamp((scrollY - pile.offsetTop - screen * 0.35) / (screen * 0.9), 0, 1);
   pile.classList.toggle("is-one", toBack > 0.5);
+  reading();
   // The film is the opening's. Under the moment's still it rests.
   if (filmBox) {
     if (progress > 0.95) film.pause();
@@ -298,8 +299,8 @@ function scrolled() {
 
 // ---------- words ----------
 
-function press(word) {
-  const next = active === word.dataset.word ? null : word.dataset.word;
+function show(next) {
+  if (next === active) return;
   const before = { ...light };
   active = next;
   for (const other of words) other.setAttribute("aria-pressed", String(other.dataset.word === active));
@@ -313,6 +314,25 @@ function press(word) {
   }
   lastTouch = 0;
   wake();
+}
+
+function press(word) {
+  show(active === word.dataset.word ? null : word.dataset.word);
+}
+
+// Scrolling through the moment opens the words in the order they are written, one stretch
+// of the page each, so the explanations are met without a press. A press still chooses a
+// word, and holds until the page has scrolled on into the next stretch.
+let stretch = -1;
+
+function reading() {
+  const held = moment.offsetHeight - innerHeight;
+  const at = held > 0 ? (scrollY - moment.offsetTop) / held : -1;
+  const lead = 0.06;
+  const now = at < lead ? -1 : Math.min(words.length - 1, Math.floor(((at - lead) / (1 - lead)) * words.length));
+  if (now === stretch) return;
+  stretch = now;
+  show(now < 0 ? null : words[now].dataset.word);
 }
 
 for (const word of words) word.addEventListener("click", () => press(word));

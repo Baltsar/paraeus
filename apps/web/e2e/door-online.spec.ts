@@ -193,6 +193,34 @@ test("door: a word opens its explanation, one at a time, and Escape closes it", 
   await expect(door.getByText("Tryck på ett ord.")).toBeVisible();
 });
 
+test("door: scrolling through the moment opens the words in the order they are written", async ({ page }) => {
+  await page.goto("/");
+  await expect(page.locator("#door")).toHaveClass(/\bis-js\b/);
+  await page.waitForLoadState("load");
+  const pressed = page.locator('#door .word[aria-pressed="true"]');
+  const scrollInto = (share: number): Promise<void> =>
+    page.evaluate((part) => {
+      const moment = document.querySelector<HTMLElement>("#door .moment");
+      if (moment === null) throw new Error("no moment");
+      window.scrollTo({ top: moment.offsetTop + (moment.offsetHeight - window.innerHeight) * part, behavior: "instant" });
+    }, share);
+  await scrollInto(0.02);
+  await expect(pressed).toHaveCount(0);
+  for (const [share, word] of [[0.2, "L1"], [0.42, "kotkropp"], [0.66, "misstänkt"], [0.9, "kompressionsfraktur"]] as const) {
+    // The page can still be settling under a slow load, and the words are read on a scroll.
+    await expect(async () => {
+      await scrollInto(share);
+      await expect(pressed).toHaveText(word, { timeout: 500 });
+    }).toPass();
+  }
+  // A press chooses a word, and it holds while the page stays in the same stretch.
+  await page.locator("#door").getByRole("button", { name: "L1", exact: true }).click();
+  await expect(pressed).toHaveText("L1");
+  await scrollInto(0.02);
+  await expect(pressed).toHaveCount(0);
+  await expect(page.locator("#door").getByText("Tryck på ett ord.")).toBeVisible();
+});
+
 test("door: with reduced motion the figure is the stills, and no live body or film starts", async ({ page }) => {
   const asked: string[] = [];
   page.on("request", (request) => asked.push(new URL(request.url()).pathname));
