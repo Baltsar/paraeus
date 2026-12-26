@@ -41,9 +41,10 @@ const headerRules = (value: unknown, source: string): { key: string; value: stri
 };
 
 describe("the door's Vercel project", () => {
-  it("proxies exactly the holding pages, after the one-pager", () => {
+  it("proxies exactly the holding pages, after the one-pager and the English door", () => {
     expect(rewrites(config)).toEqual([
       { source: "/forsta-din-journal", destination: "/forsta-din-journal.html" },
+      { source: "/english", destination: "/english.html" },
       { source: "/vantelista", destination: `${HOLDING}/` },
       { source: "/integritet", destination: `${HOLDING}/integritet` },
       { source: "/tack", destination: `${HOLDING}/tack` },

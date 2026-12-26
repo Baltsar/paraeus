@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en" data-boot="door">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#262320" />
+    <title>Paraeus · Your record. On your body.</title>
+    <meta name="description" content="Paraeus puts your medical record on a body and explains the hard words at the place they are about. It stays in your browser. Nothing is sent without your yes." />
+    <link rel="canonical" href="https://paraeus.com/english" />
+    <link rel="alternate" hreflang="sv" href="https://paraeus.com/" />
+    <link rel="alternate" hreflang="en" href="https://paraeus.com/english" />
+    <meta property="og:title" content="Paraeus · Your record. On your body." />
+    <meta property="og:description" content="Paraeus puts your medical record on a body and explains the hard words at the place they are about. It stays in your browser. Nothing is sent without your yes." />
+    <meta property="og:url" content="https://paraeus.com/english" />
+    <meta property="og:image" content="https://paraeus.com/door/og-en.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A figure in white marble seen from behind, from the neck to the hips, in a niche. One vertebra of the lower back, L1, glows green through the stone." />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Paraeus",
+        "description": "Paraeus puts your medical record on a body and explains the hard words at the place they are about. It stays in your browser. Nothing is sent without your yes.",
+        "url": "https://paraeus.com/english",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "operatingSystem": "Web",
+        "applicationCategory": "ReferenceApplication",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "SEK" }
+      }
+    </script>
+    <link rel="stylesheet" href="/src/door/door.css" />
+    <link rel="preload" as="image" type="image/avif" media="(max-aspect-ratio: 4/5)" imagesrcset="/door/hero-p-780.avif 780w, /door/hero-p-1290.avif 1290w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="preload" as="image" type="image/avif" media="(min-aspect-ratio: 4/5)" imagesrcset="/door/hero-l-1440.avif 1440w, /door/hero-l-2880.avif 2880w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/newsreader.woff2" crossorigin />
+  </head>
+  <body>
+    <div id="door" class="door">
+      <div class="stage" aria-hidden="true" data-body="/door/body.bin" data-shade="/door/matcap-shade.webp" data-key="/door/matcap-key.webp" data-veins="/door/marble.webp">
+        <img class="stage__plate" alt="" data-src="/door/plate.avif" width="3128" height="1400" decoding="async">
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="/door/hero-p-780.avif 780w, /door/hero-p-1290.avif 1290w" sizes="100vw">
+          <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcset="/door/hero-p-780.webp 780w, /door/hero-p-1290.webp 1290w" sizes="100vw">
+          <source type="image/avif" srcset="/door/hero-l-1440.avif 1440w, /door/hero-l-2880.avif 2880w" sizes="100vw">
+          <img class="stage__poster" alt="" src="/door/hero-l-1440.webp" srcset="/door/hero-l-1440.webp 1440w, /door/hero-l-2880.webp 2880w" sizes="100vw" fetchpriority="high" decoding="sync">
+        </picture>
+        <video class="stage__film" muted loop playsinline preload="none" tabindex="-1" data-wide="/door/film-l.mp4" data-tall="/door/film-p.mp4"></video>
+        <img class="stage__still" alt="" data-wide="/door/still-l.avif" data-tall="/door/still-p.avif" decoding="async">
+        <canvas class="stage__body"></canvas>
+        <div class="stage__glow"></div>
+        <div class="stage__grain"></div>
+        <div class="stage__shade"></div>
+        <div class="ring"></div>
+      </div>
+
+      <header class="top">
+        <a class="top__mark" href="/" aria-label="Paraeus"><img src="/door/mark.svg" alt="" width="24" height="30">Paraeus</a>
+        <nav class="lang" aria-label="Language">
+          <a href="/english" lang="en" aria-current="page" aria-label="English">EN</a><a href="/" lang="sv" hreflang="sv" aria-label="Svenska">SV</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="open" aria-labelledby="paraeus-title">
+          <p class="sr">A figure in white marble seen from behind, from the neck to the hips, in a niche. One vertebra of the lower back, L1, glows green through the stone.</p>
+          <h1 id="paraeus-title"><span>Your record.</span> <span>On your body.</span></h1>
+          <div class="open__under">
+            <p class="open__lead">The hard words, explained where they sit.</p>
+            <a class="button" href="/#/demo">Try it with a made-up record <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+          <div class="turn" hidden role="slider" tabindex="0" aria-label="Turn the body" aria-valuemin="-180" aria-valuemax="180" aria-valuenow="0" aria-valuetext="Its back is to you. The arrow keys turn it, Home turns it back."><svg viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M2.5 9c0-1.7 2.9-3 6.5-3s6.500 1.3 6.500 3-2.9 3-6.500 3" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/><path d="M11.200 9.900 9 12l2.200 2.100" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Drag to turn</span></div>
+        </section>
+
+        <section class="panel panel--word" aria-labelledby="word-title">
+          <picture class="panel__bg">
+            <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="/door/paper-p-780.avif 780w, /door/paper-p-1290.avif 1290w" sizes="100vw">
+            <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcset="/door/paper-p-780.webp 780w, /door/paper-p-1290.webp 1290w" sizes="100vw">
+            <source type="image/avif" srcset="/door/paper-l-1440.avif 1440w, /door/paper-l-2880.avif 2880w" sizes="100vw">
+            <img alt="A printed X-ray report in raking light. The word misstänkt, suspected, is marked in amber." src="/door/paper-l-1440.webp" srcset="/door/paper-l-1440.webp 1440w, /door/paper-l-2880.webp 2880w" sizes="100vw" width="2880" height="1800" loading="lazy" decoding="async">
+          </picture>
+          <div class="panel__text">
+            <p class="eyebrow"><b>Made-up record</b></p>
+            <h2 id="word-title"><span>Written by healthcare.</span> <span>For healthcare.</span></h2>
+          </div>
+        </section>
+
+        <section class="moment" aria-labelledby="moment-title">
+          <div class="moment__hold">
+            <div class="moment__text">
+              <h2 class="sr" id="moment-title">One word, one place</h2>
+              <p class="eyebrow"><b>Made-up record</b><span>X-ray report, 6 May 2025</span></p>
+              <p class="line" lang="sv">DT ländrygg: Lätt sänkt höjd av <button type="button" class="word" data-word="l1" aria-pressed="false" aria-controls="explain">L1</button> <button type="button" class="word" data-word="body" aria-pressed="false" aria-controls="explain">kotkropp</button>, <button type="button" class="word word--careful" data-word="careful" aria-pressed="false" aria-controls="explain">misstänkt</button> osteoporotisk <button type="button" class="word" data-word="fracture" aria-pressed="false" aria-controls="explain">kompressionsfraktur</button>.</p>
+              <p class="line__gloss">In English: CT of the lower back. Slightly reduced height of the L1 vertebral body, suspected osteoporotic compression fracture.</p>
+              <div class="explain" id="explain" aria-live="polite">
+                <p class="explain__hint">Press a word.</p>
+                <dl>
+                <div data-word="l1"><dt lang="sv">L1</dt><dd>The vertebrae of the lower back are counted from the top, L1 to L5. L1 is the top one.<small>From the Paraeus glossary, translated here. Not yet reviewed by healthcare staff.</small></dd></div>
+                <div data-word="body"><dt lang="sv">kotkropp</dt><dd>The load-bearing part of a vertebra.<small>From the Paraeus glossary, translated here. Not yet reviewed by healthcare staff.</small></dd></div>
+                <div data-word="careful" class="is-careful"><dt lang="sv">misstänkt</dt><dd>It means suspected. The clinic is not sure yet. It is not a result.<div class="ask"><span>A question to bring</span>Is it confirmed, ruled out or still uncertain?</div><small>No bone lights up. The word is about how certain something is, not about a place.</small></dd></div>
+                <div data-word="fracture"><dt lang="sv">kompressionsfraktur</dt><dd>A broken bone where a vertebra has been pressed together and become lower.<small>From the Paraeus glossary, translated here. Not yet reviewed by healthcare staff.</small></dd></div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="pile" aria-labelledby="pile-title">
+          <div class="pile__hold">
+            <picture class="pile__still">
+              <source type="image/avif" srcset="/door/pile-1200.avif 1200w, /door/pile-2400.avif 2400w" sizes="100vw">
+              <img alt="A pile of forty sheets of paper on a plinth. Beside it the marble figure stands in its niche, the lower back lit." src="/door/pile-1200.webp" srcset="/door/pile-1200.webp 1200w, /door/pile-2400.webp 2400w" sizes="100vw" width="2400" height="1250" loading="lazy" decoding="async">
+            </picture>
+            <div class="pile__text" id="pile-title">
+              <div class="pile__many"><h2>Forty sheets of paper.</h2><p>This is how healthcare hands over the record.</p></div>
+              <div class="pile__one"><h2>One body.</h2><p>Everything about the back, on the back.</p></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel panel--ask" aria-labelledby="ask-title">
+          <picture class="panel__bg">
+            <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="/door/phone-p-780.avif 780w, /door/phone-p-1290.avif 1290w" sizes="100vw">
+            <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcset="/door/phone-p-780.webp 780w, /door/phone-p-1290.webp 1290w" sizes="100vw">
+            <source type="image/avif" srcset="/door/phone-l-1440.avif 1440w, /door/phone-l-2880.avif 2880w" sizes="100vw">
+            <img alt="A phone in front of the marble figure, which stands out of focus behind it. The screen, in Swedish, shows a body figure seen from behind and under it a card: the word misstänkt from the X-ray report, the question whether it is confirmed, ruled out or still uncertain, and the button My questions." src="/door/phone-l-1440.webp" srcset="/door/phone-l-1440.webp 1440w, /door/phone-l-2880.webp 2880w" sizes="100vw" width="2880" height="1800" loading="lazy" decoding="async">
+          </picture>
+          <div class="panel__text">
+            <h2 id="ask-title">A question to bring.</h2>
+            <p class="panel__lead">Out of “suspected” comes a question for the next visit.</p>
+            <blockquote class="panel__quote">Is it confirmed, ruled out or still uncertain?</blockquote>
+            <p class="panel__note">The screen is simplified from the demo, in Swedish. The record is made up.</p>
+          </div>
+        </section>
+
+        <section class="yours" aria-labelledby="yours-title">
+          <h2 id="yours-title"><span>Your data.</span> <span>Your choices.</span></h2>
+          <p class="yours__lead">Healthcare’s AI is sold to the clinic. Paraeus belongs to the person who is ill.</p>
+          <dl>
+            <div><dt>Stays with you</dt><dd>The record is saved in your browser. No account. Free.</dd></div>
+            <div><dt>You decide</dt><dd>Nothing is sent without your yes.</dd></div>
+            <div><dt>Take it with you</dt><dd>Want to ask ChatGPT or another AI? Paraeus copies the note for you and replaces the personal identity numbers, phone numbers, email addresses and postcodes it finds. You see the copy first and paste it yourself.<small>The copy is not anonymous. Names, dates and places come along, and a number in an unusual form can be left in. Read it through.</small></dd></div>
+          </dl>
+        </section>
+
+        <section class="panel panel--table">
+          <picture class="panel__bg">
+            <source media="(max-aspect-ratio: 4/5)" type="image/avif" srcset="/door/table-p-780.avif 780w, /door/table-p-1290.avif 1290w" sizes="100vw">
+            <source media="(max-aspect-ratio: 4/5)" type="image/webp" srcset="/door/table-p-780.webp 780w, /door/table-p-1290.webp 1290w" sizes="100vw">
+            <source type="image/avif" srcset="/door/table-l-1440.avif 1440w, /door/table-l-2560.avif 2560w" sizes="100vw">
+            <img alt="A white kitchen table on a bright winter morning. A hand holds up a phone that shows Paraeus. On the table are a cup of coffee, reading glasses and an opened envelope. An advent candle bridge and a geranium stand in the window, with snow outside." src="/door/table-l-1440.webp" srcset="/door/table-l-1440.webp 1440w, /door/table-l-2560.webp 2560w" sizes="100vw" width="2560" height="1440" loading="lazy" decoding="async">
+          </picture>
+          <div class="panel__text"><p class="panel__note">The kitchen is a generated picture. The screen is simplified from the demo.</p></div>
+        </section>
+
+        <section class="unknown" aria-labelledby="unknown-title">
+          <h2 id="unknown-title">What we do not know yet.</h2>
+          <dl>
+            <div><dt>About 850</dt><dd>words in the glossary. None is reviewed by healthcare staff yet.</dd></div>
+            <div><dt>Chromium</dt><dd>is the only browser Paraeus has been tried in.</dd></div>
+            <div><dt>An invitation</dt><dd>is needed to load your own record. The demo is open.</dd></div>
+          </dl>
+        </section>
+
+        <section id="prova" class="panel panel--end" aria-labelledby="end-title">
+          <picture class="panel__bg">
+            <source type="image/avif" srcset="/door/macro-1200.avif 1200w, /door/macro-2400.avif 2400w" sizes="100vw">
+            <img alt="The vertebra L1 in verdigris stone, between vertebrae of white marble." src="/door/macro-1200.webp" srcset="/door/macro-1200.webp 1200w, /door/macro-2400.webp 2400w" sizes="100vw" width="2400" height="1500" loading="lazy" decoding="async">
+          </picture>
+          <div class="panel__text">
+            <h2 id="end-title">Start with a made-up record.</h2>
+            <p class="panel__lead">Your own record you copy from 1177, the Swedish patient portal, and paste in. For now that takes an invitation.</p>
+            <div class="end__buttons">
+              <a class="button" href="/#/demo">Try the demo <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="button button--line" href="/en/">Join the list</a>
+              <a class="button button--line" href="https://github.com/Baltsar/paraeus">Read the code</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="foot">
+        <p>The kitchen at the kitchen table is a generated picture. Every other picture is rendered in Blender. The screens in the phones are simplified from the demo.</p>
+        <p>The record on this page is made up. Paraeus explains words, not health. Paraeus is independent of 1177, Inera and the Swedish regions.</p>
+        <p>The figure is MakeHuman, CC0. The skeleton is BodyParts3D, © DBCLS, CC BY-SA 2.1 Japan. Pictures that show the skeleton carry the same licence.</p>
+        <p><a href="https://headless.design/portfolio/paraeus">How Paraeus was built, at headless.design</a></p>
+      </footer>
+
+      <script type="application/json" id="paraeus-scene">{"camera":{"x":0,"y":1.1699999570846558,"z":4.699999809265137},"distance":4.509999809265136,"axisZ":0.05000000074505806,"l1":{"x":0.0005296982126310468,"y":1.1142313480377197,"z":0.10900578647851944},"window":{"x":-4.400000095367432,"y":1.7999999523162842,"z":2,"width":1.5},"jamb":{"x":-0.56,"z":0.46},"stone":[0.89627,0.87962,0.8388],"pile":{"x":-1.3586,"y":0.9473},"glow":{"reach":[0.066,0.05,0.3],"core":1.4,"coreTight":2.2},"shots":{"hero_l":{"x":-0.22,"y":1.18,"width":0.98,"px":[2880,1800]},"hero_p":{"x":0,"y":1.18,"width":0.36,"px":[1290,2200]},"plate":{"x":-0.4,"y":1.05,"width":4.4,"px":[3128,1400]},"pile":{"x":-0.64,"y":1.09,"width":2.3,"px":[2400,1250]},"macro":{"x":0,"y":1.112,"width":0.17,"px":[2400,1500]},"film":{"x":-0.22,"y":1.18,"width":0.98,"px":[1920,1200]}}}</script>
+    </div>
+    <script type="module" src="/src/door/english.ts"></script>
+  </body>
+</html>

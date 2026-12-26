@@ -1,339 +1,337 @@
-/* The door: the story the online build shows a visitor without an invite. Ported
-   from the design canvas's story, its inline styles made classes for the CSP. This file loads in app mode too, and app.css already has a
-   .wrap, a .skip and a .label, so every rule here is scoped to .door or html[data-boot]. */
-@import "./tokens.css";
+/* The door: the page the online build shows a visitor without an invite. Paraeus's own
+   brand: plaster, ink, sinopia, sage, verdigris. Green means "here on the body". Amber
+   means "not certain" and nothing else. One long scene: the stage is fixed behind the
+   text and landing.js moves the camera over it.
+   This file loads in app mode too, and app.css has its own .top, .button and .word, so
+   every rule here is scoped to .door or html[data-boot]. */
 
 /* Which of the two this load shows. With no data-boot at all, as for a reader without
    JavaScript, nothing is hidden, and the empty #root takes no room. */
 html[data-boot="app"] #door { display: none; }
 html[data-boot="door"] #root { display: none; }
 
-/* The ground behind the story and its overscroll, also when boot.js never ran. */
-html:not([data-boot="app"]) body { margin: 0; background: #9a4b33; }
+/* The app's fonts.css loads only with the app, so the door names its two faces itself. */
+@font-face {
+  font-family: "Newsreader";
+  src: url("/fonts/newsreader.woff2") format("woff2");
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Geist";
+  src: url("/fonts/geist.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
 
-.door a { color: #f7f7f2; }
-.door a:hover { color: #dbe7df; }
-/* Plaster reads on sinopia and on ink alike, so one outline serves both grounds. */
-.door a:focus-visible { outline: 2px solid #f7f7f2; outline-offset: 3px; }
+.door {
+  --plaster: #f7f7f2;
+  --plaster-dim: rgba(247, 247, 242, 0.72);
+  --ink: #1e211b;
+  --sinopia: #9a4b33;
+  --sage: #dbe7df;
+  --verdigris: #3f6f5f;
+  --lit: #a5dcc4;      /* verdigris as light, for text and lines on the dark scene */
+  --amber: #e0a13a;
+  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --edge: clamp(20px, 4.2vw, 72px);
+  color-scheme: dark;
+}
 
-.door .page {
-  --ground: #9a4b33;
-  --h: min(100svh, 900px);
-  background: var(--ground);
-  color: #f7f7f2;
-  font-family: "Atkinson Hyperlegible Next", system-ui, sans-serif;
-  transition: background-color .9s ease;
+.door *, .door *::before, .door *::after { box-sizing: border-box; }
+html:not([data-boot="app"]) { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+/* The ground behind the page and its overscroll, also when boot.js never ran. */
+html:not([data-boot="app"]) body { margin: 0; background: #262320; overflow-x: hidden; }
+.door {
+  color: var(--plaster);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
 }
-.door .page.ink { --ground: #1e211b; }
+.door a { color: inherit; }
+.door :focus-visible { outline: 2px solid var(--plaster); outline-offset: 3px; border-radius: 2px; }
+.door .sr { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-.door .wrap { position: relative; }
-.door .stage { position: sticky; top: 0; height: var(--h); overflow: hidden; }
-.door .fig {
-  position: absolute;
-  left: 50%;
-  top: 7%;
-  height: 118%;
-  aspect-ratio: 900 / 1600;
-  transform: translateX(-50%);
-  transition: opacity .6s ease, top .8s ease, height .8s ease;
+/* ---------- the stage ---------- */
+.door .stage { position: fixed; inset: 0; overflow: hidden; background: #262320; z-index: 0; }
+.door .stage > *, .door .stage picture > img { position: absolute; top: 0; left: 0; }
+/* The picture fills the stage, so the poster has a size before any script runs. */
+.door .stage > picture { width: 100%; height: 100%; }
+.door .stage__poster, .door .stage__still { width: 100%; height: 100%; object-fit: cover; object-position: 80% 50%; }
+@media (max-aspect-ratio: 4/5) {
+  .door .stage__poster, .door .stage__still { object-position: 50% 50%; }
 }
-/* After the promises the figure settles into the app's arch, whole. */
-.door .fig[data-change="view"] { top: 6%; height: 88%; }
-/* On the last screen the arch is light under light words, so on a narrower window it makes
-   room for them instead of lying under them. */
-@media (max-width: 1199px) {
-  .door .page.ink .fig[data-change="view"] { top: 20px; height: calc(100% - 240px); }
+/* Once page.js drives the camera, every picture is placed by a transform. */
+.door .stage.is-driven img { width: 1000px; height: auto; object-fit: fill; transform-origin: 0 0; will-change: transform; max-width: none; }
+.door .stage__plate, .door .stage__still { opacity: 0; }
+/* The film lies on the opening still's pixels and is moved by the camera like a picture. */
+.door .stage__film { width: 1000px; height: auto; max-width: none; transform-origin: 0 0; will-change: transform; opacity: 0; transition: opacity 0.6s ease; pointer-events: none; }
+.door .stage.has-film .stage__film { opacity: 1; }
+.door .stage__body { width: 100%; height: 100%; opacity: 0; transition: opacity 0.7s ease; }
+.door .stage.is-live .stage__body { opacity: 1; }
+.door .stage.is-live .stage__plate { opacity: 1; }
+.door .stage__poster { transition: opacity 0.5s ease 0.5s; }
+.door .stage.is-live .stage__poster { opacity: 0; }
+.door .stage__glow {
+  width: 2px; height: 2px; border-radius: 50%; opacity: 0; pointer-events: none; mix-blend-mode: screen;
+  background: radial-gradient(closest-side, rgba(150, 232, 196, 0.95), rgba(70, 190, 140, 0.55) 38%, rgba(40, 150, 110, 0) 100%);
+  transform-origin: 50% 50%;
 }
-@media (max-width: 759px) {
-  .door .page.ink .fig[data-change="view"] { top: 16px; height: calc(100% - 390px); }
+/* Film grain over stills and live body alike, so the hand-over does not show in the texture. */
+.door .stage__grain {
+  inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='.6 .6 .6 0 -.4 .6 .6 .6 0 -.4 .6 .6 .6 0 -.4 0 0 0 0 1'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
 }
-.door .imgs { position: absolute; inset: 0; transition: opacity .8s ease; }
-.door .still { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; }
-.door .still.on { opacity: 1; }
-/* The hip bones over still 12, inside .imgs so a phone's fade takes them with the legs; then
-   the app's body view in place of the figure. */
-.door .bone { position: absolute; inset: 0; width: 100%; height: 100%; }
-/* The view is placed by tools/door/view.mjs, where its body covers still 12's. */
-.door .atlas { position: absolute; left: 2.53%; top: -1.83%; width: 94.72%; height: auto; }
-.door .bone, .door .atlas { opacity: 0; transition: opacity .8s ease; }
-.door .fig[data-change="bone"] .bone { opacity: 1; }
-.door .fig[data-change="view"] .imgs { opacity: 0; }
-.door .fig[data-change="view"] .atlas { opacity: 1; }
-.door .layer { position: relative; margin-top: calc(-1 * var(--h)); }
+/* Shade for the text to stand on. --p is how far the scene has moved from the opening (0) to the moment (1). */
+.door .stage__shade {
+  inset: 0; width: 100%; height: 100%; pointer-events: none;
+  background:
+    linear-gradient(to top, rgba(24, 22, 19, 0.62), rgba(24, 22, 19, 0) 46%),
+    linear-gradient(to right, rgba(24, 22, 19, calc(0.78 * var(--p, 0))), rgba(24, 22, 19, calc(0.5 * var(--p, 0))) 34%, rgba(24, 22, 19, 0) 60%);
+}
 
-/* One screen: three corners on a two-column grid. */
-.door .screen {
-  box-sizing: border-box;
-  min-height: var(--h);
-  padding: 28px 40px 36px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  grid-template-rows: auto 1fr auto;
-  column-gap: 24px;
-  row-gap: 24px;
+/* The ring that marks a place. Verdigris for a place, amber for "not certain". */
+.door .ring {
+  width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; pointer-events: none;
+  border: 1.5px solid var(--lit); opacity: 0;
+  transition: opacity 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+  box-shadow: 0 0 0 1px rgba(20, 30, 26, 0.25);
 }
-/* s4 is long, so the figure has room to turn while it scrolls. */
-.door .screen.turn { min-height: min(260svh, 2200px); }
-/* The view screen is long too, so the bone and the view each get a stretch of scroll. */
-.door .screen.view { min-height: min(240svh, 2000px); }
-.door .tl { grid-column: 1; grid-row: 1; max-width: 380px; }
-.door .br { grid-column: 2; grid-row: 3; justify-self: end; width: fit-content; max-width: min(440px, 100%); }
-.door .bl { grid-column: 1; grid-row: 3; align-self: end; max-width: 380px; }
-/* Text sits on a box of the ground colour, so a note or tag it scrolls past slides under it instead of tangling with it. */
-.door .tl, .door .bl { width: fit-content; }
-.door .tl, .door .br, .door .bl { background: var(--ground); transition: background-color .9s ease; }
-.door .br, .door .bl { padding-top: 8px; }
+.door .ring.is-on { opacity: 0.9; }
+.door .ring.is-careful { border-color: var(--amber); border-style: dashed; opacity: 1; }
 
-/* What the canvas wrote inline. */
-.door .stack { display: flex; flex-direction: column; }
-.door .g10 { gap: 10px; }
-.door .g12 { gap: 12px; }
-.door .g18 { gap: 18px; }
-.door .g48 { gap: 48px; }
-.door .pad8 { padding: 8px 0; }
-.door .pad12 { padding: 12px 0; }
-.door .start { align-items: flex-start; }
+/* ---------- top ---------- */
+.door .top {
+  position: absolute; z-index: 3; top: 0; left: 0; right: 0;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: clamp(16px, 2.2vw, 28px) var(--edge);
+  font-size: 0.875rem;
+}
+.door .top__mark { display: inline-flex; align-items: center; gap: 10px; font-family: var(--serif); font-size: 1.375rem; letter-spacing: -0.01em; text-decoration: none; }
+.door .top__mark img { width: 24px; height: 30px; }
+/* Two languages, both always in sight: the one you are reading is the filled one. */
+.door .lang { display: inline-flex; padding: 3px; border-radius: 999px; background: rgba(24, 22, 19, 0.34); box-shadow: inset 0 0 0 1px rgba(247, 247, 242, 0.26); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+.door .lang a { min-width: 44px; padding: 9px 12px; border-radius: 999px; text-align: center; text-decoration: none; font-size: 0.8125rem; font-weight: 500; letter-spacing: 0.06em; line-height: 1; color: var(--plaster); }
+.door .lang a:hover { background: rgba(247, 247, 242, 0.14); }
+.door .lang a[aria-current] { background: var(--plaster); color: var(--ink); }
 
-.door .big { margin: 0; font-weight: 400; font-size: clamp(44px, 5.4vw, 72px); line-height: .95; letter-spacing: -.045em; }
-.door .huge { margin: 0; font-weight: 400; font-size: clamp(48px, 6.4vw, 88px); line-height: .94; letter-spacing: -.05em; }
-.door .mid { margin: 0; font-weight: 400; font-size: clamp(26px, 2.6vw, 34px); line-height: 1.1; letter-spacing: -.03em; }
-.door .mono {
-  margin: 0;
-  font-family: "Geist Mono", ui-monospace, monospace;
-  font-weight: 500;
-  font-size: 12px;
-  line-height: 1.4;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  color: #edefe7;
-}
-.door .small { margin: 0; font-size: 16px; line-height: 1.45; color: #edefe7; }
-.door .mark { display: flex; align-items: center; gap: 10px; }
-.door .name { font-family: "Newsreader", Georgia, serif; font-size: 22px; }
-.door .sq { display: inline-block; width: 9px; height: 9px; background: #dbe7df; flex: none; }
-.door .flag { display: flex; align-items: center; gap: 10px; }
+.door main { position: relative; z-index: 1; touch-action: pan-y; }
+.door main.can-turn { cursor: grab; }
+.door main.is-turning { cursor: grabbing; user-select: none; -webkit-user-select: none; }
 
-/* The first screen says in one line what Paraeus does, under the heading. */
-.door .screen .lead { max-width: 30ch; font-size: 22px; line-height: 1.35; }
+/* ---------- the opening ---------- */
+.door .open {
+  min-height: 100vh; min-height: 100svh;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 96px var(--edge) clamp(28px, 5vh, 64px);
+}
+.door .open h1 {
+  margin: 0; font-family: var(--serif); font-weight: 380;
+  font-size: clamp(3.1rem, 9.6vw, 10.75rem); line-height: 0.9; letter-spacing: -0.04em;
+  text-wrap: balance;
+}
+.door .open h1 span { display: block; }
+.door .open__under {
+  margin-top: clamp(20px, 3.2vh, 40px);
+  display: flex; flex-wrap: wrap; align-items: center; gap: 18px 36px;
+}
+.door .open__lead { text-wrap: balance; margin: 0; max-width: 24ch; font-size: clamp(1.05rem, 1.35vw, 1.3rem); line-height: 1.35; color: var(--plaster); }
+.door .button {
+  display: inline-flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 26px;
+  border-radius: 999px; background: var(--plaster); color: var(--ink);
+  font-weight: 520; font-size: 1rem; text-decoration: none; white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+.door .button:hover { background: #fff; }
+.door .button:active { transform: scale(0.98); }
+.door .button svg { width: 16px; height: 16px; flex: none; }
 
-/* The tags and notes drawn over the figure. Motion shows them; their text is also in each screen's .sr list. */
-.door .tags { position: absolute; inset: 0; opacity: 0; transition: opacity .5s ease; }
-.door .tags.on { opacity: 1; }
-.door .tag {
-  position: absolute;
-  margin: 0;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  padding: 6px 10px;
-  background: var(--ground);
-  font-size: clamp(17px, 1.7vw, 22px);
-  line-height: 1.2;
-  transform: translateY(10px);
-  transition: transform .5s ease, background-color .9s ease;
+/* The handle for turning the figure with keys. Shown once the live body has taken over. */
+.door .turn {
+  position: absolute; z-index: 3; right: var(--edge); bottom: clamp(28px, 5vh, 64px);
+  display: inline-flex; align-items: center; gap: 10px; padding: 8px 14px; border-radius: 999px;
+  border: 1px solid rgba(247, 247, 242, 0.34); color: var(--plaster-dim); font-size: 0.8125rem;
+  background: rgba(24, 22, 19, 0.28); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  opacity: 0; transition: opacity 0.6s ease 0.9s; cursor: ew-resize; touch-action: none;
 }
-.door .tags.on .tag { transform: none; }
-.door .tag.l { right: calc(50% + 230px); }
-.door .tag.r { left: calc(50% + 230px); }
-.door .tag.t1 { top: 26%; }
-.door .tag.t2 { top: 38%; }
-.door .tag.t3 { top: 50%; }
-.door .tag.t4 { top: 62%; }
+.door .turn.is-on { opacity: 1; }
+.door.is-covered .turn { opacity: 0; pointer-events: none; transition-delay: 0s; }
+.door .turn svg { width: 18px; height: 18px; }
 
-.door .note { position: absolute; width: 0; height: 0; opacity: 0; transition: opacity .45s ease; }
-.door .note.on { opacity: 1; }
-/* The left hip, as a share of the figure box: on the back view (note A) and on the front view (note B). */
-.door .note.west { left: 42.6%; top: 47.5%; }
-.door .note.east { left: 57.4%; top: 47.4%; }
-.door .pin { position: absolute; left: -6px; top: -6px; width: 12px; height: 12px; background: #dbe7df; }
-.door .line { position: absolute; top: 0; height: 1px; width: 110px; background: #edefe7; }
-.door .note.east .line { left: 12px; }
-.door .note.west .line { right: 12px; }
-.door .label {
-  position: absolute;
-  top: 0;
-  transform: translateY(-50%);
-  box-sizing: border-box;
-  width: max-content;
-  max-width: 300px;
-  padding: 10px 12px;
-  background: var(--ground);
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
+/* ---------- the moment ---------- */
+.door .moment { min-height: 170vh; min-height: 170svh; }
+.door .moment__hold {
+  position: sticky; top: 0; min-height: 100vh; min-height: 100svh;
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 88px var(--edge) clamp(28px, 5vh, 64px);
 }
-.door .note.east .label { left: 128px; }
-.door .note.west .label { right: 128px; }
-.door .rec { margin: 0; font-family: "Newsreader", Georgia, serif; font-size: 20px; line-height: 1.3; }
-.door .note.east .rec { font-size: 16px; }
-.door .word { text-decoration: underline dotted #dbe7df; text-decoration-thickness: 2px; text-underline-offset: 5px; }
-.door .mean { margin: 0; font-weight: 700; font-size: 24px; line-height: 1.2; }
-.door .sel .word, .door .sel .hl { background: #dbe7df; color: #1e211b; text-decoration: none; }
-.door .m2 { display: none; }
-.door .sel .m1 { display: none; }
-.door .sel .m2 { display: inline; }
+.door .moment__text { width: min(47vw, 660px); }
+.door .eyebrow {
+  margin: 0 0 clamp(16px, 2.4vh, 28px); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--plaster-dim); display: flex; gap: 10px; flex-wrap: wrap;
+}
+.door .eyebrow b { font-weight: 500; color: var(--plaster); }
+.door .line {
+  margin: 0; font-family: var(--serif); font-weight: 380;
+  font-size: clamp(1.55rem, 2.75vw, 2.9rem); line-height: 1.26; letter-spacing: -0.015em;
+}
+.door .word {
+  font: inherit; letter-spacing: inherit; color: inherit; background: none; border: 0; padding: 0 0.04em; margin: 0 -0.04em;
+  cursor: pointer; border-radius: 3px;
+  text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 0.2em;
+  text-decoration-color: rgba(165, 220, 196, 0.55);
+  transition: color 0.25s ease, text-decoration-color 0.25s ease, background-color 0.25s ease;
+}
+.door .word:hover { text-decoration-color: var(--lit); }
+.door .word[aria-pressed="true"] { color: var(--lit); text-decoration-color: var(--lit); }
+.door .word--careful { text-decoration: none; background: linear-gradient(to top, rgba(224, 161, 58, 0.5) 0.34em, transparent 0.34em); }
+.door .word--careful:hover { background: linear-gradient(to top, rgba(224, 161, 58, 0.72) 0.34em, transparent 0.34em); }
+.door .word--careful[aria-pressed="true"] { color: var(--amber); background: linear-gradient(to top, rgba(224, 161, 58, 0.3) 0.34em, transparent 0.34em); }
+.door .line__gloss { margin: 14px 0 0; font-size: 0.9375rem; color: var(--plaster-dim); max-width: 46ch; }
 
-/* The east note is the answer, so it looks like the app's own explanation card: the
-   record line on plaster, the word marked as the app marks it, and the glossary's
-   words in the app's sage block with the line the app shows under them. */
-.door .note.east .pin {
-  left: -8px;
-  top: -8px;
-  width: 16px;
-  height: 16px;
-  border-radius: 50%;
-  background: #f7f7f2;
-  box-shadow: 0 0 0 6px rgba(247, 247, 242, .28), 0 0 24px 6px rgba(247, 247, 242, .55);
-}
-.door .note.east.on .pin { animation: door-pulse 1.2s ease-out .3s 1; }
-@keyframes door-pulse {
-  40% { box-shadow: 0 0 0 14px rgba(247, 247, 242, .16), 0 0 40px 14px rgba(247, 247, 242, .5); }
-}
-.door .note.east .line { height: 2px; margin-top: -1px; background: #f7f7f2; }
-.door .note.east .label {
-  max-width: 320px;
-  padding: 16px 18px 14px;
-  gap: 10px;
-  background: #f7f7f2;
-  color: #1e211b;
-  border-radius: 12px;
-  box-shadow: 0 18px 48px rgba(30, 33, 27, .38);
-}
-.door .note.east .rec { font-size: 18px; }
-.door .note.east .word {
-  padding: 0 2px;
-  border-radius: 3px;
-  background: #dbe7df;
-  text-decoration: underline dotted #2f5c4d;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 4px;
-}
-.door .card { display: grid; gap: 4px; padding: 12px 14px; background: #dbe7df; border-radius: 10px; }
-.door .note.east .mean { font-size: 22px; }
-.door .src { margin: 0; font-size: 13px; line-height: 1.4; color: #565b50; }
+.door .explain { margin-top: clamp(22px, 3.6vh, 44px); min-height: 9.5em; max-width: 34em; }
+.door .explain__hint { margin: 0; color: var(--plaster-dim); display: flex; align-items: center; gap: 10px; }
+.door .explain__hint::before { content: ""; width: 28px; height: 1px; background: currentColor; }
+/* Without JavaScript every explanation is simply there to read. With it, one at a time. */
+.door .explain dl { margin: 0; display: grid; gap: 18px; }
+.door .explain dt { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--lit); margin-bottom: 6px; }
+.door .explain dd { margin: 0; font-size: clamp(1.15rem, 1.6vw, 1.6rem); line-height: 1.35; }
+.door .explain dd small { display: block; margin-top: 10px; font-size: 0.8125rem; line-height: 1.4; color: var(--plaster-dim); }
+.door .explain .is-careful dt { color: var(--amber); }
+.door .explain .ask { margin-top: 14px; font-size: 0.8em; padding-left: 14px; border-left: 1.5px solid var(--amber); }
+.door .explain .ask span { display: block; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--plaster-dim); margin-bottom: 4px; }
+.door.is-js .explain dl > div { display: none; }
+.door.is-js .explain dl > div.is-on { display: block; animation: door-settle 0.5s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.door.is-js .explain.has-word .explain__hint { display: none; }
+.door:not(.is-js) .explain__hint { display: none; }
+@keyframes door-settle { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
 
-.door .skip { color: #edefe7; text-underline-offset: 4px; }
-/* The sticky heading lives in rows 1-2 only, so it stops above the bottom-left text instead of sliding over it. */
-.door .hold { grid-column: 1; grid-row: 1 / 3; }
-.door .sticky { position: sticky; top: 28px; align-self: start; }
-.door .cta {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 56px;
-  padding: 0 26px;
-  background: #f7f7f2;
-  color: #1e211b;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 18px;
+/* ---------- full pictures: the word, the question, the end ---------- */
+.door .panel {
+  position: relative; z-index: 2; min-height: 100vh; min-height: 100svh; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end;
+  padding: 96px var(--edge) clamp(28px, 6vh, 72px); background: #2a2622;
 }
-.door .cta:hover { background: #dbe7df; color: #1e211b; }
+.door .panel__bg { position: absolute; inset: 0; }
+.door .panel__bg img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.door .panel::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to top, rgba(24, 22, 19, 0.7), rgba(24, 22, 19, 0) 52%);
+}
+.door .panel__text { position: relative; z-index: 1; max-width: 900px; }
+.door .panel h2, .door .pile h2 {
+  margin: 0; font-family: var(--serif); font-weight: 380; text-wrap: balance;
+  font-size: clamp(2.5rem, 6.4vw, 7rem); line-height: 0.95; letter-spacing: -0.035em;
+}
+.door .panel h2 span { display: block; }
+.door .panel__lead { margin: clamp(14px, 2vh, 24px) 0 0; font-size: clamp(1.05rem, 1.35vw, 1.3rem); max-width: 30ch; }
+.door .panel__quote {
+  margin: clamp(18px, 3vh, 32px) 0 0; padding-left: 18px; border-left: 2px solid var(--amber); max-width: 22ch;
+  font-family: var(--serif); font-size: clamp(1.5rem, 2.6vw, 2.6rem); line-height: 1.15; letter-spacing: -0.015em;
+}
+.door .panel--ask .panel__text { max-width: min(900px, 40vw); }
+.door .panel__note { margin: 18px 0 0; font-size: 0.8125rem; color: var(--plaster-dim); }
+.door .panel--ask::after { background: linear-gradient(to right, rgba(24, 22, 19, 0.72), rgba(24, 22, 19, 0) 62%), linear-gradient(to top, rgba(24, 22, 19, 0.5), rgba(24, 22, 19, 0) 40%); }
+/* A bright picture: the note is ink on a pale slip, with no shade under the picture. */
+.door .panel--table::after { background: none; }
+.door .panel--table .panel__note { margin: 0; display: inline-block; padding: 6px 10px; border-radius: 4px; background: rgba(247, 247, 242, 0.78); color: rgba(30, 33, 27, 0.86); }
+.door .panel--end::after { background: linear-gradient(to top, rgba(24, 22, 19, 0.82), rgba(24, 22, 19, 0.1) 60%); }
+.door .end__buttons { margin-top: clamp(22px, 4vh, 44px); display: flex; flex-wrap: wrap; gap: 12px; }
+.door .button--line { background: transparent; color: var(--plaster); border: 1px solid rgba(247, 247, 242, 0.5); }
+.door .button--line:hover { background: rgba(247, 247, 242, 0.12); }
 
+/* ---------- forty papers, one body: the stage again ---------- */
+.door .pile { position: relative; min-height: 260vh; min-height: 260svh; }
+.door .pile__hold {
+  position: sticky; top: 0; min-height: 100vh; min-height: 100svh; overflow: hidden;
+  display: flex; flex-direction: column; justify-content: flex-end; padding: 96px var(--edge) clamp(28px, 6vh, 72px);
+}
+/* Where the live body cannot be drawn, the same scene as one still. */
+.door .pile__still { position: absolute; inset: 0; }
+.door .pile__still img { width: 100%; height: 100%; object-fit: cover; object-position: 30% 50%; display: block; }
+.door .pile__still::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(24, 22, 19, 0.75), rgba(24, 22, 19, 0) 55%); }
+.door.is-live .pile__still { display: none; }
+.door .pile__text { position: relative; display: grid; }
+.door .pile__text > div { grid-area: 1 / 1; align-self: end; transition: opacity 0.45s ease; }
+.door .pile__text p { margin: clamp(12px, 2vh, 22px) 0 0; font-size: clamp(1.05rem, 1.35vw, 1.3rem); max-width: 30ch; }
+.door.is-js .pile__one { opacity: 0; }
+.door.is-js .pile.is-one .pile__one { opacity: 1; }
+.door.is-js .pile.is-one .pile__many { opacity: 0; }
+.door:not(.is-js) .pile__text { gap: 28px; }
+.door:not(.is-js) .pile__text > div { grid-area: auto; }
+
+/* ---------- yours: sinopia, nothing but the promise ---------- */
+.door .yours { position: relative; z-index: 2; background: var(--sinopia); color: var(--plaster); padding: clamp(72px, 14vh, 160px) var(--edge); }
+.door .yours h2 { margin: 0; font-family: var(--serif); font-weight: 380; font-size: clamp(2.5rem, 6.4vw, 7rem); line-height: 0.95; letter-spacing: -0.035em; }
+.door .yours h2 span { display: block; }
+.door .yours__lead { margin: clamp(20px, 3.4vh, 36px) 0 clamp(36px, 7vh, 88px); max-width: 26ch; font-size: clamp(1.25rem, 2.1vw, 2.1rem); line-height: 1.25; text-wrap: balance; }
+.door .yours dl { margin: 0; }
+.door .yours dl > div {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px 40px; align-items: baseline;
+  padding: clamp(20px, 3.4vh, 36px) 0; border-top: 1px solid rgba(247, 247, 242, 0.42);
+}
+.door .yours dl > div:last-child { border-bottom: 1px solid rgba(247, 247, 242, 0.42); }
+.door .yours dt { font-family: var(--serif); font-size: clamp(1.9rem, 3.8vw, 3.75rem); line-height: 1; letter-spacing: -0.03em; }
+.door .yours dd { margin: 0; font-size: clamp(1.1rem, 1.7vw, 1.6rem); line-height: 1.32; max-width: 34ch; text-wrap: pretty; }
+.door .yours dd small { display: block; margin-top: 14px; font-size: 0.9375rem; line-height: 1.4; }
+
+/* ---------- what we do not know yet: said as large as the rest ---------- */
+.door .unknown { position: relative; z-index: 2; background: var(--plaster); color: var(--ink); padding: clamp(72px, 14vh, 160px) var(--edge); }
+.door .unknown h2 { margin: 0 0 clamp(36px, 7vh, 88px); font-family: var(--serif); font-weight: 380; font-size: clamp(2.5rem, 6.4vw, 7rem); line-height: 0.95; letter-spacing: -0.035em; }
+.door .unknown dl { margin: 0; }
+.door .unknown dl > div {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 12px 40px; align-items: baseline;
+  padding: clamp(20px, 3.4vh, 36px) 0; border-top: 1px solid rgba(30, 33, 27, 0.28);
+}
+.door .unknown dl > div:last-child { border-bottom: 1px solid rgba(30, 33, 27, 0.28); }
+.door .unknown dt { font-family: var(--serif); font-size: clamp(2rem, 4.4vw, 4.5rem); line-height: 1; letter-spacing: -0.03em; }
+.door .unknown dd { margin: 0; font-size: clamp(1.15rem, 1.9vw, 1.9rem); line-height: 1.3; max-width: 30ch; text-wrap: pretty; }
+.door .unknown :focus-visible, .door .yours :focus-visible { outline-color: currentColor; }
+
+/* ---------- foot ---------- */
 .door .foot {
-  box-sizing: border-box;
-  padding: 56px 40px 32px;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  column-gap: 24px;
-  row-gap: 28px;
-  border-top: 1px solid rgba(247, 247, 242, .22);
+  position: relative; z-index: 2; background: var(--ink); color: var(--plaster-dim);
+  padding: clamp(36px, 6vh, 72px) var(--edge); font-size: 0.875rem; line-height: 1.55;
+  display: grid; gap: 10px 48px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
 }
-.door .why { display: flex; flex-direction: column; gap: 10px; max-width: 460px; }
-.door .tale { margin: 0; font-family: "Newsreader", Georgia, serif; font-size: 19px; line-height: 1.4; }
-.door .links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; padding: 0; list-style: none; font-size: 16px; line-height: 1.45; }
-.door .credit { grid-column: 1 / -1; margin: 0; align-self: end; justify-self: end; max-width: 380px; font-size: 12px; line-height: 1.5; color: #edefe7; }
-/* The mark says where the code will be; it is no link and must not look like a button. */
-.door .gh { display: flex; align-items: center; gap: 10px; }
-.door .gh img { flex: none; }
+.door .foot p { margin: 0; max-width: 52ch; }
+.door .foot a { color: var(--plaster); text-underline-offset: 0.2em; }
 
-/* For people who already use AI: what they get, in two columns on a wide screen. */
-.door .ai { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 14px; }
-.door .ai .lead { margin: 0; font-family: "Newsreader", Georgia, serif; font-size: 26px; line-height: 1.25; }
-.door .ai ul { margin: 0; padding: 0 0 0 18px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; font-size: 16px; line-height: 1.45; color: #edefe7; }
-.door .ai strong { color: #f7f7f2; }
-
-/* Vägen framåt: three columns of what works now, what comes soon and what comes later. */
-.door .road { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 18px; }
-.door .road .cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-.door .road .col { display: flex; flex-direction: column; gap: 12px; }
-.door .road ul { margin: 0; padding: 0 0 0 18px; display: grid; gap: 10px; font-size: 16px; line-height: 1.45; color: #edefe7; }
-
-/* Så är det byggt: where the journal goes, drawn on the ink ground and stamped unfinished. */
-/* It sits in the first column, with "Bygg med oss" beside it; on a phone it is one column anyway. */
-.door .built {
-  box-sizing: border-box;
-  max-width: 560px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  padding: 28px 24px 24px;
-  background: #1e211b;
-  border: 1px solid rgba(247, 247, 242, .22);
-  border-radius: 12px;
-}
-.door .stamp {
-  align-self: flex-start;
-  margin: 0;
-  padding: 6px 10px;
-  border: 1.5px solid #dbe7df;
-  border-radius: 4px;
-  font-family: "Geist Mono", ui-monospace, monospace;
-  font-weight: 500;
-  font-size: 13px;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: #dbe7df;
-  transform: rotate(-2deg);
-}
-.door .built svg { width: 100%; max-width: 460px; height: auto; }
-.door .built text { fill: #f7f7f2; font-size: 16px; }
-.door .built .b-head { font-size: 17px; font-weight: 700; }
-.door .built .b-chip { fill: #dbe7df; }
-.door .built .b-chip-t { fill: #1e211b; text-anchor: middle; }
-.door .built .b-note { font-size: 15px; fill: #edefe7; }
-.door .built .b-small { font-size: 15px; fill: #c9cdbf; }
-.door .built .b-yes { fill: #dbe7df; font-weight: 700; text-anchor: end; }
-.door .built .b-box, .door .built .b-route { fill: none; stroke: rgba(247, 247, 242, .5); stroke-width: 1.5; }
-.door .built .b-arrow { fill: none; stroke: #dbe7df; stroke-width: 2; }
-.door .built .b-tip { fill: #dbe7df; }
-.door .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-
-/* Below 1000 px the side labels no longer fit beside the figure, so notes sit above their pin and tags hug the edges. */
-@media (max-width: 999px) {
-  .door .tag { max-width: 78vw; }
-  .door .tag.l { right: auto; left: 16px; }
-  .door .tag.r { left: auto; right: 16px; }
-  .door .note.east .line, .door .note.west .line { left: 0; right: auto; top: -40px; width: 1px; height: 28px; }
-  .door .note.east .line { left: -1px; width: 2px; margin-top: 0; }
-  .door .note.east .label, .door .note.west .label { left: 0; right: auto; top: auto; bottom: 44px; transform: translateX(-50%); max-width: 80vw; }
-  /* The hip sits right of the window's middle on a phone, so the card leans left of its pin to stay inside the window. */
-  .door .note.east .label { transform: translateX(-62%); max-width: min(320px, calc(100vw - 32px)); }
-}
-
-@media (max-width: 759px) {
-  .door .screen { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr auto auto; padding: 20px 20px 28px; }
-  .door .tl { grid-column: 1; grid-row: 1; }
-  .door .br { grid-column: 1; grid-row: 3; width: auto; max-width: 88%; }
-  .door .bl { grid-column: 1; grid-row: 4; justify-self: start; }
-  .door .fig { top: 15%; height: 104%; }
-  .door .imgs { -webkit-mask-image: linear-gradient(#000 58%, transparent 76%); mask-image: linear-gradient(#000 58%, transparent 76%); }
-  .door .page.ink .fig, .door .fig[data-change="view"] { top: 5%; height: 70%; }
-  .door .page.ink .imgs { -webkit-mask-image: linear-gradient(#000 48%, transparent 66%); mask-image: linear-gradient(#000 48%, transparent 66%); }
-  .door .final { grid-template-rows: 1fr auto auto auto; }
-  .door .final .tl { grid-row: 2; }
-  .door .final .br { grid-row: 3; }
-  .door .final .bl { grid-row: 4; }
-  .door .foot { grid-template-columns: minmax(0, 1fr); padding: 40px 20px 24px; }
-  .door .road .cols { grid-template-columns: minmax(0, 1fr); gap: 22px; }
-  .door .ai ul { grid-template-columns: minmax(0, 1fr); }
-  .door .screen .lead { font-size: 16px; line-height: 1.45; }
-  .door .built { padding: 20px 12px 18px; }
-  .door .credit { justify-self: start; }
+/* ---------- phone: its own composition, the figure above, the words below ---------- */
+@media (max-aspect-ratio: 4/5) {
+  .door .stage__shade {
+    background:
+      linear-gradient(to top, rgba(24, 22, 19, 0.9), rgba(24, 22, 19, 0.72) calc(22% + 30% * var(--p, 0)), rgba(24, 22, 19, 0) calc(44% + 26% * var(--p, 0))),
+      linear-gradient(to bottom, rgba(24, 22, 19, 0.42), rgba(24, 22, 19, 0) 16%);
+  }
+  .door .open h1 { font-size: clamp(2.9rem, 14.6vw, 5.5rem); line-height: 0.92; }
+  .door .open__under { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .door .open__lead { max-width: 22ch; font-size: 1.0625rem; }
+  .door .button { width: 100%; max-width: 460px; justify-content: space-between; }
+  .door .turn { display: none; }
+  /* A tall screen holds the pile or the body, not both: the still moves from one to the other. */
+  .door .pile__still img { object-position: 9% 50%; }
+  .door .pile.is-one .pile__still img { object-position: 87% 50%; }
+  .door .panel--ask { justify-content: flex-end; }
+  .door .panel--ask .panel__text { max-width: none; }
+  .door .panel--ask::after { background: linear-gradient(to top, rgba(24, 22, 19, 0.9), rgba(24, 22, 19, 0.55) 34%, rgba(24, 22, 19, 0) 62%); }
+  .door .unknown dl > div, .door .yours dl > div { grid-template-columns: 1fr; }
+  .door .end__buttons { flex-direction: column; }
+  .door .end__buttons .button { width: 100%; max-width: 460px; justify-content: space-between; }
+  .door .end__buttons .button--line { justify-content: center; }
+  .door .moment__hold { justify-content: flex-end; padding-top: 64px; }
+  .door .moment__text { width: 100%; }
+  .door .line { font-size: clamp(1.4rem, 6.3vw, 2rem); line-height: 1.24; }
+  .door .line__gloss { font-size: 0.875rem; margin-top: 10px; }
+  .door .eyebrow { margin-bottom: 12px; }
+  .door .explain { margin-top: 18px; min-height: 11.5em; }
+  .door .explain dd { font-size: 1.0625rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .door .page, .door .fig, .door .tags, .door .tag, .door .note { transition: none; }
-  .door .imgs, .door .bone, .door .atlas { transition: none; }
-  .door .note.east.on .pin { animation: none; }
+  .door *, .door *::before, .door *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }

@@ -9,8 +9,8 @@
 
 import { pathToFileURL } from "node:url";
 
-// The door's own pages and stills.
-export const DOOR_PATHS = ["/", "/forsta-din-journal", "/door/stills/12.webp", "/door/bone.webp", "/door/atlas.webp"];
+// The door's own pages and the files its scene starts from.
+export const DOOR_PATHS = ["/", "/english", "/forsta-din-journal", "/door/hero-l-1440.webp", "/door/plate.avif", "/door/body.bin"];
 
 // The old holding pages, served by their own project and proxied here.
 export const PROXIED_PAGES = ["/vantelista", "/integritet", "/tack", "/en/", "/es/", "/ar/"];

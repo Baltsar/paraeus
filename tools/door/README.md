@@ -1,9 +1,15 @@
 # The door's images
 
-The door (`apps/web/index.html`) and the one-pager (`apps/web/forsta-din-journal.html`)
-show a plaster figure in 13 stills, from the back (00) to the front (12). The share image
-is still 12 with the door's first line. None of this runs in the app or in CI: the outputs
-are committed, and the tools here are for the next change to the figure.
+The one-pager (`apps/web/forsta-din-journal.html`) shows a plaster figure from the front,
+still 12 of a turn in 13 stills, from the back (00) to the front (12). The first door showed
+the whole turn. None of this runs in the app or in CI: the outputs are committed, and the
+tools here are for the next change to the figure.
+
+The door of today (`apps/web/index.html`, `apps/web/english.html`) shows the same figure in
+marble. Its pictures, its film and the packed model (`apps/web/public/door/body.bin`) are
+rendered from a Blender scene that is not in this repository yet; only the outputs are
+committed. The scene's script is `apps/web/src/door/landing.js`, and `body.js` draws the
+live figure from `body.bin`.
 
 ## The committed images are never rendered again
 

@@ -81,6 +81,7 @@ test("checks the public pages, the copy and the docs", () => {
     "apps/web/src/copy.ts",
     "apps/web/index.html",
     "apps/web/forsta-din-journal.html",
+    "apps/web/english.html",
     "apps/web/public/llms.txt",
     "README.md",
     "CONTRIBUTING.md",

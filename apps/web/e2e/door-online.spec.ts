@@ -1,6 +1,6 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
 
-// The door: the story a visitor without an invite gets at "/" in the online build.
+// The door: the page a visitor without an invite gets at "/" in the online build.
 // These flows run only in the online projects, against the stub in tools/online.
 
 const STUB_INVITE = "stub-invite-0123456789abcdef0123456789abcdef";
@@ -11,9 +11,9 @@ test.beforeEach(async ({ request }) => {
   expect(reset.status()).toBe(204);
 });
 
-const doorHeading = (page: Page): Locator => page.getByRole("heading", { level: 1, name: "Din journal från 1177." });
+const doorHeading = (page: Page): Locator => page.getByRole("heading", { level: 1, name: "Din journal. På din kropp." });
 const appChildren = (page: Page): Locator => page.locator("#root > *");
-// The story's own button has the same words, so the app's is looked for inside #root.
+// The door's own button has the same words, so the app's is looked for inside #root.
 const appDemoButton = (page: Page): Locator => page.locator("#root").getByText(DEMO_BUTTON).first();
 
 async function openWithInvite(page: Page): Promise<void> {
@@ -21,7 +21,7 @@ async function openWithInvite(page: Page): Promise<void> {
   await expect(appDemoButton(page)).toBeVisible();
 }
 
-test("door: without an invite the story shows, and no app script loads", async ({ page }) => {
+test("door: without an invite the door shows, and no app script loads", async ({ page }) => {
   const scripts: string[] = [];
   page.on("request", (request) => {
     if (request.resourceType() === "script") scripts.push(new URL(request.url()).pathname);
@@ -30,9 +30,10 @@ test("door: without an invite the story shows, and no app script loads", async (
   await expect(doorHeading(page)).toBeVisible();
   await expect(appChildren(page)).toHaveCount(0);
   await page.waitForLoadState("networkidle");
-  // Named by what they are: boot.js, the entry and the door's motion, nothing of the app.
-  expect(scripts).toHaveLength(3);
+  // Named by what they are: boot.js, the entry, the door and its scene, nothing of the app.
   expect(scripts).toContain("/boot.js");
+  expect(scripts.filter((path) => /^\/assets\/landing-[\w-]+\.js$/.test(path))).toHaveLength(1);
+  expect(scripts.filter((path) => /^\/assets\/mount-[\w-]+\.js$/.test(path))).toEqual([]);
   expect(scripts.filter((path) => /^\/assets\/index-[\w-]+\.js$/.test(path))).toHaveLength(1);
   expect(scripts.filter((path) => /^\/assets\/door-[\w-]+\.js$/.test(path))).toHaveLength(1);
 });
@@ -50,13 +51,14 @@ test("door: without boot.js the door stays, and the page never reloads", async (
   expect(navigations).toBe(1);
 });
 
-test("door: the story is in the HTML itself, for a reader without JavaScript", async ({ request }) => {
+test("door: the page is in the HTML itself, for a reader without JavaScript", async ({ request }) => {
   const html = await (await request.get("/")).text();
-  expect(html).toContain("Paraeus förklarar orden. Inte din hälsa. Det gör vården.");
-  expect(html).toContain("Klar för");
-  expect(html).toContain("Varför ska<br />de ha den?");
-  // The mono labels are written in sentence case and set in capitals by CSS.
-  expect(html).toContain("Varför heter det Paraeus?");
+  expect(html).toContain("Paraeus förklarar ord, inte hälsa.");
+  expect(html).toContain("De svåra orden, förklarade där de sitter.");
+  expect(html).toContain("Vårdens AI säljs till kliniken. Paraeus tillhör den som är sjuk.");
+  // Every explanation is in the page, so it reads without the script that shows one at a time.
+  expect(html).toContain("Ett benbrott där en ryggkota har tryckts ihop och blivit lägre.");
+  expect(html).toContain("Det vi inte vet än.");
   expect(html).toContain('<meta http-equiv="Content-Security-Policy"');
 });
 
@@ -170,118 +172,64 @@ test("door: #/demo with an invite keeps the reviewer's marks and the test band",
   await expect(explanation.getByRole("button", { name: "Rätt", exact: true })).toBeVisible();
 });
 
-// The door's own motion. The config runs with reduced motion; the motion test turns it off.
+// The door's own scene. The config runs with reduced motion, where the stills do the work.
 
-// Where a screen starts on the page, and how tall it is, in CSS pixels.
-const screenBox = (page: Page, id: string): Promise<{ top: number; height: number; vh: number }> =>
-  page.evaluate((selector) => {
-    const rect = document.getElementById(selector)?.getBoundingClientRect();
-    if (rect === undefined) throw new Error(`no #${selector}`);
-    return { top: rect.top + window.scrollY, height: rect.height, vh: window.innerHeight };
-  }, id);
-
-// Scrolls, then waits two frames so the door's one measure per frame has run.
-const scrollToY = (page: Page, y: number): Promise<void> =>
-  page.evaluate(async (top) => {
-    window.scrollTo({ top, behavior: "instant" });
-    await new Promise<void>((done) => requestAnimationFrame(() => requestAnimationFrame(() => done())));
-  }, y);
-
-const stillShown = (page: Page): Promise<number> =>
-  page.evaluate(() => Array.from(document.querySelectorAll("#door img.still")).findIndex((still) => still.classList.contains("on")));
-
-test("door: with reduced motion the figure shows only its back and its front", async ({ page }) => {
+test("door: a word opens its explanation, one at a time, and Escape closes it", async ({ page }) => {
   await page.goto("/");
   await expect(doorHeading(page)).toBeVisible();
-  const turn = await screenBox(page, "s4");
-  const seen = new Set<number>();
-  for (let y = turn.top - turn.vh; y <= turn.top + turn.height; y += 30) {
-    await scrollToY(page, y);
-    seen.add(await stillShown(page));
-  }
-  expect([...seen].sort((a, b) => a - b)).toEqual([0, 12]);
-  await expect(page.locator("#door img.atlas")).toHaveCSS("transition-duration", "0s");
+  const door = page.locator("#door");
+  await expect(door).toHaveClass(/\bis-js\b/);
+  const word = door.getByRole("button", { name: "kompressionsfraktur", exact: true });
+  const careful = door.getByRole("button", { name: "misstänkt", exact: true });
+  await word.click();
+  await expect(word).toHaveAttribute("aria-pressed", "true");
+  await expect(door.getByText("Ett benbrott där en ryggkota har tryckts ihop och blivit lägre.")).toBeVisible();
+  await careful.click();
+  await expect(word).toHaveAttribute("aria-pressed", "false");
+  await expect(door.getByText("Vården är inte säker än. Det är inget besked.")).toBeVisible();
+  await expect(door.getByText("Ett benbrott där en ryggkota har tryckts ihop och blivit lägre.")).toBeHidden();
+  await page.keyboard.press("Escape");
+  await expect(careful).toHaveAttribute("aria-pressed", "false");
+  await expect(door.getByText("Tryck på ett ord.")).toBeVisible();
 });
 
-// The view screen's travel: the part of its height past one window that changes the figure.
-const viewAt = async (page: Page, share: number): Promise<void> => {
-  const view = await screenBox(page, "vyn");
-  await scrollToY(page, view.top + (view.height - view.vh) * 0.8 * share);
-};
-
-const atlasLoaded = (page: Page): Promise<boolean> =>
-  page.evaluate(() => {
-    const atlas = document.querySelector<HTMLImageElement>("#door img.atlas");
-    return atlas !== null && atlas.complete && atlas.naturalWidth > 0;
-  });
-
-test("door: a view that has not loaded keeps the figure", async ({ page }) => {
-  await page.route("**/door/atlas.webp", (route) => route.abort());
+test("door: with reduced motion the figure is the stills, and no live body or film starts", async ({ page }) => {
+  const asked: string[] = [];
+  page.on("request", (request) => asked.push(new URL(request.url()).pathname));
   await page.goto("/");
   await expect(doorHeading(page)).toBeVisible();
-  await page.waitForLoadState("load");
-  await viewAt(page, 0.7);
-  await expect(page.locator("#door .fig")).toHaveAttribute("data-change", "bone");
-  await expect(page.locator("#door .fig .imgs")).toHaveCSS("opacity", "1");
+  await expect(page.locator('#door .stage__still[src*="/door/still-"]')).toHaveCount(1);
+  await page.waitForLoadState("networkidle");
+  await expect(page.locator("#door")).not.toHaveClass(/\bis-live\b/);
+  expect(asked.filter((path) => path === "/door/body.bin" || path.endsWith(".mp4"))).toEqual([]);
 });
 
-test.describe("with motion", () => {
-  test.use({ reducedMotion: "no-preference" });
+test("door: the language switch leads to the English door and back", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#door").getByRole("link", { name: "English", exact: true }).click();
+  await expect(page).toHaveURL(/\/english$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Your record. On your body." })).toBeVisible();
+  const demo = page.getByRole("link", { name: "Try it with a made-up record" });
+  await expect(demo).toHaveAttribute("href", "/#/demo");
+  await page.getByRole("link", { name: "Svenska", exact: true }).click();
+  await expect(doorHeading(page)).toBeVisible();
+});
 
-  test("door: the figure turns through s4, and the second note waits for the end of the turn", async ({ page }) => {
-    await page.goto("/");
-    await expect(doorHeading(page)).toBeVisible();
-    const turn = await screenBox(page, "s4");
-    const travel = (turn.height - turn.vh) * 0.8;
-    const noteB = page.locator("#door .note.east");
-
-    await scrollToY(page, turn.top + travel / 2);
-    await expect.poll(() => stillShown(page)).toBeGreaterThanOrEqual(3);
-    expect(await stillShown(page)).toBeLessThanOrEqual(9);
-    await expect(noteB).toHaveCSS("opacity", "0");
-
-    await scrollToY(page, turn.top + travel + 10);
-    await expect.poll(() => stillShown(page)).toBe(12);
-    await expect(noteB).toHaveCSS("opacity", "1");
-    await expect(noteB.getByText("Förslitning i höftleden.")).toBeVisible();
-
-    const last = await screenBox(page, "s6");
-    await scrollToY(page, last.top);
-    await expect(page.locator("#door .page")).toHaveClass(/\bink\b/);
-  });
-
-  test("door: past the promises a bone appears, then the app's view, and it stays to the end", async ({ page }) => {
-    await page.goto("/");
-    await expect(doorHeading(page)).toBeVisible();
-    await expect.poll(() => atlasLoaded(page)).toBe(true);
-    const fig = page.locator("#door .fig");
-
-    await viewAt(page, 0.4);
-    await expect(fig).toHaveAttribute("data-change", "bone");
-    await expect(fig.locator("img.bone")).toHaveCSS("opacity", "1");
-
-    await viewAt(page, 0.7);
-    await expect(fig).toHaveAttribute("data-change", "view");
-    await expect(fig.locator(".imgs")).toHaveCSS("opacity", "0");
-    await expect(fig.locator("img.atlas")).toHaveCSS("opacity", "1");
-
-    const last = await screenBox(page, "s6");
-    await scrollToY(page, last.top);
-    await expect(fig).toHaveAttribute("data-change", "view");
-    await expect(page.locator("#door .page")).toHaveClass(/\bink\b/);
-  });
+test("door: the English door's button opens the made-up record", async ({ page }) => {
+  await page.goto("/english");
+  await page.getByRole("link", { name: "Try it with a made-up record" }).click();
+  await expect(page).toHaveURL(/#\/kropp\/hip-left$/);
+  await expect(page.locator("#door")).toHaveCount(0);
 });
 
 const openDemoFromStory = async (page: Page): Promise<void> => {
   await page.goto("/");
   await expect(doorHeading(page)).toBeVisible();
-  const last = await screenBox(page, "s6");
-  await scrollToY(page, last.top);
   await page.locator("#door").getByRole("link", { name: DEMO_BUTTON }).click();
   await expect(page.getByText(DEMO_BAND)).toBeVisible();
 };
 
-test("door: the story's button opens the made-up record on the left hip", async ({ page }) => {
+test("door: the door's button opens the made-up record on the left hip", async ({ page }) => {
   await openDemoFromStory(page);
   await expect(page).toHaveURL(/#\/kropp\/hip-left$/);
 });
@@ -305,19 +253,16 @@ test("door: after leaving the demo, Back gives the door once and then leaves the
   await expect(page).toHaveURL("about:blank");
 });
 
-test("door: Back from the made-up record after the skip link gives the door at its end", async ({ page }) => {
+test("door: Back from the made-up record opened at the door's end gives the door at its end", async ({ page }) => {
   await page.goto("about:blank");
-  await page.goto("/");
-  await expect(doorHeading(page)).toBeVisible();
-  await page.locator("#door").getByRole("link", { name: "Eller prova direkt" }).click();
-  await expect(page).toHaveURL(/\/#s6$/);
-  await page.locator("#door").getByRole("link", { name: DEMO_BUTTON }).click();
+  await page.goto("/#prova");
+  const last = page.locator("#door").getByRole("link", { name: "Prova demon" });
+  await expect(last).toBeInViewport();
+  await last.click();
   await expect(page.getByText(DEMO_BAND)).toBeVisible();
   await page.goBack();
-  await expect(page).toHaveURL(/\/#s6$/);
-  await expect(page.locator("#door").getByRole("link", { name: DEMO_BUTTON })).toBeInViewport();
-  await page.goBack();
-  await expect(doorHeading(page)).toBeVisible();
+  await expect(page).toHaveURL(/\/#prova$/);
+  await expect(page.locator("#door").getByRole("link", { name: "Prova demon" })).toBeInViewport();
   await page.goBack();
   await expect(page).toHaveURL("about:blank");
 });
@@ -381,9 +326,8 @@ test("door: a tap on the button before the door's script has loaded still opens 
 test("door: while the app loads after the button, the door stays on screen", async ({ page }) => {
   const release = await holdScript(page, /\/assets\/mount-[\w-]+\.js$/);
   await page.goto("/");
-  await expect(page.locator("#door .still.on")).toBeVisible();
-  // The door's script is running once the stills it loads after `load` have a source.
-  await expect(page.locator('#door img[src$="/door/stills/12.webp"]')).toHaveCount(1);
+  // The door's script is running once it has marked the door.
+  await expect(page.locator("#door.is-js")).toBeVisible();
   await page.locator("#door").getByRole("link", { name: DEMO_BUTTON }).click();
   await expect(page).toHaveURL(/#\/demo$/);
   await page.evaluate(() => new Promise((done) => requestAnimationFrame(() => requestAnimationFrame(done))));

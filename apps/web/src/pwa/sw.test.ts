@@ -60,11 +60,13 @@ describe("sw.js fetch", () => {
     }
   });
 
-  it("leaves the one-pager to the network, so a visit never gets the app shell", () => {
+  it("leaves the one-pager and the English door to the network, so a visit never gets the app shell", () => {
     const listener = fetchListener();
-    const event = fetchEvent("/forsta-din-journal", "GET", "navigate");
-    listener(event);
-    expect(event.respondWith).not.toHaveBeenCalled();
+    for (const path of ["/forsta-din-journal", "/english"]) {
+      const event = fetchEvent(path, "GET", "navigate");
+      listener(event);
+      expect(event.respondWith, path).not.toHaveBeenCalled();
+    }
   });
 
   it("leaves the holding pages to the network, so a visit never gets the app shell", () => {
