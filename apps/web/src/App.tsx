@@ -30,7 +30,7 @@ export const UPDATE_EVENT = "paraeus:update-ready";
 
 // Online without an invite the start is the door, and only a full load of "/" shows it.
 // The load replaces this entry, so Back never meets the door twice, and an anchor such
-// as "#s6" (the story's skip link) is kept, so Back lands where the visitor left it.
+// as "#prova" (the door's last picture) is kept, so Back lands where the visitor left it.
 function ToDoor(): null {
   useEffect(() => {
     const anchor = window.location.hash.startsWith("#/") ? "" : window.location.hash;

@@ -62,7 +62,7 @@ function contentSecurityPolicyPlugin(kind: BuildKind): Plugin {
 function doorBlocksPlugin(kind: BuildKind): Plugin {
   return {
     name: "paraeus-door-blocks",
-    // Online, the one-pager is a page of its own beside the app's index.html.
+    // Online, the one-pager and the English door are pages of their own beside the app's index.html.
     config: () =>
       kind === "online"
         ? {
@@ -72,6 +72,7 @@ function doorBlocksPlugin(kind: BuildKind): Plugin {
                 input: {
                   index: fileURLToPath(new URL("./index.html", import.meta.url)),
                   onepager: fileURLToPath(new URL("./forsta-din-journal.html", import.meta.url)),
+                  english: fileURLToPath(new URL("./english.html", import.meta.url)),
                 },
               },
             },

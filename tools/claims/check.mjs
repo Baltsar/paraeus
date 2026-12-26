@@ -36,6 +36,9 @@ export const RULES = [
       /\binte granska[dt]/i,
       // A denial, like "inte granskad": the road ahead says no word is reviewed yet.
       /\binget ord är granskat\b/i,
+      // The same denial on the door: nothing in the glossary is reviewed by care staff yet.
+      /\binget är granskat\b/i,
+      /\bnone is reviewed\b/i,
       /\bingen har granskat/i,
       /\bnot (yet )?reviewed/i,
       /granskad av \$\{role\}/,
@@ -78,6 +81,7 @@ const FIXED = [
   "apps/web/src/copy.ts",
   "apps/web/index.html",
   "apps/web/forsta-din-journal.html",
+  "apps/web/english.html",
   "README.md",
   "CONTRIBUTING.md",
   "docs/vad-paraeus-ar.md",

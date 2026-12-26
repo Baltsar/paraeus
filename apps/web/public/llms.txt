@@ -4,7 +4,8 @@
 
 ## Sidor
 
-- [Berättelsen](https://paraeus.com/): Din journal. På din kropp. På svenska.
+- [Förstasidan](https://paraeus.com/): Din journal. På din kropp. De svåra orden, förklarade där de sitter.
+- [In English](https://paraeus.com/english): Your record. On your body.
 - [Förstå din journal från 1177](https://paraeus.com/forsta-din-journal): Du klistrar in texten. Den läses i din webbläsare.
 
 ## Kod

@@ -19,13 +19,15 @@ test.beforeEach(async ({ request }) => {
 const DEMO_BUTTON = "Prova med en påhittad journal";
 const WRONG_INVITE = "wrong-invite-0123456789abcdef0123456789abcdef";
 
-const DOOR_HEADING = "Din journal från 1177.";
+const DOOR_HEADING = "Din journal. På din kropp.";
 
 test("online: without an invite the door shows, not the app", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1, name: DOOR_HEADING })).toBeVisible();
   await expect(page.locator("#root > *")).toHaveCount(0);
-  await expect(page.getByRole("navigation")).toHaveCount(0);
+  // The door has a language switch of its own; the app's navigation is not there.
+  await expect(page.getByRole("navigation")).toHaveCount(1);
+  await expect(page.getByRole("navigation", { name: "Språk" })).toBeVisible();
 });
 
 test("online: the invite link opens the app, leaves the address bar and survives a reload", async ({ page }) => {

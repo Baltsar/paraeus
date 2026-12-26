@@ -68,9 +68,14 @@ self.addEventListener("fetch", (event) => {
   if (url.pathname.startsWith("/api/")) {
     return;
   }
-  // The one-pager is a page of its own for people online. A navigation to it must
-  // never get the app shell, and it is not kept for offline.
-  if (url.pathname === "/forsta-din-journal" || url.pathname === "/forsta-din-journal.html") {
+  // The one-pager and the English door are pages of their own for people online. A
+  // navigation to one must never get the app shell, and they are not kept for offline.
+  if (
+    url.pathname === "/forsta-din-journal" ||
+    url.pathname === "/forsta-din-journal.html" ||
+    url.pathname === "/english" ||
+    url.pathname === "/english.html"
+  ) {
     return;
   }
   // Holding pages proxied from the old project never get the app shell and are never cached.

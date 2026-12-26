@@ -80,6 +80,6 @@ Start with [`VISION.md`](VISION.md), then read [`CONTRIBUTING.md`](CONTRIBUTING.
 
 - **Code:** AGPL-3.0-only (`LICENSE`).
 - **Glossary** (`packages/core/src/packs/`): CC BY-SA 4.0, <https://creativecommons.org/licenses/by-sa/4.0/>.
-- **The 3D body:** the figure is MakeHuman (CC0). The bones are from BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan. The door's images of the body (`apps/web/public/door/`, `tools/door/`) are renders of it and carry the same licence.
+- **The 3D body:** the figure is MakeHuman (CC0). The bones are from BodyParts3D, © The Database Center for Life Science, CC BY-SA 2.1 Japan. The door's images of the body (`apps/web/public/door/`, `tools/door/`) are renders of it and carry the same licence. The kitchen picture on the door (`table-*`) is a generated image, and the page says so.
 - **Fonts:** SIL Open Font License, with each font's licence text in `apps/web/public/fonts/`.
 - **npm packages:** the production build writes the licence text of every bundled package to `THIRD-PARTY-LICENSES.txt`.
