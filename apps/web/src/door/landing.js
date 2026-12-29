@@ -19,6 +19,7 @@ const poster = stage.querySelector(".stage__poster");
 const still = stage.querySelector(".stage__still");
 const film = stage.querySelector(".stage__film");
 const plate = stage.querySelector(".stage__plate");
+const papers = stage.querySelector(".stage__papers");
 const canvas = stage.querySelector(".stage__body");
 const glowDot = stage.querySelector(".stage__glow");
 const ring = stage.querySelector(".ring");
@@ -43,6 +44,9 @@ const SHOT = {
   tall: { poster: box("hero_p"), focus: 0.5 },
 };
 const PLATE = box("plate");
+// The film of the sheets landing: where its frame lies on the focus plane, in metres.
+// From tools/paraeus/out/papers/papers.json in the site's repository.
+const PAPERS = { left: -1.8728, right: -0.4014, top: 2.0347, bottom: 0.6899 };
 
 // Where the camera rests in the moment, per word: how much of the scene's height it shows
 // and where L1 sits on the screen (fractions from the left and from the top).
@@ -179,6 +183,7 @@ function draw(spread) {
   put(plate, PLATE, shown);
   let at;
   if (body) {
+    if (papers) put(papers, PAPERS, shown);
     body.draw(shown, angle, { ...light, spread });
     at = body.place(body.anchors.anchor_L1, shown, angle);
   } else {
@@ -280,9 +285,12 @@ function scrolled() {
   const screen = innerHeight;
   progress = clamp(1 - (moment.offsetTop - scrollY) / screen, 0, 1);
   toPile = clamp(1 - (pile.offsetTop - scrollY) / screen, 0, 1);
-  toBack = clamp((scrollY - pile.offsetTop - screen * 0.35) / (screen * 0.9), 0, 1);
+  // With the papers falling there is something to watch at the pile, so the camera stays longer.
+  const stay = body && papers ? 1.15 : 0.35;
+  toBack = clamp((scrollY - pile.offsetTop - screen * stay) / (screen * 0.9), 0, 1);
   pile.classList.toggle("is-one", toBack > 0.5);
   reading();
+  falling();
   // The film is the opening's. Under the moment's still it rests.
   if (filmBox) {
     if (progress > 0.95) film.pause();
@@ -295,6 +303,42 @@ function scrolled() {
     return edge.top < line && edge.bottom > line;
   }));
   wake();
+}
+
+// ---------- the papers ----------
+
+// The plate shows the pile as it ends: forty sheets. Over it lies a film of them landing,
+// one after another. It waits on its first frame, the bare plinth, and runs when the
+// camera has come to the pile. Scrolled back up above the pile, it is set for another run.
+let dropped = false;
+
+async function layPapers() {
+  if (!papers) return;
+  const first = new Image();
+  first.src = papers.dataset.first;
+  await waitFor(first);
+  if (!first.naturalWidth) return;
+  papers.poster = first.src;
+  papers.classList.add("is-ready");
+  wake();
+}
+
+function falling() {
+  if (!papers || !body || !papers.classList.contains("is-ready")) return;
+  if (!papers.getAttribute("src") && progress > 0.2) {
+    papers.src = papers.dataset.src;
+    papers.load();
+  }
+  if (toPile > 0.6 && !dropped) {
+    dropped = true;
+    papers.playbackRate = 1.3;
+    // A browser that will not play it gets the plate's pile as it is.
+    papers.play().catch(() => papers.classList.remove("is-ready"));
+  } else if (toPile < 0.02 && dropped && papers.readyState > 0) {
+    dropped = false;
+    papers.pause();
+    papers.currentTime = 0;
+  }
 }
 
 // ---------- words ----------
@@ -468,6 +512,7 @@ async function goLive() {
       stillsOnly();
     });
     body = live;
+    layPapers();
     stage.classList.add("is-live");
     door.classList.add("is-live");
     turning();
@@ -542,6 +587,7 @@ export function stopLanding() {
   stopped = true;
   if (frame) cancelAnimationFrame(frame);
   film.pause();
+  if (papers) papers.pause();
   if (body) body.dispose();
   body = null;
 }

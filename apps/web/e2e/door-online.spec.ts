@@ -221,6 +221,30 @@ test("door: scrolling through the moment opens the words in the order they are w
   await expect(page.locator("#door").getByText("Tryck på ett ord.")).toBeVisible();
 });
 
+test("door: the papers fall when the pile is reached, and are set again on the way back up", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.goto("/");
+  await page.waitForLoadState("load");
+  const webgl = await page.evaluate(() => document.createElement("canvas").getContext("webgl2") !== null);
+  test.skip(!webgl, "the papers lie on the live scene, which needs WebGL");
+  await expect(page.locator("#door")).toHaveClass(/\bis-live\b/, { timeout: 20_000 });
+  const papers = page.locator("#door .stage__papers");
+  await expect(papers).toHaveClass(/\bis-ready\b/);
+  // Nobody who stays at the opening downloads the film.
+  await expect(papers).not.toHaveAttribute("src");
+  const time = (): Promise<number> => papers.evaluate((film) => (film as HTMLVideoElement).currentTime);
+  const scrollToPile = (screens: number): Promise<void> =>
+    page.evaluate((part) => {
+      const pile = document.querySelector<HTMLElement>("#door .pile");
+      if (pile === null) throw new Error("no pile");
+      window.scrollTo({ top: pile.offsetTop + window.innerHeight * part, behavior: "instant" });
+    }, screens);
+  await scrollToPile(0.1);
+  await expect.poll(time, { timeout: 15_000 }).toBeGreaterThan(0.5);
+  await scrollToPile(-1.2);
+  await expect.poll(time).toBe(0);
+});
+
 test("door: with reduced motion the figure is the stills, and no live body or film starts", async ({ page }) => {
   const asked: string[] = [];
   page.on("request", (request) => asked.push(new URL(request.url()).pathname));
